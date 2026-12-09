@@ -56,6 +56,33 @@ This identifies an asymptotic subcase. There exist codes on $2p$ ordinary coordi
 
 Both 367-word, five-site codebooks use all twenty private directions at all ten coordinate pairs. For each pair and direction the verifier builds a matching of word pairs having that difference and remaining near everywhere else. Eliminating that direction requires deleting at least one endpoint per matching edge. Eliminating any nine directions therefore costs at least the ninth-smallest matching size. Across the twenty checks on the two codebooks these certified lower bounds range from **135 to 151 deletions out of 367**. These are lower bounds on the deletion cost. They do not assume that the greedy matchings are maximum. [Per-pair readback](disjoint-boxes/paired-checks-replay.json)
 
+## How large a patch of the original strong square must be
+
+Let $P=C_7\boxtimes C_7$, $c=\Theta(C_7)$, and let $U$ be any nonempty subset of the 49 two-site words. Translating $U$ gives the upper bound
+$$
+c^2=\Theta(P)\le \frac{49}{|U|}\Theta(P[U]).
+$$
+Indeed, intersect any length-$n$ code in $P$ with an independently and uniformly translated copy of $U$ at each coordinate. Each codeword survives with probability $(|U|/49)^n$. Some choice of translates retains at least the expectation. Undoing those translations gives a code in $P[U]^{\boxtimes n}$. Take $n$th roots and pass to capacity.
+
+**For every $1\le |U|\le31$, even the exact local capacity gives $(49/|U|)\Theta(P[U])\ge343/31>\vartheta(C_7)^2$.** A strict improvement from this bound therefore requires at least 32 of the 49 words. The conclusion applies to an arbitrary induced patch and any method for bounding its capacity.
+
+Write $r=\alpha(P[U])$ and $u=|U|$. If $r\ge7$, use $\Theta(P[U])\ge r$ and $u\le31$. For $r=1,\ldots,6$ the same argument works respectively up to $u=4,8,13,17,22,26$. To check the remaining orders, assign each row the independence number of its set of second-coordinate symbols. A row of independence number $k\in\{0,1,2,3\}$ has at most $2k+\mathbf 1_{k=3}$ points. On any stable triple of first-coordinate symbols, the three row independence numbers sum to at most $r$ because independent sets from those rows can be combined. The seven stable triples are the translates of $\{0,2,4\}$. These restrictions also apply to the columns.
+
+Enumerating the possible seven row numbers gives ceilings $4,8,14,18,24,28$ on $u$ at the six respective values of $r$. No 23-word patch has independence number at most five, which also excludes every larger such patch. For the four other exceptional orders, the following induced subgraphs occur in every surviving array. Components in each listed union have no edges between them.
+
+| Patch size | Independence limit | Surviving normalized arrays | Induced subgraph | Capacity lower bound |
+| ---: | ---: | ---: | --- | ---: |
+| 14 | 3 | 1 | $C_7$ | $c$ |
+| 18 | 4 | 2 | $C_7\sqcup K_1$ | $c+1$ |
+| 27 | 6 | 56 | $C_7\sqcup\overline K_3$ | $c+3$ |
+| 28 | 6 | 2 | $C_7\sqcup C_7$ | $2c$ |
+
+Rotations and reflections of the two axes normalize row and column profiles independently. Exchanging the axes orders the two profiles. For each profile pair the verifier fills all compatible row masks, keeping a partial column only when a full column with the specified independence number can extend it. A clique search on the nonedges tests the independence limit, then a direct search checks the stated cycles and isolated points. The table counts surviving arrays after this normalization. [Finite search](disjoint-boxes/small_strong_patches.py) · [Exact counts and example masks](disjoint-boxes/small-strong-patches-replay.json)
+
+For $s$ isolated vertices beside $C_7$, the number of independent words in a maximum length-$n$ code is $\sum_{j=0}^n\binom{n}{j}s^{n-j}\alpha(C_7^{\boxtimes j})$. The $n$th root tends to $c+s$ by the binomial theorem and convergence of the capacity roots. Two disjoint copies of $C_7$ give $2^n$ disjoint copies of $C_7^{\boxtimes n}$, hence capacity $2c$. A verified 367-word code of length five gives $c>13/4$. Substitution into the four rows proves the claimed lower bound. Finally, $\cos(\pi/7)$ is a root of $8x^3-4x^2-4x+1$, which is positive and increasing for $x\ge83/92$. Thus $\vartheta(C_7)<83/25$ and $(83/25)^2<343/31$. [Length-five code](phase-patterns/seed367.json)
+
+Replay the certificate with `python3 -I disjoint-boxes/small_strong_patches.py | cmp - disjoint-boxes/small-strong-patches-replay.json`.
+
 ## A binary rank obstruction for the disjunctive square
 
 A fitting matrix of a graph has nonzero diagonal and zeros at its nonedges. For a vertex-transitive graph on 49 vertices, a rank-$r$ fitting matrix on an induced $u$-vertex subgraph gives the fractional Haemers upper bound $49r/u$. To see this, translate the local matrix 49 times and take their direct sum. Each vertex occurs exactly $u$ times, yielding an identity diagonal block of size $u$ after normalizing the diagonal entries. This makes a small fitting matrix one possible way to settle the disjunctive-square branch. [Bukh and Cox](https://arxiv.org/abs/1802.00476)
