@@ -1,0 +1,15 @@
+rank 3 margins 2222222 2222222 candidates 28784 after_fold 0 after_anchor 0
+rank 3 excluded_order 14 total 28784 after_fold 0 after_anchor 0
+rank 4 margins 2222244 2222244 candidates 68214 after_fold 0 after_anchor 0
+rank 4 margins 2222343 2222244 candidates 126366 after_fold 0 after_anchor 0
+rank 4 margins 2222343 2222343 candidates 231724 after_fold 0 after_anchor 0
+rank 4 margins 2223333 2222244 candidates 151146 after_fold 0 after_anchor 0
+rank 4 margins 2223333 2222343 candidates 275357 after_fold 0 after_anchor 0
+rank 4 margins 2223333 2223333 candidates 336866 after_fold 0 after_anchor 0
+rank 4 margins 2233233 2222244 candidates 144134 after_fold 0 after_anchor 0
+rank 4 margins 2233233 2222343 candidates 265675 after_fold 0 after_anchor 0
+rank 4 margins 2233233 2223333 candidates 323906 after_fold 0 after_anchor 0
+rank 4 margins 2233233 2233233 candidates 313850 after_fold 0 after_anchor 0
+rank 4 excluded_order 18 total 2237238 after_fold 0 after_anchor 0
+rank 5 margins 3333344 3333344 candidates 2222110 after_fold 12 after_anchor 0
+rank 5 excluded_order 23 total 2222110 after_fold 12 after_anchor 0

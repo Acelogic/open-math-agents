@@ -40,6 +40,12 @@ A different use of the number eleven concerns labels. If a single proper eleven-
 
 The directional bound also forces many word-disjoint witnesses. Prescribe any $t$ disjoint check pairs and, independently at each, any eleven distinguishing differences to retain. Connect two messages if their raw and unpaired coordinates are near and none of the $t$ blocks separates them by a retained difference. Any independent subset has size at most $10.579^t\theta^{84t}<(193/200)^t7^{53t}$. The uncovered words of a maximal matching form an independent set. Hence a matching covers at least a $1-(193/200)^t$ fraction of all raw words. In a zero-error encoder each matched pair has an actual distinguishing check, and every such distinction is in one of the prescribed blocks outside its chosen eleven classes. This conclusion holds for every choice of the blocks and prescriptions.
 
+Randomizing the eleven retained directions gives a weighted form. Let $N=7^{53t}$ and use any $t$ fixed disjoint check pairs. Give weight zero to distinct words that are far in any raw or unpaired position. For every other pair $x,y$ use weight $(9/20)^{k(x,y)}$, where $k$ counts blocks in which the two-site difference is nonconfusable. Give each diagonal entry weight one. For every message subset $T$,
+$$
+\sum_{x,y\in T} W(x,y)\ \ge\ \frac{|T|^2}{N(193/200)^t}.
+$$
+Indeed, select the eleven directions independently and uniformly at every block. The probability a pair survives is its weight. Every resulting collision graph on $T$ has independence number at most $N(193/200)^t$. The elementary average-degree bound $\alpha\ge |T|^2/(|T|+2|E|)$ gives the inequality including its diagonal. Therefore all but at most a $(38793/40000)^t$ fraction of the input words have off-diagonal weighted row sum at least $(201/200)^t-1$. Apply the inequality to words of smaller row sum and use $193\cdot201=38793$.
+
 ## What attaining the threshold of twelve would mean
 
 In all 15 equality patterns with exactly eight added directions, $G_S$ is linearly isomorphic to the disjunctive product $H=C_7\vee C_7$. In $H$ two vertices are adjacent if at least one of their coordinates is cyclically adjacent. The replay enumerates invertible pairs of linear forms $a,b$ over $\mathbb F_7$. It keeps the pairs for which each original confusable difference has $a(d)=\pm1$ or $b(d)=\pm1$ and checks equality of the resulting 15 masks with the certificate list.
@@ -54,10 +60,45 @@ Both 367-word, five-site codebooks use all twenty private directions at all ten 
 
 A fitting matrix of a graph has nonzero diagonal and zeros at its nonedges. For a vertex-transitive graph on 49 vertices, a rank-$r$ fitting matrix on an induced $u$-vertex subgraph gives the fractional Haemers upper bound $49r/u$. To see this, translate the local matrix 49 times and take their direct sum. Each vertex occurs exactly $u$ times, yielding an identity diagonal block of size $u$ after normalizing the diagonal entries. This makes a small fitting matrix one possible way to settle the disjunctive-square branch. [Bukh and Cox](https://arxiv.org/abs/1802.00476)
 
-Over $\mathbb F_2$, for **each $r=1,2,3$** the largest induced subset with a rank-at-most-$r$ fitting matrix has size **exactly $4r$**, for both $C_7\boxtimes C_7$ and $C_7\vee C_7$. Thus translates of such patches cost at least $49/4$, even if different patches are mixed in a fractional cover. For rank four a patch needs at least 18 vertices to beat $\theta^2$. Existence at that rank remains open in this study.
+Over $\mathbb F_2$, for **each $r=1,2,3$** the largest induced subset with a rank-at-most-$r$ fitting matrix has size **exactly $4r$**, for both $C_7\boxtimes C_7$ and $C_7\vee C_7$. Thus translates of such patches cost at least $49/4$, even if different patches are mixed in a fractional cover.
 
 Here is the finite obstruction. In any graph with clique number at most four, write a binary rank-at-most-$r$ matrix as $M_{ij}=a_i\cdot b_j$, where the two $r$-bit vectors at each vertex have dot product one. A pair of types $(a,b),(c,d)$ with $a\cdot d=1$ or $c\cdot b=1$ forces an edge in the graph, and repeated copies of a type also force edges. In every clique of this graph on types, their total multiplicity is at most four. For $r=3$ there are 28 types. The complete list of maximal cliques consists of 700 of size six, 120 of size seven, and 84 of size eight. The exact search checks all possible multiplicity profiles of total 13 consistent with those inequalities and finds none. In ranks one and two it likewise excludes orders five and nine. The replay tries each possible type of maximum multiplicity and every multiplicity from one to four, pruning only when a clique would exceed four or the remaining multiplicities cannot reach the required total. Both 49-vertex products have clique number four, and $r$ disjoint unit squares give a matching example with a block diagonal matrix of rank $r$. [Finite verifier](disjoint-boxes/binary_patches.py) · [Exact counts](disjoint-boxes/binary-patches-replay.json)
 
 Reproduce the rank obstruction and the $193/200$ matching comparison with `python3 -I disjoint-boxes/binary_patches.py`. Its output can be compared byte for byte with `disjoint-boxes/binary-patches-replay.json`.
+
+## Ranks through five over all fields on the disjunctive square
+
+Bukh and Cox prove $\mathcal H_f(C_7;\mathbb F)=7/2$ for every field and multiplicativity under the **strong** product. Hence $\mathcal H_f(C_7\boxtimes C_7;\mathbb F)=49/4$ for every field. For the original strong square these results exclude a gain from any translated ordinary fitting patch, at every rank. For the **disjunctive** square $H$, restricting an arbitrary $d$-representation to the second symbols $0,2,4$ gives a $3d$-representation of $C_7$, so $\mathcal H_f(H;\mathbb F)\ge21/2$. Its graph-specific upper-bound question remains relevant to the twelve-direction subcase. [Bukh and Cox, Theorem 3 and Proposition 4](https://arxiv.org/pdf/1802.00476)
+
+For $H$, no translated fitting patch of rank at most **five** on any field can beat $\theta^2$. The first possible rank for this particular method is six, requiring at least 27 of the 49 vertices. The value of $\mathcal H_f(H)$ remains open here.
+
+| Rank | Smallest patch that would improve $\theta^2$ | Candidate arrays after margin normalization | Survived projective identifications | Survived coordinate-support test |
+| ---: | ---: | ---: | ---: | ---: |
+| 3 | 14 | 28,784 | 0 | 0 |
+| 4 | 18 | 2,237,238 | 0 | 0 |
+| 5 | 23 | 2,222,110 | 12 | 0 |
+
+**Counting the arrays.** Let $U$ be a patch of order $u$ with a fitting matrix of rank at most $r$. Each triple of mutually nonadjacent rows $i,i+2,i+4$ contains at most $2r$ of its points. Restrict the matrix to that triple and translate its column-coordinate labels seven times. The direct sum gives a representation of $C_7$ with block size equal to the point count on the triple and rank at most $7r$. The bound $\mathcal H_f(C_7)=7/2$ gives the assertion. The same holds for columns. Intersecting a stable triple of rows with a stable triple of columns gives an independent rectangle, which contains at most $r$ points since its matrix is an identity after diagonal normalization.
+
+Write $w_i$ for the row counts and $d_i=2r-w_i-w_{i+2}-w_{i+4}$. Then $D=\sum_i d_i=14r-3u$ and
+$$
+w_i=(u-2D)/7+d_{i+1}+d_{i+2}.
+$$
+Subtract consecutive triple equations two sites apart and use $\sum_i w_i=u$ to obtain this formula. For the three orders in the table, $D$ is respectively $0,2,1$. The verifier enumerates all distributions of these deficits, applies rotations and reflections on the two axes independently, and exchanges the axes. It fills the arrays row by row, checking the margins and all 49 stable rectangles including those across the boundary. The counts need only cover every array up to the stated symmetries.
+
+**Eliminating the arrays.** Form a graph $Q$ by joining distinct patch vertices at which the fitting matrix must be zero in both directions. A rank-$r$ fit gives nonzero row functionals and column vectors in dimension $r$, paired nontrivially at each vertex. A clique in $Q$ gives independent row functionals and independent column vectors, because their mutual evaluation matrix is diagonal and nonsingular.
+
+For any clique of order $r-1$ in $Q$, the columns of all its common neighbors lie on one line and their row functionals lie on one line in the dual space. Identify those vertices, take the union of their required-zero neighbors, and repeat. If an identification forces a loop the original fit is impossible, since proportional copies must have nonzero evaluation. This eliminates every candidate in ranks three and four and all but twelve in rank five.
+
+For each remaining array, choose an $r$-clique as a coordinate basis, with the reciprocal dual basis after normalizing the diagonal. Each vertex has a set of allowed coordinate indices for both its row and column. Initially remove every index forced to zero by its required-zero relations with the basis. For another clique $A$ take the union $T$ of its allowed supports. If $|T|<|A|$, independence fails. If $|T|=|A|$, both its rows and columns span the respective coordinate spaces on $T$. Its common neighbors must omit $T$ from their supports. Repeating these deductions forces a contradiction on all twelve remaining arrays. The argument uses only vector spaces, duality and the zero pattern of the matrix.
+
+In rank one every patch is a clique, of size at most four. In rank two all neighbors of any vertex of $Q$ have proportional columns. Along an odd cycle this would make the column of a vertex proportional to that of its neighbor, contradicting the diagonal requirement. Thus $Q$ is bipartite and the patch is a union of two cliques of $H$, of total size at most eight. For larger patches at any of the excluded ranks, restrict to the indicated threshold order.
+
+The verifier also checks matrices coming from disjoint unit squares as positive controls and pairwise required zeros as negative controls. The exact catalogue uses Python. This finite search uses C++17 and runs on one worker. [Finite search](disjoint-boxes/or_square_patches.cpp) · [Exact replay](disjoint-boxes/or-square-patches-replay.txt)
+
+```sh
+c++ -O2 -std=c++17 disjoint-boxes/or_square_patches.cpp -o /tmp/c7-or-square-patches
+/tmp/c7-or-square-patches | cmp - disjoint-boxes/or-square-patches-replay.txt
+```
 
 Run `python3 verify.py --pairs` in the public research directory for the exact catalogue and codebook replay. Add `--mathlib-project PATH --repo PATH` to check the Lean modules and upstream sources. The upstream unconditional high-rate assertion remains open.
