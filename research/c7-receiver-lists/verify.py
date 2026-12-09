@@ -65,10 +65,10 @@ def run_lean(project, root, executable, separators=False):
             (stage / 'SeparatorColours.lean').write_bytes(extra_source)
             extra_log = check(['SeparatorColours.lean'])
     def audit(module, data, output):
-        pattern = rf"'SevenCycle\.{module}\.(\w+)' depends on axioms:\s*\[([^\]]*)\]"
+        pattern = rf"'SevenCycle\.{module}\.([\w.]+)' depends on axioms:\s*\[([^\]]*)\]"
         found = {name: sorted(a.strip() for a in axioms.split(',') if a.strip())
                  for name, axioms in re.findall(pattern, output)}
-        expected = set(re.findall(rb'^#print axioms (\w+)$', data, re.M))
+        expected = set(re.findall(rb'^#print axioms ([\w.]+)$', data, re.M))
         if not expected or {k.encode() for k in found} != expected or any(set(v)-ALLOWED for v in found.values()):
             raise ValueError(f'The {module} axiom audit did not match the source')
         return found

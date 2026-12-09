@@ -47,6 +47,10 @@
   },
   "constants": {
     "first_scale_passing_theta_test": 31,
+    "four_raw_three_check_bundle_boundary": [
+      186,
+      187
+    ],
     "impossibility_one_trit_per_units": 30,
     "max_average_hit_fraction": {
       "1": "77/250",
@@ -60,6 +64,24 @@
     ],
     "three_colourable_checks_per_unit_upper": "33/1000",
     "triangular_vector_upper": "139/43"
+  },
+  "full_input_tiles": {
+    "checks": 3,
+    "disjoint_private_cores": 343,
+    "inputs_in_designated_cores": 2401,
+    "largest_L_colourable_at_designated_check": {
+      "1": 686,
+      "2": 1372,
+      "3": 2058
+    },
+    "private_edges": [
+      13720,
+      12691,
+      14063
+    ],
+    "raw_inputs": 2401,
+    "smallest_possible_checks": 3,
+    "verified_near_pairs": 96040
   },
   "protected_cores": {
     "all_raw_inputs": 117649,

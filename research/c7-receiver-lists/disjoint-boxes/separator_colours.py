@@ -220,6 +220,56 @@ def triangle_free_example():
                 verified_distinct_pairs=len(pairs)*(len(pairs)-1)//2)
 
 
+def full_input_tiles():
+    # The seven shapes are a transversal for a three-dimensional kernel.
+    raw = [tuple(0 if a == c else 2 if near(a, c) else 1 for c in (0, 2, 4, 6)) for a in range(7)]
+    def syndrome(x):
+        return (x[0]+2*x[2]+4*x[3]) % 7
+    inverse = {syndrome(x): a for a, x in enumerate(raw)}
+    assert len(inverse) == 7
+    shifts1 = (0, 1, 0, 1, 0, 1, 0)
+    shifts2 = (0, 6, 0, 6, 6, 6, 0)
+    words = list(product(range(7), repeat=4))
+    outputs = {}
+    tiles = {}
+    for x in words:
+        a = inverse[syndrome(x)]
+        h = tuple((i-j) % 7 for i, j in zip(x, raw[a], strict=True))
+        assert syndrome(h) == 0
+        _, u, v, w = h
+        outputs[x] = (a, (2*u+v+2*w+shifts1[a]) % 7, (2*u+5*w+shifts2[a]) % 7)
+        tiles.setdefault(h, {})[a] = x
+    assert len(tiles) == 343 and all(len(t) == 7 for t in tiles.values())
+    at = {x: i for i, x in enumerate(words)}
+    graph = [[0]*len(words) for _ in range(3)]
+    near_pairs = 0
+    for x in words:
+        for diff in product((0, 1, 6), repeat=4):
+            y = plus(x, diff)
+            if at[x] >= at[y]:
+                continue
+            near_pairs += 1
+            far = [j for j in range(3) if not near(outputs[x][j], outputs[y][j])]
+            assert far
+            if len(far) == 1:
+                g = graph[far[0]]
+                g[at[x]] |= 1 << at[y]
+                g[at[y]] |= 1 << at[x]
+    assert near_pairs == 96040
+    for T in tiles.values():
+        assert all(graph[0][at[T[a]]] & (1 << at[T[b]]) for a, b in combinations(range(7), 2) if not near(a, b))
+    assert Counter(outputs[x][0] for x in words) == {a: 343 for a in range(7)}
+    # Adjacent rows of C7^2 project injectively to an independent set of at most three letters.
+    # This proves the two-check ceiling of floor(7*3/2)=10.
+    assert max(k for k in range(8) if any(all(not near(i, j) for i, j in combinations(v, 2))
+               for v in combinations(range(7), k))) == 3
+    assert 2**4 > (7*3)//2
+    return dict(raw_inputs=len(words), checks=3, smallest_possible_checks=3, verified_near_pairs=near_pairs,
+                private_edges=[sum(mask.bit_count() for mask in g)//2 for g in graph], disjoint_private_cores=len(tiles),
+                inputs_in_designated_cores=7*len(tiles),
+                largest_L_colourable_at_designated_check={L: 2*L*len(tiles) for L in (1, 2, 3)})
+
+
 THETA_LOW = Fraction(3317667, 1000000)
 THETA_UP = Fraction(33176673, 10000000)
 
@@ -229,6 +279,10 @@ def inequalities():
         return v**3+7*v**2-49*v+49
     assert 3 < THETA_LOW < THETA_UP and cubic(THETA_LOW) < 0 < cubic(THETA_UP)
     assert 3*THETA_UP**2579 < 7**1590 and 7**1643 < 3*THETA_LOW**2665
+    tight_low = Fraction(331766720, 100000000)
+    tight_up = Fraction(331766721, 100000000)
+    assert cubic(tight_low) < 0 < cubic(tight_up)
+    assert tight_up**15989 < 7**9854 and 7**9907 < tight_low**16075
     assert (THETA_UP**86/7**53)**1000 < (THETA_LOW/3)**33
     cases = [(1, Fraction(1, 32), Fraction(308, 1000)),
              (2, Fraction(3, 100), Fraction(61, 100)),
@@ -250,14 +304,15 @@ def inequalities():
                 impossibility_one_trit_per_units=30, first_scale_passing_theta_test=31,
                 three_colourable_checks_per_unit_upper='33/1000',
                 max_average_hit_fraction={L: str(p) for L, _, p in cases},
-                ternary_91_percent_tail_base='399/400', triangular_vector_upper=str(vector_upper))
+                ternary_91_percent_tail_base='399/400', triangular_vector_upper=str(vector_upper),
+                four_raw_three_check_bundle_boundary=[186,187])
 
 
 def main():
     seeds = Path(__file__).resolve().parent.parent/'phase-patterns'
     result = dict(constants=inequalities(), triangular_torus=torus_independence(),
                   code=five_site_code(), protected_cores=planted_cores(),
-                  triangle_free=triangle_free_example(),
+                  triangle_free=triangle_free_example(), full_input_tiles=full_input_tiles(),
                   seed_private_graphs={name: seed_cores(seeds/name) for name in ('seed367.json', 'seed367-distant.json')})
     print(json.dumps(result, indent=2, sort_keys=True))
 

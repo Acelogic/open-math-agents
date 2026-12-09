@@ -416,6 +416,74 @@ theorem strict_gap_of_no_hybrid (obs : NoHybrid31) :
     simpa [one_div] using mono
   exact cap.trans_lt ((by norm_num [upper] : upper<(3317667/1000000:ℝ)).trans theta_window.1)
 
+namespace DenseTile
+
+def syndrome (x : Word 4) : Fin 7 := x 0+2*x 2+4*x 3
+def digit (x : Word 4) : Fin 7 := (![2,1,3,0,6,4,5] : Fin 7 → Fin 7) (syndrome x)
+def firstShift : Fin 7 → Fin 7 := ![0,1,0,1,0,1,0]
+def secondShift : Fin 7 → Fin 7 := ![0,6,0,6,6,6,0]
+def lin (v : Word 4) : Word 3 := ![0, 2*v 1+v 2+2*v 3, 2*v 1+5*v 3]
+def offsets (a : Fin 7) : Word 3 := ![a,firstShift a,secondShift a]
+def check (x : Word 4) : Word 3 := lin (x-coreRaw (digit x))+offsets (digit x)
+def step (s : Fin 3) : Fin 7 := (![0,1,6] : Fin 3 → Fin 7) s
+
+theorem digit_core : ∀ a : Fin 7, digit (coreRaw a)=a := by decide +kernel
+
+private theorem syndrome_add (x h : Word 4) : syndrome (x+h)=syndrome x+syndrome h := by
+  simp only [syndrome,Pi.add_apply,mul_add]
+  ac_rfl
+
+private theorem lin_add (x h : Word 4) : lin (x+h)=lin x+lin h := by
+  funext j
+  fin_cases j <;> simp [lin,mul_add] <;> ac_rfl
+
+theorem check_translate (x h : Word 4) (zero : syndrome h=0) : check (x+h)=check x+lin h := by
+  have fixed : digit (x+h)=digit x := by simp [digit,syndrome_add,zero]
+  simp only [check,fixed,add_sub_right_comm,lin_add]
+  abel
+
+/-- Only 567 comparisons are needed after translating a raw point to the tile representative. -/
+theorem representatives : ∀ (a : Fin 7) (v : Fin 4 → Fin 3),
+    wn (check (coreRaw a)) (check (coreRaw a+(fun i => step (v i)))) → ∀ i, step (v i)=0 := by
+  decide +kernel
+
+theorem zero_error (x y : Word 4) (raw : wn x y) (out : wn (check x) (check y)) : x=y := by
+  have offset : ∀ a b : Fin 7, near a b → ∃ s : Fin 3, b=a+step s := by decide +kernel
+  choose v hv using fun i => offset _ _ (raw i)
+  let a := digit x
+  let h := x-coreRaw a
+  have inv : ∀ x : Fin 7, syndrome (coreRaw ((![2,1,3,0,6,4,5] : Fin 7 → Fin 7) x))=x := by decide +kernel
+  have zero : syndrome h=0 := by
+    have e : syndrome h+syndrome (coreRaw a)=syndrome x := by rw [←syndrome_add]; simp [h]
+    rw [show syndrome (coreRaw a)=syndrome x from inv _] at e
+    exact add_right_cancel (e.trans (zero_add _).symm)
+  let d : Word 4 := fun i => step (v i)
+  have ex : coreRaw a+h=x := by simp [h]
+  have ey : coreRaw a+d+h=y := by
+    rw [add_right_comm,ex]; exact funext fun i => (hv i).symm
+  have sep : wn (check (coreRaw a)) (check (coreRaw a+d)) := by
+    have cancel : ∀ u v c : Fin 7, near (u+c) (v+c) → near u v := by decide +kernel
+    rw [←ex,←ey,check_translate _ h zero,check_translate _ h zero] at out
+    exact fun i => cancel _ _ _ (out i)
+  have dz := representatives a v sep
+  exact funext fun i => by simpa [dz i] using (hv i).symm
+
+/-- Every translated tile contains the full private complementary seven-cycle at check zero. -/
+theorem private_every_tile (h : Word 4) (zero : syndrome h=0) (a b : Fin 7) (far : ¬near a b) :
+    wn (coreRaw a+h) (coreRaw b+h) ∧
+    ¬near (check (coreRaw a+h) 0) (check (coreRaw b+h) 0) ∧
+    ∀ j : Fin 3, j≠0 → near (check (coreRaw a+h) j) (check (coreRaw b+h) j) := by
+  have shift : ∀ u v c : Fin 7, near u v → near (u+c) (v+c) := by decide +kernel
+  have base : ∀ a b : Fin 7, ¬near a b →
+      ¬near (check (coreRaw a) 0) (check (coreRaw b) 0) ∧
+      ∀ j : Fin 3, j≠0 → near (check (coreRaw a) j) (check (coreRaw b) j) := by decide +kernel
+  have info := base a b far
+  rw [check_translate _ h zero,check_translate _ h zero]
+  exact ⟨fun i => shift _ _ _ ((core_raw_relation a b).mpr (Or.inr far) i),
+    by simpa [lin] using info.1,fun j hj => shift _ _ _ (info.2 j hj)⟩
+
+end DenseTile
+
 #print axioms subset_colour_bound
 #print axioms partial_colour_moment
 #print axioms trit_boundary
@@ -433,4 +501,6 @@ theorem strict_gap_of_no_hybrid (obs : NoHybrid31) :
 #print axioms bound_of_no_hybrid
 #print axioms upstream_of_no_hybrid
 #print axioms strict_gap_of_no_hybrid
+#print axioms DenseTile.zero_error
+#print axioms DenseTile.private_every_tile
 end SevenCycle.SeparatorColours

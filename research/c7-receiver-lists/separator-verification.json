@@ -59,6 +59,16 @@
     ],
     "separator_colours": {
       "axioms": {
+        "DenseTile.private_every_tile": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "DenseTile.zero_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
         "bound_of_no_hybrid": [
           "Classical.choice",
           "Quot.sound",
@@ -141,7 +151,7 @@
           "propext"
         ]
       },
-      "source_sha256": "2698bf1b60e1497804043527d7f48204fad75ed4dbd001c442924b0c77dc2db9"
+      "source_sha256": "3914c0d058e1f2e91366160016ab8d8318baab3684d6cd17e9c3c9deeac0c033"
     },
     "source_sha256": "46167c2339d89178e1b5cf366f2abf06e59925db1102d8dc325682f47cb25748",
     "support_sha256": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19",
@@ -158,5 +168,5 @@
       "statements/itp-shannon-capacity-c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e"
     }
   },
-  "separator_replay_sha256": "402893709d91d9200a9064c029103425a984cfba6eb3df5de7cd71a1b80b73d3"
+  "separator_replay_sha256": "5256de41c4886f9fc9d52841e87760cc7887fbfdbdbc7ca806cac87674341883"
 }
