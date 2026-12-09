@@ -1,0 +1,75 @@
+{
+  "exact_replay_sha256": "06b1abe42d3f49fb24f800852e780b8df6c6f4a29d8ea41b08c5f7f38970ba7c",
+  "lean": {
+    "axioms": {
+      "adaptive_arithmetic": [
+        "propext"
+      ],
+      "adaptive_certificate_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "block_log_constants": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "coupled_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "extension_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "mixed_projection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "repair_growth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "retained_independent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "small_block_charge": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unmatched_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "combined_development_sha256": "89c85c347b1c48658eeea4a1f6c06def123a5d00f3d6a9068891e757e06891f7",
+    "flags": [
+      "-DElab.async=false",
+      "-j1",
+      "-M12288"
+    ],
+    "source_sha256": "46167c2339d89178e1b5cf366f2abf06e59925db1102d8dc325682f47cb25748",
+    "support_sha256": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "upstream_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "upstream_proof_sha256": "c5b3076a57cd78821ffdb0ca7fa1f2825fa04804ae371ec2db7ff0797e1851a2",
+    "upstream_sources": {
+      "reductions/itp-shannon-capacity-c7.R2.H1.R1.lean": "64b779e0d8e8a98c39e5a16a8ae3c56e2072ee514eaab00d5d929d4769ddf3bd",
+      "reductions/itp-shannon-capacity-c7.R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8",
+      "statements/itp-shannon-capacity-c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e"
+    }
+  }
+}

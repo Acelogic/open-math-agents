@@ -1,0 +1,205 @@
+{
+  "actual_punctured_matchings": [
+    {
+      "erased_check": 0,
+      "matching_edges": 21,
+      "possible_edges": 49,
+      "unmatched_inputs": 7
+    },
+    {
+      "erased_check": 1,
+      "matching_edges": 21,
+      "possible_edges": 49,
+      "unmatched_inputs": 7
+    }
+  ],
+  "adaptive_masks": {
+    "check_sites": 3,
+    "different_chosen_subsets": 2,
+    "eligible_inputs": 49,
+    "inputs": 49,
+    "mask_labels": 4096,
+    "neighbor_cutoff": 3,
+    "selected_at_most": 1,
+    "selected_input_mask_incidences": 188160
+  },
+  "arithmetic": {
+    "above_lovasz": {
+      "checks": 61,
+      "chromatic_growth_per_transmitted_site_strictly_above": "10001/10000",
+      "guaranteed_list": 13,
+      "raw": 98
+    },
+    "adaptive_checks": {
+      "exceptional_fraction_at_most": "2*(99/100)^t",
+      "maximum_fraction_retained": "17/25",
+      "raw_distance": ">floor(d/100000)",
+      "surviving_neighbors_at_least": "2^(t/100)"
+    },
+    "optimal_repair_exponent": {
+      "guaranteed_list": 45,
+      "initial_margin_floors": {
+        "1": 51840138,
+        "2": 134361608583,
+        "3": 3049254,
+        "4": 7903195101,
+        "5": 179358
+      },
+      "seed_rate_estimate_fails_at": 44
+    },
+    "puncture": {
+      "checks": 3234,
+      "erased": 1,
+      "raw": 5194,
+      "raw_distance_strictly_above": "floor(d/100000)",
+      "retained": 8427,
+      "unmatched_fraction_at_most": "(10001/10000)^(-retained/7)"
+    },
+    "separated_blocks": {
+      "minimum_large_sites": "589*(5*t-25*k-7*g)/35",
+      "necessary_if_all_small": "5*t <= 25*k + 7*g",
+      "positive_surplus_cases": 1445,
+      "small_block_max_sites": 85
+    },
+    "target": {
+      "checks": 33,
+      "guaranteed_list": 13,
+      "raw": 53
+    }
+  },
+  "hash_extension_counts": {
+    "forbidden_triples": 4,
+    "full_admissible_hashes": 162,
+    "maximum_bucket_load": 4,
+    "palette": 3,
+    "partial_domains": 32,
+    "vertices": 5
+  },
+  "mixed_block_projection": {
+    "full_linear_inputs": 343,
+    "mixed_restrictions": [
+      {
+        "first": "fixed",
+        "independent_projected_words": 1,
+        "retained_sites": 2,
+        "second": "fixed"
+      },
+      {
+        "first": "fixed",
+        "independent_projected_words": 2,
+        "retained_sites": 2,
+        "second": "pair_or_clique"
+      },
+      {
+        "first": "fixed",
+        "independent_projected_words": 7,
+        "retained_sites": 3,
+        "second": "whole"
+      },
+      {
+        "first": "pair_or_clique",
+        "independent_projected_words": 3,
+        "retained_sites": 2,
+        "second": "fixed"
+      },
+      {
+        "first": "pair_or_clique",
+        "independent_projected_words": 6,
+        "retained_sites": 2,
+        "second": "pair_or_clique"
+      },
+      {
+        "first": "pair_or_clique",
+        "independent_projected_words": 21,
+        "retained_sites": 3,
+        "second": "whole"
+      },
+      {
+        "first": "whole",
+        "independent_projected_words": 49,
+        "retained_sites": 5,
+        "second": "fixed"
+      },
+      {
+        "first": "whole",
+        "independent_projected_words": 98,
+        "retained_sites": 5,
+        "second": "pair_or_clique"
+      },
+      {
+        "first": "whole",
+        "independent_projected_words": 343,
+        "retained_sites": 6,
+        "second": "whole"
+      }
+    ],
+    "single_check_supports": [
+      10,
+      8
+    ],
+    "singleton_supports_with_three_raw_changes": [
+      4,
+      2
+    ],
+    "support_on_both_checks": 8
+  },
+  "rooted_scalar_tuples": {
+    "2": 3,
+    "3": 7,
+    "4": 15,
+    "5": 31,
+    "6": 63
+  },
+  "seeds": {
+    "seed367-distant.json": {
+      "checked_list_sizes": [
+        1,
+        17
+      ],
+      "local_certificate_sizes": {
+        "5": 367
+      },
+      "occupied_subboxes_per_shape": {
+        "0": 367,
+        "1": 734,
+        "2": 1468,
+        "3": 2936,
+        "4": 5872,
+        "5": 11744
+      },
+      "sha256": "f0356a70612d8f524f951300f3d4f9e596ad46668f34b4ccb8127e55e33f04bb",
+      "words": 367
+    },
+    "seed367.json": {
+      "checked_list_sizes": [
+        1,
+        17
+      ],
+      "local_certificate_sizes": {
+        "5": 367
+      },
+      "occupied_subboxes_per_shape": {
+        "0": 367,
+        "1": 734,
+        "2": 1468,
+        "3": 2936,
+        "4": 5872,
+        "5": 11744
+      },
+      "sha256": "0724657fef0d9878069ece202171392d7e15ed0d0b0f8149f9d777e63027e86b",
+      "words": 367
+    }
+  },
+  "small_encoder": {
+    "conflicting_pairs": 7,
+    "exact_repair_colors": 2,
+    "list_histogram": {
+      "0": 1645,
+      "1": 728,
+      "2": 28
+    },
+    "pair_receiver_incidences": 28,
+    "raw_inputs": 49,
+    "received_words": 2401
+  }
+}
