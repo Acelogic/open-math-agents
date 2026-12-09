@@ -1,0 +1,55 @@
+{
+  "binary_types": {
+    "1": {
+      "excluded_order": 5,
+      "maximal_type_cliques_by_size": {
+        "1": 1
+      },
+      "states": 4,
+      "types": 1
+    },
+    "2": {
+      "excluded_order": 9,
+      "maximal_type_cliques_by_size": {
+        "3": 8
+      },
+      "states": 86,
+      "types": 6
+    },
+    "3": {
+      "excluded_order": 13,
+      "maximal_type_cliques_by_size": {
+        "6": 700,
+        "7": 120,
+        "8": 84
+      },
+      "states": 3091006,
+      "types": 28
+    }
+  },
+  "seven_cycle_products": {
+    "disjunctive": {
+      "clique_number": 4,
+      "maximal_cliques_by_size": {
+        "4": 1715
+      },
+      "sharp_patch_sizes": [
+        4,
+        8,
+        12
+      ]
+    },
+    "strong": {
+      "clique_number": 4,
+      "maximal_cliques_by_size": {
+        "4": 49
+      },
+      "sharp_patch_sizes": [
+        4,
+        8,
+        12
+      ]
+    }
+  },
+  "uncovered_fraction_base": "193/200"
+}
