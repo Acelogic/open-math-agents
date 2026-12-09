@@ -1,0 +1,51 @@
+# How many differences must a pair of seven-cycle checks separate?
+
+At the submitted dimensions, choose any disjoint pairs among the $33t$ output checks of a zero-error encoder on $53t$ raw letters. Assign every distinct confusable raw pair to a block that separates it, allowing the unpaired checks as blocks too. A two-check block can separate in 20 ways, counting a difference vector and its negative together. If $q$ blocks use **at most eleven** of these differences, then **$12q<t$**. For $t\le12$, every choice of two checks must exhibit at least twelve different differences on pairs for which all the other checks are near. This follows by assigning pairs to other checks first. These conditions on a hypothetical encoder leave the unrestricted collision theorem open. [Upstream reduction](https://github.com/lefttosolve2/open-math-agents/pull/241544)
+
+## The complete two-site calculation
+
+Let $P=C_7\boxtimes C_7$ on $\mathbb F_7^2$. Its four undirected nonzero confusable differences have representatives $(0,1),(1,-1),(1,0),(1,1)$. Write $G_S$ for the graph obtained by making any subset $S$ of the remaining 20 differences confusable at every translate. A difference here includes its magnitude, so $(2,2)$ and $(3,3)$ specify different classes. Put $\theta=7\cos(\pi/7)/(1+\cos(\pi/7))$.
+
+Of all $2^{20}=1,048,576$ choices, exactly **3,639** have $\vartheta(G_S)=\theta^2$. All other choices strictly decrease the Lovász number. Every one-class addition preserves the value. Of the 190 two-class additions, 20 decrease it. The number of equality cases by the number of added differences is
+
+| Added differences | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 or more |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Equality cases | 1 | 20 | 170 | 698 | 1,237 | 936 | 442 | 120 | 15 | 0 |
+
+The minimal strict sets consist of 20 pairs, 156 triples, 277 quadruples and 90 sets of five. Thus each strict case has a witness using at most five added differences. Every strict case has a certified upper bound below $10.992$. With at least nine added differences the bound improves to $2450000000/231593647<10.579$, compared with $\theta^2=11.006915699\ldots$. These rational numbers are upper bounds. The classification determines equality or strict decrease exactly. [Certificates](disjoint-boxes/paired-direction-certificates.json) · [Exact output](disjoint-boxes/paired-checks-replay.json)
+
+One example connects to the existing matched-pair construction. Adding $(3,3)$ and $(3,-3)$ together permits two simultaneous length-three jumps and gives a bound below $9.256$. Adding just one of these classes leaves the value unchanged. The invertible map $(u,v)\mapsto(3(u+v),3(u-v))$ identifies the joint graph with the graph joining points at Lee distance at most two on the $7\times7$ torus. In this form the two additional classes are $(2,0)$ and $(0,2)$. A matched-pair window of five points gives the simpler upper bound $49/5$. The same joint Fourier certificate improves it. [Lee-metric codes](https://arxiv.org/abs/1103.3933)
+
+## Proof and exact replay
+
+The method uses the Fourier formulation of the Lovász number for abelian Cayley graphs. We tested classes jointly and supplied a certificate for each extreme case. This mirrors the simultaneous-edit method used in Feng's lower-bound construction. [DeCorte, de Laat and Vallentin](https://arxiv.org/abs/1307.5703) · [Feng's joint-edit search](https://github.com/kelvinfkr/tao-9a-certificate-20261207/tree/0cc9ad59538b87a8c089091a45f668d2ecd75fc8)
+
+For an upper bound, take a real symmetric translation-invariant matrix $K$ with diagonal one, supported on the allowed differences, and verify all its Fourier eigenvalues are positive. If its constant row sum is $r$, then $K-(r/49)J$ is positive semidefinite. For a feasible matrix $Y$ in the primal theta program, $\operatorname{tr} Y=1$ and $Y$ vanishes on graph edges, so $1=\langle K,Y\rangle\ge (r/49)\langle J,Y\rangle$. This gives $\vartheta(G_S)\le49/r$. Each strict certificate lists rational off-diagonal entries. A certificate for $S$ also works for every superset.
+
+For the lower bound in an equality case, the checker constructs
+$$
+F(d)=1+\sum_k y_k\cos(2\pi k\cdot d/7),\qquad y_k\ge0.
+$$
+The real matrix $F(x-y)$ is positive semidefinite, has row sum 49, vanishes at all required nonzero confusable differences, and has diagonal $(7/\theta)^2$. Dividing it by its trace gives a primal feasible value $\theta^2$. Monotonicity and $\vartheta(P)=\theta^2$ give equality. This witness works for every subset. The certificate specifies the frequencies and the checker solves the vanishing equations exactly. Its arithmetic takes place in $\mathbb Q(\beta)$, where $\beta=2\cos(2\pi/7)$ satisfies $\beta^3+\beta^2-2\beta-1=0$. A rational isolating interval verifies every sign. The checker expands coordinate symmetries, propagates both certificate families, and verifies that they classify every mask without overlap. The replay uses 47 representatives on the equality side and 149 on the strict side. [Standard-library verifier](disjoint-boxes/paired_checks.py)
+
+## From a local matrix to an encoder bound
+
+For any block, add precisely the differences that never occur on a pair assigned to it. Every two distinct codewords remain distinguishable in their assigned block or an ordinary coordinate. Thus the code is independent for the strong product of these enlarged block graphs and the ordinary seven-cycles. Tensoring the local matrices bounds its size by the product of their Lovász bounds. With at most eleven used directions on $q$ blocks this gives
+$$
+7^{53t}\le (10.579)^q\theta^{86t-2q}.
+$$
+The exact comparison $10.579\,\theta^{1030}<7^{636}$ gives $12q<t$. The same bound holds on any retained subset after replacing the left side by its cardinality. Consequently it would suffice to prove that every hypothetical large-scale encoder can retain a $\exp(-o(t))$ fraction of its messages and find $q\ge t/12$ disjoint such blocks for an allocation on the retained set. This thinning assertion is open. The Lean module checks the general product bound and the numerical implication. The finite catalogue has a separate exact Python replay. [Lean source](disjoint-boxes/PairedChecks.lean)
+
+A different use of the number eleven concerns labels. If a single proper eleven-coloring handles all assigned edges in each of $q$ disjoint pairs, then $7^{53t}\le11^q\theta^{86t-2q}$ and $4q<21t$. Here an entire block receives eleven labels. The directional theorem counts which of the physical symbol differences separate pairs. [Two coloring bounds](disjoint-boxes/PairedChecks.lean)
+
+## What attaining the threshold of twelve would mean
+
+In all 15 equality patterns with exactly eight added directions, $G_S$ is linearly isomorphic to the disjunctive product $H=C_7\vee C_7$. In $H$ two vertices are adjacent if at least one of their coordinates is cyclically adjacent. The replay enumerates invertible pairs of linear forms $a,b$ over $\mathbb F_7$. It keeps the pairs for which each original confusable difference has $a(d)=\pm1$ or $b(d)=\pm1$ and checks equality of the resulting 15 masks with the certificate list.
+
+This identifies an asymptotic subcase. There exist codes on $2p$ ordinary coordinates with rate tending to $\theta$, with a pairing and allocation using at most twelve directions on all but $o(p)$ blocks, **if and only if** $\Theta(H)=\theta^2$. Indeed any fixed positive fraction of strict blocks costs exponentially, since their individual costs are uniformly below $10.992<\theta^2$. The remaining minimum-size equality blocks each become $H$ after the indicated change of coordinates. Fixing the $o(p)$ exceptional blocks loses a factor at most $49^{o(p)}$. Conversely, every code for $H^{\boxtimes p}$ is already a code for $P^{\boxtimes p}$ and has an allocation using at most twelve directions at every block. The full seven-cycle problem also allows more directions on a positive fraction of the blocks.
+
+## Checks on actual codes
+
+Both 367-word, five-site codebooks use all twenty private directions at all ten coordinate pairs. For each pair and direction the verifier builds a matching of word pairs having that difference and remaining near everywhere else. Eliminating that direction requires deleting at least one endpoint per matching edge. Eliminating any nine directions therefore costs at least the ninth-smallest matching size. Across the twenty checks on the two codebooks these certified lower bounds range from **135 to 151 deletions out of 367**. These are lower bounds on the deletion cost. They do not assume that the greedy matchings are maximum. [Per-pair readback](disjoint-boxes/paired-checks-replay.json)
+
+Run `python3 verify.py --pairs` in the public research directory for the exact catalogue and codebook replay. Add `--mathlib-project PATH --repo PATH` to check the Lean modules and upstream sources. The upstream unconditional high-rate assertion remains open.
