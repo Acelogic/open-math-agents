@@ -1,0 +1,149 @@
+{
+  "code": {
+    "adjacent_raw_pairs": 4459,
+    "all_distinct_pairs": 58653,
+    "first_separator_edges": [
+      [
+        3087,
+        1372
+      ],
+      [
+        1715,
+        2744
+      ]
+    ],
+    "hit_histograms": {
+      "1": {
+        "0": 175,
+        "1": 140,
+        "2": 28
+      },
+      "2": {
+        "0": 63,
+        "1": 168,
+        "2": 112
+      },
+      "3": {
+        "0": 7,
+        "1": 84,
+        "2": 252
+      }
+    },
+    "largest_induced_L_colourable": {
+      "1": 98,
+      "2": 196,
+      "3": 294
+    },
+    "messages": 343,
+    "private_edges": [
+      1715,
+      1372
+    ],
+    "private_second_maps_to_torus": true,
+    "triangular_planes_per_private_graph": [
+      7,
+      7
+    ]
+  },
+  "constants": {
+    "first_scale_passing_theta_test": 31,
+    "impossibility_one_trit_per_units": 30,
+    "max_average_hit_fraction": {
+      "1": "77/250",
+      "2": "61/100",
+      "3": "909/1000"
+    },
+    "ternary_91_percent_tail_base": "399/400",
+    "theta_rational_bracket": [
+      "3317667/1000000",
+      "33176673/10000000"
+    ],
+    "three_colourable_checks_per_unit_upper": "33/1000",
+    "triangular_vector_upper": "139/43"
+  },
+  "protected_cores": {
+    "all_raw_inputs": 117649,
+    "check_sites": 8,
+    "common_noncubic_face": 16,
+    "overridden": 72,
+    "pairs_certified": 6920584776,
+    "private_core_edges_per_check": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "raw_sites": 6
+  },
+  "seed_private_graphs": {
+    "seed367-distant.json": [
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1670
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1669
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1672
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1673
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1671
+      }
+    ],
+    "seed367.json": [
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1670
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1673
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1669
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1672
+      },
+      {
+        "complementary_cycles": 0,
+        "private_edges": 1668
+      }
+    ]
+  },
+  "triangle_free": {
+    "auxiliary_nonconstant_eigenvalues": [
+      -3,
+      2
+    ],
+    "auxiliary_vertices": 50,
+    "common_neighbor_identity": "A^2=6I+J-A",
+    "private_edges": 4900,
+    "private_vertices": 350,
+    "triangles": 0,
+    "verified_distinct_pairs": 61075
+  },
+  "triangular_torus": {
+    "independence": 14,
+    "maxima_over_first_rows": {
+      "12": 1,
+      "13": 14,
+      "14": 14
+    },
+    "valid_rows": 29
+  }
+}

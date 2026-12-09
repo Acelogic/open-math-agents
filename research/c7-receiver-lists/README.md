@@ -1,5 +1,7 @@
 # Receiver lists and disjoint collisions for the seven-cycle
 
+The [separator-color results](SEPARATOR-COLOURS.md) give the one-in-31 trit reduction, the forced four-color bounds at the submitted rate, and a triangle-free obstruction to local Lovász tests. Run `python3 verify.py --separators` to include their finite replay.
+
 Write $A_n=\alpha(C_7^{\boxtimes n})$, $\Theta=\lim A_n^{1/n}$, $\theta=7\cos(\pi/7)/(1+\cos(\pi/7))$ and $b_0=7^{53/86}$. A systematic map sends $x$ to $(x,F(x))$. Two words are confusable if they differ by zero or one around the cycle at every site. Each received word specifies a cube $Q_z=z+\{0,1\}^n$ of possible senders. Every clique of confusable words fits a single such cube, since this holds separately at each site of $C_7$. The receiver list size is the largest number of codewords in one cube. A repair coloring assigns different colors to each pair of distinct confusable codewords. Its smallest size is the chromatic number of their confusability graph. [Submitted seven-cycle reduction](https://github.com/lefttosolve2/open-math-agents/pull/241544) · [Elias on list decoding](https://doi.org/10.1109/18.21233)
 
 ## A necessary condition at the submitted dimensions

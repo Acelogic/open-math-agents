@@ -22,7 +22,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def run_lean(project, root, executable):
+def run_lean(project, root, executable, separators=False):
     if (project / 'lean-toolchain').read_text().strip() != 'leanprover/lean4:v4.33.1':
         raise ValueError('The replay requires the pinned Lean 4.33.1 project')
     lean = executable or subprocess.check_output(['elan', 'which', 'lean'], cwd=project, text=True).strip()
@@ -59,19 +59,31 @@ def run_lean(project, root, executable):
         (stage / 'ErasureOrthogonal.lean').write_bytes(support)
         check(['-o', 'ErasureOrthogonal.olean', 'ErasureOrthogonal.lean'])
         (stage / 'ReceiverLists.lean').write_bytes(source)
-        log = check(['ReceiverLists.lean'])
-    audits = {name: sorted(filter(None, (a.strip() for a in axioms.split(','))))
-              for name, axioms in re.findall(r"'SevenCycle\.ReceiverLists\.(\w+)' depends on axioms:\s*\[([^\]]*)\]", log)}
-    expected = set(re.findall(rb'^#print axioms (\w+)$', source, re.M))
-    if {k.encode() for k in audits} != expected or any(set(items)-ALLOWED for items in audits.values()):
-        raise ValueError('The Lean axiom audit did not match the source')
+        log = check(['-o', 'ReceiverLists.olean', 'ReceiverLists.lean'] if separators else ['ReceiverLists.lean'])
+        if separators:
+            extra_source = (SOURCE / 'SeparatorColours.lean').read_bytes()
+            (stage / 'SeparatorColours.lean').write_bytes(extra_source)
+            extra_log = check(['SeparatorColours.lean'])
+    def audit(module, data, output):
+        pattern = rf"'SevenCycle\.{module}\.(\w+)' depends on axioms:\s*\[([^\]]*)\]"
+        found = {name: sorted(a.strip() for a in axioms.split(',') if a.strip())
+                 for name, axioms in re.findall(pattern, output)}
+        expected = set(re.findall(rb'^#print axioms (\w+)$', data, re.M))
+        if not expected or {k.encode() for k in found} != expected or any(set(v)-ALLOWED for v in found.values()):
+            raise ValueError(f'The {module} axiom audit did not match the source')
+        return found
+    audits = audit('ReceiverLists', source, log)
     accepted = re.search(r"'OMA\.solution' depends on axioms:\s*\[([^\]]*)\]", upstream_log)
     if accepted is None or set(a.strip() for a in accepted.group(1).split(','))-ALLOWED:
         raise ValueError('Unexpected upstream proof axiom audit')
-    return dict(toolchain='leanprover/lean4:v4.33.1', flags=FLAGS, source_sha256=sha(source),
+    report = dict(toolchain='leanprover/lean4:v4.33.1', flags=FLAGS, source_sha256=sha(source),
                 upstream_proof_sha256=sha(upstream), upstream_axioms=sorted(a.strip() for a in accepted.group(1).split(',')),
                 support_sha256=sha(support), combined_development_sha256=sha(combined), axioms=audits,
                 upstream_sources={name: sha((root / name).read_bytes()) for _, name in sources})
+    if separators:
+        report['separator_colours'] = dict(source_sha256=sha(extra_source),
+                                          axioms=audit('SeparatorColours', extra_source, extra_log))
+    return report
 
 
 def main():
@@ -79,13 +91,19 @@ def main():
     parser.add_argument('--mathlib-project', type=Path, help='Prepared formal-conjectures checkout with its compiled Mathlib')
     parser.add_argument('--repo', type=Path, default=HERE.parents[1], help='Left to Solve source checkout')
     parser.add_argument('--lean', help='Lean 4.33.1 executable, defaulting to the project toolchain')
+    parser.add_argument('--separators', action='store_true', help='Include the separator-color bounds and constructions')
     args = parser.parse_args()
     raw = subprocess.check_output([sys.executable, '-I', str(SOURCE / 'receiver_lists.py')])
     if raw != (SOURCE / 'receiver-lists-replay.json').read_bytes():
         raise ValueError('Exact arithmetic or one of the finite encoders differs from the saved replay')
     report = dict(exact_replay_sha256=sha(raw))
+    if args.separators:
+        extra = subprocess.check_output([sys.executable, '-I', str(SOURCE / 'separator_colours.py')])
+        if extra != (SOURCE / 'separator-colours-replay.json').read_bytes():
+            raise ValueError('The separator-color finite replay differs from its saved output')
+        report['separator_replay_sha256'] = sha(extra)
     if args.mathlib_project:
-        report['lean'] = run_lean(args.mathlib_project.resolve(), args.repo.resolve(), args.lean)
+        report['lean'] = run_lean(args.mathlib_project.resolve(), args.repo.resolve(), args.lean, args.separators)
     print(json.dumps(report, indent=2, sort_keys=True))
 
 
