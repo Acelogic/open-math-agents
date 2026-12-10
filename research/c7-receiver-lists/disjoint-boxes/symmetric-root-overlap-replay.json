@@ -1,0 +1,26 @@
+{
+  "1": {
+    "constructive_pair_weight_at_least": "10.008999",
+    "high_rate_requirement_at_most": "9.602226"
+  },
+  "2": {
+    "constructive_pair_weight_at_least": "8.824004",
+    "high_rate_requirement_at_most": "8.395123"
+  },
+  "3": {
+    "constructive_pair_weight_at_least": "8.176811",
+    "high_rate_requirement_at_most": "7.857509"
+  },
+  "4": {
+    "constructive_pair_weight_at_least": "7.833502",
+    "high_rate_requirement_at_most": "7.587469"
+  },
+  "5": {
+    "constructive_pair_weight_at_least": "7.654030",
+    "high_rate_requirement_at_most": "7.438739"
+  },
+  "all_arities_at_least_five": {
+    "constructive_pair_weight_at_least": "7.451039",
+    "high_rate_requirement_at_most": "7.438739"
+  }
+}

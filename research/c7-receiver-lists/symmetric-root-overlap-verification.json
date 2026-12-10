@@ -1,0 +1,23 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SymmetricRootOverlap.lean",
+  "sha256": "7b4dd94d6e7f62e7a603e31c97d0a0402dabfa4660af008d55fe320963fcdd06",
+  "dependencies": {},
+  "olean_sha256": "bed95793dcf1b7bffa35dd3e94e2bf9d80a83223788fd5fa0d8c1b80c690665c",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 58,
+  "end_memory_free_percent": 58,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SymmetricRootOverlap.channel_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SymmetricRootOverlap.common_box_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SymmetricRootOverlap.product_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SymmetricRootOverlap.necessary_total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
