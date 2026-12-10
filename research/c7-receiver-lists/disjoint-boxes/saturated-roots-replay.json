@@ -1,0 +1,35 @@
+{
+  "B": [
+    "3.3176298",
+    "3.3176299"
+  ],
+  "candidate_ordinary_density_times_seven_lower_certificate": [
+    "3.3176345",
+    "3.3176346"
+  ],
+  "ordinary_cycle_labelings": 360,
+  "other_strong_sites_root_counts": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1
+  ],
+  "root_ordinary_rate_lower_certificate": [
+    "2.6245933",
+    "2.6245934"
+  ],
+  "root_rate_exact": [
+    "2.4187138",
+    "2.4187139"
+  ],
+  "schedule_count_divided_by_schedules_per_word_rate": [
+    "1.3716503",
+    "1.3716504"
+  ],
+  "strong_charts": 420,
+  "strong_phase_fixed_six_fraction": "3/28",
+  "weak_charts": 35
+}
