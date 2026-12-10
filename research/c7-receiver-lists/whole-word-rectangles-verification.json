@@ -1,0 +1,28 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "WholeWordRectangles.lean",
+  "sha256": "a69990894b45ccd199b2501c4c3850145f09dee9bf15f522c81b0e4cd41fd85a",
+  "dependencies": {},
+  "olean_sha256": "560e20f1ff6ef24d5393b448b8c2b749fdbc29ca4343ccc0b24ada45d9644990",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 61,
+  "end_memory_free_percent": 60,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.WholeWordRectangles.box_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.decoded_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.continuations_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.four_word_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.count_of_average_score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.edge_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.marked_chart_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.uniform_log_score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.WholeWordRectangles.one_in_seventy_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

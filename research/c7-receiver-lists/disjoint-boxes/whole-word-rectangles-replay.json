@@ -1,0 +1,61 @@
+{
+  "all_rectangles_ceiling": [
+    "73.5194742",
+    "73.5194743"
+  ],
+  "calibrated_reachable_strong_prefixes": 136,
+  "calibrated_rectangle_exact_threshold": [
+    "72.93933378",
+    "72.93933379"
+  ],
+  "calibrated_three_word_prefix_ceiling": [
+    "27.4763593",
+    "27.4763594"
+  ],
+  "certified_one_anchor_coverage_times_seven_lower_bound": [
+    "3.361592",
+    "3.361593"
+  ],
+  "fixed_prefix_attainable_extension_rates": {
+    "2": [
+      "7.5960864",
+      "7.5960865"
+    ],
+    "3": [
+      "2.6546214",
+      "2.6546215"
+    ]
+  },
+  "fixed_raw_histogram_ceiling": [
+    "73.2783414",
+    "73.2783415"
+  ],
+  "forced_at_B_for_fixed_histogram": [
+    "73.1129884",
+    "73.1129885"
+  ],
+  "forced_at_working_cut_for_fixed_histogram": [
+    "73.1051170",
+    "73.1051171"
+  ],
+  "native_whole_role_type_only_minimax": [
+    "73.519471",
+    "73.519475"
+  ],
+  "phases": {
+    "strong": {
+      "configurations": 467,
+      "dihedral_orbits": 95,
+      "edge_types": 14
+    },
+    "weak": {
+      "configurations": 58,
+      "dihedral_orbits": 19,
+      "edge_types": 7
+    }
+  },
+  "specified_last_bit_frequency": "15/56",
+  "strong_nondeterministic_predictor_rows": 233,
+  "sufficient_rms_change_in_last_bit_probability": "1/70",
+  "sufficient_uniform_log_score_gain_for_working_cut": "1/9000 nat per physical site"
+}
