@@ -63,6 +63,8 @@ by $8\cdot6^{36}2^{477}<7^{258}$. The next argument preserves this exclusion tog
 
 Lean 4.33.1 checks the agreement bound for every positive scale, the 272-message bound at scale one, and preservation of separating differences after keeping one member of each check pair. The checker used one worker and a 12 GiB ceiling. Its four axiom reports and the source hash are in the receipt. [Lean module](disjoint-boxes/PairAgreement.lean) · [Guarded verification](pair-agreement-verification.json)
 
+A single encoder can also satisfy the overlap requirement on many chosen domains. For every scale it can work on the union of any $7^t$ binary input cubes, and the same holds when each cube is enlarged to a product of six-letter sets. A larger-domain construction allows $31t$ full coordinates per chosen box at sufficiently large scales. [Simultaneous encoders on overlapping boxes](INPUT-BOX-FAMILIES.md)
+
 ## Preserving the exact marginals
 
 Call a table good if it passes all masks, violates at least one of the specified triangle identities, and has no nine-message agreement in the chosen cube and pairing. Conditioning alone could change its prescribed pair laws. The following convexity argument preserves them exactly.

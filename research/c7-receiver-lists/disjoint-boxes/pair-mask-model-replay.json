@@ -1,6 +1,14 @@
 {
   "cube_agreement_lower_at_scale_one": 272,
   "cube_agreement_lower_base": 100,
+  "input_box_families": {
+    "all_coordinates_restricted_family_base": 7,
+    "family_size_at_first_large_scale": 65536,
+    "family_size_exponent_denominator": 128,
+    "full_raw_coordinates_per_scale": 31,
+    "large_scale_starts_at": 2048,
+    "separated_output_words_at_scale_one": 65972075856968763
+  },
   "masked_pair_probability_prefactor": "1/594",
   "raw_message_count_at_scale_one": 616873509628062366290756156815389726793178407,
   "retained_independence_fraction_base": "1/4",

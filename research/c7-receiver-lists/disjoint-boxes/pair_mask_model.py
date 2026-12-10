@@ -121,6 +121,37 @@ def verify_all_scales():
     }
 
 
+def verify_input_boxes(algebra):
+    seed_path = (
+        Path(__file__).resolve().parent.parent / "phase-patterns" / "seed367.json"
+    )
+    algebra.seed(seed_path)
+    for missing in range(7):
+        colors = {j: ((j - missing - 1) % 7) % 2 for j in range(7) if j != missing}
+        for j in colors:
+            adjacent = (j + 1) % 7
+            if adjacent in colors:
+                assert colors[j] != colors[adjacent]
+    palette = 367**6 * 3**3
+    assert palette > 7 * 2**53
+    assert 3**5 < 367 < Fraction(7, 2) ** 5
+    assert Fraction(6, 7) ** 4 > Fraction(1, 2)
+    assert Fraction(367**64, 2**110 * 7**155) > Fraction(65, 64) ** 5
+    assert Fraction(129, 128) ** 128 > 2
+    assert Fraction(65, 64) / Fraction(129, 128) == Fraction(130, 129)
+    first_scale = 2048
+    assert Fraction(130, 129) ** first_scale > 4 * (62 * first_scale + 2)
+    assert 62 * first_scale + 2 > 129 * 62
+    return {
+        "separated_output_words_at_scale_one": palette,
+        "all_coordinates_restricted_family_base": 7,
+        "full_raw_coordinates_per_scale": 31,
+        "family_size_at_first_large_scale": 2 ** (first_scale // 128),
+        "large_scale_starts_at": first_scale,
+        "family_size_exponent_denominator": 128,
+    }
+
+
 if __name__ == "__main__":
     algebra = load_algebra()
     verify_fourier(algebra)
@@ -128,6 +159,7 @@ if __name__ == "__main__":
     assert len(directions) == 20
     assert all(abs(x) >= 2 or abs(y) >= 2 for x, y in directions)
     report = verify_all_scales()
+    report["input_box_families"] = verify_input_boxes(algebra)
     report["two_letter_fourier_coefficients_checked"] = 49
     report["two_check_difference_classes"] = len(directions)
     print(json.dumps(report, indent=2, sort_keys=True))
