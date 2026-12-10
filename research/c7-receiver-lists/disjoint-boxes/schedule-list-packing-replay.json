@@ -1,0 +1,128 @@
+{
+  "forced_distinct_serving_words": [
+    "3.3176298",
+    "3.3176299"
+  ],
+  "packing": [
+    "1.2054025",
+    "1.2054026"
+  ],
+  "pair_type": {
+    "auxiliary_density_times_seven": [
+      "3.3180916",
+      "3.3180917"
+    ],
+    "ordinary_density_times_seven": [
+      "3.3708154",
+      "3.3708155"
+    ],
+    "sharp_actual_candidate_base": [
+      "2.9148461",
+      "2.9148462"
+    ]
+  },
+  "true_full_degree_words_with_many_pair_completion_schedules": [
+    "2.4402699",
+    "2.4402700"
+  ],
+  "twenty_four_schedule_certificates": {
+    "actual_fully_serving_candidates_at_24": [
+      "1.8016908",
+      "1.8016909"
+    ],
+    "auxiliary_shared_word_density_times_seven": [
+      "3.4439518",
+      "3.4439519"
+    ],
+    "full_service_multiplicative_gain_for_all_k_ge_24": [
+      "1.0380759",
+      "1.0380760"
+    ],
+    "ordinary_extension_density_times_seven": [
+      "3.3230695",
+      "3.3230696"
+    ],
+    "ordinary_shared_word_density_times_seven": [
+      "3.9579287",
+      "3.9579288"
+    ]
+  },
+  "typical_pair_strong_pin_intersection": "11/448",
+  "typical_pair_weak_agreement": "13/28",
+  "typical_shared_candidates": {
+    "1": [
+      "3.0929907",
+      "3.0929908"
+    ],
+    "17": [
+      "1.9080365",
+      "1.9080366"
+    ],
+    "18": [
+      "1.8788956",
+      "1.8788957"
+    ],
+    "2": [
+      "2.9144403",
+      "2.9144404"
+    ],
+    "24": [
+      "1.7356059",
+      "1.7356060"
+    ],
+    "3": [
+      "2.7680949",
+      "2.7680950"
+    ],
+    "5": [
+      "2.5410909",
+      "2.5410910"
+    ],
+    "8": [
+      "2.3027660",
+      "2.3027661"
+    ],
+    "limit": [
+      "1.0465600",
+      "1.0465601"
+    ]
+  },
+  "unconditioned_double_count": {
+    "1": [
+      "3.0929907",
+      "3.0929908"
+    ],
+    "2": [
+      "2.8835621",
+      "2.8835622"
+    ],
+    "3": [
+      "2.6883140",
+      "2.6883141"
+    ],
+    "5": [
+      "2.3365840",
+      "2.3365841"
+    ],
+    "8": [
+      "1.8933612",
+      "1.8933613"
+    ],
+    "17": [
+      "1.0073716",
+      "1.0073717"
+    ],
+    "18": [
+      "0.9391618",
+      "0.9391619"
+    ],
+    "24": [
+      "0.6166583",
+      "0.6166584"
+    ]
+  },
+  "uniform_per_word_service": [
+    "1.1237839",
+    "1.1237840"
+  ]
+}
