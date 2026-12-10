@@ -1,0 +1,73 @@
+{
+  "growth_bases": {
+    "one_half_pattern_count": [
+      "2.6482049",
+      "2.6482050"
+    ],
+    "simultaneous_rich_bridges_constructed": [
+      "1.9396640",
+      "1.9396641"
+    ],
+    "bulk_four_tuple_cap": [
+      "57.5476928",
+      "57.5476929"
+    ],
+    "one_step_row_cap": [
+      "21.7308302",
+      "21.7308303"
+    ],
+    "one_prescribed_bridge_cap": [
+      "8.2058716",
+      "8.2058717"
+    ],
+    "two_step_cap": [
+      "472.2289815",
+      "472.2289816"
+    ],
+    "two_step_count_from_rich_bridges": [
+      "345.8816843",
+      "345.8816844"
+    ],
+    "two_step_lower_using_published_c7_rate": [
+      "439.6362484",
+      "439.6362485"
+    ],
+    "seven_times_ordinary_endpoint_density": [
+      "3.4546866",
+      "3.4546867"
+    ],
+    "seven_times_ordinary_completion_density": [
+      "3.3186262",
+      "3.3186263"
+    ],
+    "rich_bridge_ceiling_with_seed_size_final_library": [
+      "2.5887088",
+      "2.5887089"
+    ],
+    "rich_bridge_ceiling_with_five_site_size_final_library": [
+      "2.6317110",
+      "2.6317111"
+    ],
+    "finite_bridge_ceiling_with_five_site_library_and_row_tolerance": [
+      "2.6358906",
+      "2.6358907"
+    ],
+    "libraries_required_at_that_tolerance": [
+      "1.0046717",
+      "1.0046718"
+    ],
+    "five_site_library_size_ceiling": [
+      "3.3010888",
+      "3.3010889"
+    ]
+  },
+  "pair_to_single_fine_maximum_total_variation": {
+    "weak": "1/2",
+    "strong": "4/5"
+  },
+  "verified_ordinary_labelings": 360,
+  "five_site_seed_words": 367,
+  "strong_sites_with_extra_agreement_bit": "1/10",
+  "finite_row_deficit_nats_per_site": "1/50000000",
+  "observed_half_per_phase": "1/2"
+}

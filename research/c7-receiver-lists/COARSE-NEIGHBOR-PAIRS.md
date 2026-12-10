@@ -52,6 +52,8 @@ To put the four roles and the two endpoints' degree witnesses in one code, use a
 
 There are at most $M_0^n\exp[o(n)]$ compatible pattern pairs in this construction. Each takes at most $E^n$ edges and each edge at most $Q^n$ quadruples. Splitting first by pattern and then by edge gives $M_0^n\exp[-o(n)]$ patterns each with $E^n\exp[-o(n)]$ edges of full completion rate. The two-sided deletion estimate supplies the two minimum degrees and vertex counts within each pattern. Phase permutations carry any one of these rich pairs to any prescribed strings of its joint coarse type. This proves sharpness for a single prescribed pair and the simultaneous lower bound for one code. How many rich pairs can coexist in an arbitrary common code remains open.
 
+Matching two such configurations on one half of the coordinates gives an equivalent rooted two-step test. A finite upper bound restricts how many intermediate patterns can draw their last word from the same small collection. [Complementary coordinate halves](COMPLEMENTARY-PATTERN-HALVES.md)
+
 ## Verification
 
 Run `python3 -I disjoint-boxes/coarse_neighbor_pairs.py` from the research package. The program verifies chart calibration, all rate identities, the optimal joint pin law, the seed and the 360 ordinary coverage certificates. Lean checks the weighted two-sided deletion bound, the marked-cell mixture identity and the reverse pin margins. The abundance and construction arguments are given above. [Exact replay](disjoint-boxes/coarse_neighbor_pairs.py) · [Certified rates](disjoint-boxes/coarse-neighbor-pairs-replay.json) · [Lean source](disjoint-boxes/CoarseNeighborPairs.lean) · [Compiler receipt](coarse-neighbor-pairs-verification.json)
