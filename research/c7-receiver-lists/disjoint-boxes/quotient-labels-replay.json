@@ -1,0 +1,34 @@
+{
+  "raw_words_per_five_site_block": 16807,
+  "published_independence_bound": 392,
+  "initial_fractional_clique_packing": "343/8",
+  "minimum_mutually_confusable_choices_up_to_48_labels": 42,
+  "minimum_mutually_confusable_choices_up_to_49_labels": 41,
+  "possible_41_choice_shapes_n_isolated_interior_zero": [
+    [
+      49,
+      37,
+      12,
+      0
+    ],
+    [
+      49,
+      38,
+      11,
+      0
+    ]
+  ],
+  "minimum_five_site_fibers_with_at_least_391_words_in_a_41_choice_map": 13,
+  "minimum_five_site_fibers_with_at_least_368_words_in_a_41_choice_map": 36,
+  "necessary_number_h_of_41_choice_maps_at_the_target": "10*h > 17*t",
+  "full_four_site_bands_per_axis_in_a_391_word_fiber_at_least": 5,
+  "abstract_model": {
+    "isolates": 37,
+    "core_vertices": 12,
+    "core_edges": 22,
+    "core_independence": 4,
+    "maximum_independent_raw_union_from_a_clique": 391,
+    "maximum_mutually_confusable_labels": 41,
+    "realization_by_a_five_site_partition": "unknown"
+  }
+}

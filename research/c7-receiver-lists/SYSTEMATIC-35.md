@@ -4,6 +4,8 @@ For every positive integer $t$ there is a single map $F:\mathbb F_7^{53t}\to\mat
 
 The 35-check construction first replaces ten five-letter input blocks by ten two-letter summaries. At scale one, **35 is the minimum for any decoder using these summaries and the three remaining raw letters**. More generally, if a putative $33t$-check encoder replaces $q$ disjoint five-letter raw blocks by such summaries, even with access to every other input, then **$48q<t$**. Every unrestricted 53-input, 33-check encoder would also have to produce **at least 45 distinct check words** on some slice through each choice of five raw sites, using the published finite bound $\alpha_5\le392$. Whether an unrestricted encoder exists at any positive scale remains open. [Formal necessity bounds](disjoint-boxes/SummaryBudget.lean) · [Lean receipt](summary-budget-verification.json) · [Upstream reduction](https://github.com/lefttosolve2/open-math-agents/pull/241544)
 
+For arbitrary fixed functions from five inputs to two symbols, the companion proof gives $8q<43t$ without assuming balanced fibers. At scale one, at least 1,712,304 choices of five sites require more than 49 distinct functions of the remaining inputs. [Proof for arbitrary fixed summaries](QUOTIENT-LABELS.md)
+
 ## The encoder
 
 Over $\mathbb F_7$ use the five columns
