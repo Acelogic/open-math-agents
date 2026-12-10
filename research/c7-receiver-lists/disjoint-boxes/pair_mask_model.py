@@ -101,8 +101,17 @@ def verify_all_scales():
     assert 4 <= smallest_n and 32 <= smallest_n
     # For N>=7^53, exp(x)>x^8/8! at x=N/98 bounds the total bad
     # probability below the finite-dimensional separating-hyperplane margin.
-    assert smallest_n**2 > 8 * factorial(8) * 98**8
+    assert smallest_n**2 > 16 * factorial(8) * 98**8
+    cube_size = 2**53
+    signatures = 7**16
+    assert 2**106 > 100**2 * 7**33
+    assert comb(9, 2) == 36 and 8 * 6**36 * 2**477 < 7**258
+    reciprocal_limit = Fraction(1, 3)
+    assert (1 + reciprocal_limit) / (1 - 7 * reciprocal_limit**2) == 6
     return {
+        "cube_agreement_lower_at_scale_one": (cube_size + signatures - 1) // signatures,
+        "cube_agreement_lower_base": 100,
+        "simultaneous_model_excludes_agreement_size": 9,
         "single_direction_tests_at_scale_one": 20 * comb(33, 2),
         "retained_independence_fraction_base": "1/4",
         "masked_pair_probability_prefactor": str(prefactor),

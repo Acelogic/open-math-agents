@@ -1,7 +1,10 @@
 {
+  "cube_agreement_lower_at_scale_one": 272,
+  "cube_agreement_lower_base": 100,
   "masked_pair_probability_prefactor": "1/594",
   "raw_message_count_at_scale_one": 616873509628062366290756156815389726793178407,
   "retained_independence_fraction_base": "1/4",
+  "simultaneous_model_excludes_agreement_size": 9,
   "single_direction_tests_at_scale_one": 10560,
   "tail_exponent_per_input_lower": "11/4",
   "theta_interval": [
