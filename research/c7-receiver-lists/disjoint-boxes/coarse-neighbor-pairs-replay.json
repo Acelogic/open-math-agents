@@ -1,0 +1,58 @@
+{
+  "growth_bases": {
+    "required_pattern_pairs": [
+      "7.0129896",
+      "7.0129897"
+    ],
+    "achieved_pattern_pairs": [
+      "4.0953019",
+      "4.0953020"
+    ],
+    "patterns_on_one_side": [
+      "2.7554649",
+      "2.7554650"
+    ],
+    "required_other_patterns_per_popular_pattern": [
+      "2.5451202",
+      "2.5451203"
+    ],
+    "words_on_each_side_of_pair": [
+      "1.1828716",
+      "1.1828717"
+    ],
+    "neighbors_per_word_in_pair": [
+      "1.1575267",
+      "1.1575268"
+    ],
+    "edges_per_pattern_pair": [
+      "1.3692056",
+      "1.3692057"
+    ],
+    "ordered_completions_per_edge": [
+      "5.9931621",
+      "5.9931622"
+    ],
+    "total_degree_of_each_endpoint": [
+      "17.3460260",
+      "17.3460261"
+    ],
+    "auxiliary_cutoff": [
+      "3.3176298",
+      "3.3176299"
+    ],
+    "seven_times_completion_density_lower_certificate": [
+      "3.3403232",
+      "3.3403233"
+    ]
+  },
+  "ordinary_cycle_labelings_checked": 360,
+  "five_site_seed_words_checked": 367,
+  "strong_pin_fraction": "5/48",
+  "strong_six_probability_at_free_site": "13/301",
+  "strong_pins_joint_00_01_10_11": [
+    "142373/165888",
+    "6235/165888",
+    "6235/165888",
+    "11045/165888"
+  ]
+}
