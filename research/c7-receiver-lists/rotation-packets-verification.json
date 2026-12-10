@@ -1,0 +1,32 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "RotationPackets.lean",
+  "sha256": "8e2da946e57033d5ef07707e63ba87ade5181c32614f38ac1232cf9d899ad944",
+  "dependencies": {
+    "AdaptiveBlockHandles": "a598dfab99b8002eae2af7215c4044db66a5c0739c795e83e682b6cfd4a24234",
+    "OneEdgeRepair": "685ab3a1df9a3ed98002bc92a3b091933313e214108c82c1488082579b6bf0f5"
+  },
+  "olean_sha256": "7beb1ef2ef37472d4e003955c3306823293e239cd366d62289472beff1f15366",
+  "start_swapouts": 79523519,
+  "end_swapouts": 79523519,
+  "start_memory_free_percent": 62,
+  "end_memory_free_percent": 62,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.RotationPackets.constant_net_flow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.common_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.disjoint_packets' does not depend on any axioms",
+    "'SevenCycle.RotationPackets.cross_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.paired_slice_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.exceptional_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.combined_handle_score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.detected_pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.corner_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.RotationPackets.revealed_fiber_separates' does not depend on any axioms"
+  ]
+}

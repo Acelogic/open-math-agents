@@ -1,0 +1,142 @@
+{
+  "transitions": {
+    "1": {
+      "balanced_tables": 31,
+      "all_edge_tables": 2
+    },
+    "2": {
+      "balanced_tables": 349,
+      "all_edge_tables": 61
+    },
+    "3": {
+      "balanced_tables": 2278,
+      "all_edge_tables": 667
+    },
+    "4": {
+      "balanced_tables": 10522,
+      "all_edge_tables": 4207
+    }
+  },
+  "seven_sites": {
+    "permutations": 5040,
+    "ordinary_neighbors_including_self": 31,
+    "all_cut_neighbors": 2,
+    "rotation_orbits": 720
+  },
+  "exact_slice_checks": [
+    {
+      "sites": 7,
+      "words": 144,
+      "ordered_pairs_checked": 20736,
+      "slice_sets_with_positive_mass": 7,
+      "ordinary_weight_by_crossing_count": {
+        "0": "144",
+        "2": "1089/25"
+      }
+    },
+    {
+      "sites": 14,
+      "words": 49,
+      "ordered_pairs_checked": 2401,
+      "slice_sets_with_positive_mass": 64,
+      "ordinary_weight_by_crossing_count": {
+        "0": "49",
+        "1": "954871379/320000000",
+        "2": "18607741845578809/409600000000000000"
+      }
+    }
+  ],
+  "sign_patch": {
+    "raw_sites": 21,
+    "templates": 3,
+    "nearby_sign_words_checked": 2649,
+    "averaged_orbit_gram_by_support_size": {
+      "0": "1",
+      "1": "0",
+      "2": "0",
+      "3": "0",
+      "4": "0",
+      "5": "0",
+      "6": "0",
+      "7": "11/1280"
+    },
+    "uniform_joint_type_at_28": "3784415134680984375/3214199700417740936751087616"
+  },
+  "prefix_revelation": {
+    "balanced_words": 21,
+    "revealed_sites": 1,
+    "physical_sites": 14,
+    "ordinary_edges_hit": 21,
+    "ordinary_independent_words_per_fiber": 3,
+    "ordinary_gram_sum_equals_prefix_decomposition": "13849230591/640000000"
+  },
+  "rates": {
+    "growth_bases": {
+      "path": [
+        "3.53602086",
+        "3.53602087"
+      ],
+      "spectral_energy": [
+        "1.06581541",
+        "1.06581542"
+      ],
+      "sparse_energy": [
+        "1.06524424",
+        "1.06524425"
+      ],
+      "exceptional_sparse": [
+        "3.53412591",
+        "3.53412592"
+      ],
+      "exceptional_degree": [
+        "3.53457568",
+        "3.53457569"
+      ],
+      "degree_cutoff_limit": [
+        "1.13046202",
+        "1.13046203"
+      ],
+      "whole_theta_floor_from_seed": [
+        "3.26421999",
+        "3.26422000"
+      ],
+      "exact_sign_gain": [
+        "1.05176945",
+        "1.05176946"
+      ],
+      "robust_sign_gain": [
+        "1.03839874",
+        "1.03839875"
+      ],
+      "robust_menu_floor_from_seed": [
+        "1.01968151",
+        "1.01968152"
+      ],
+      "exceptional_from_menu": [
+        "3.53365752",
+        "3.53365753"
+      ],
+      "cross_suffix_count_factor": [
+        "1.03139812",
+        "1.03139813"
+      ]
+    },
+    "central_edge_attenuation": [
+      "0.94919379",
+      "0.94919380"
+    ],
+    "side_fraction_from_seed": [
+      "0.10712032",
+      "0.10712033"
+    ],
+    "strict_gap_revealed_fraction_threshold": [
+      "0.0853683857",
+      "0.0853683858"
+    ],
+    "typical_undirected_prefix_edge_per_full_site": [
+      "0.00641540",
+      "0.00641541"
+    ],
+    "one_block_capture_lower_bound": "9/941192000000"
+  }
+}
