@@ -80,4 +80,6 @@ At $K=392^{1/5}$ and $\delta=1/50000000$ the bracket is strictly below $2.635890
 
 ## Verification
 
+A later calculation raises the exponent for arbitrary final-word collections from $5/4$ to $49/20$. It also constructs a family of small collections serving every pattern of every code and proves a limitation on this pair of methods. [Completion-word collections](COMPLETION-LIBRARY-MENUS.md)
+
 Run `python3 -I disjoint-boxes/complementary_pattern_halves.py` in the research package. It checks the rational site channels, total variation constants, seed and all 360 coverage comparisons, the two local incidence rates, the construction and both forms of the library estimate. Lean verifies the finite upper bound for a weighted join, the alignment by transitive averaging and the scaled excess inequality used in the channel contraction. The asymptotic construction and entropy arguments are given above. [Replay](disjoint-boxes/complementary_pattern_halves.py) · [Certified rates](disjoint-boxes/complementary-pattern-halves-replay.json) · [Lean source](disjoint-boxes/ComplementaryPatternHalves.lean) · [Compiler receipt](complementary-pattern-halves-verification.json)

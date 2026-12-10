@@ -1,0 +1,23 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "CompletionLibraryMenus.lean",
+  "sha256": "6159782e579b055c98ecb477b95094fa24faa97224377c7b1afb46c446ed3c62",
+  "dependencies": {},
+  "olean_sha256": "dda258c8f46cdcd0a3e7079f64519ad6ff5b1fad552a35847a8d6edc6e39fde3",
+  "start_swapouts": 79509561,
+  "end_swapouts": 79509561,
+  "start_memory_free_percent": 65,
+  "end_memory_free_percent": 64,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.CompletionLibraryMenus.center_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CompletionLibraryMenus.center_direction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CompletionLibraryMenus.moment_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CompletionLibraryMenus.retained_collection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

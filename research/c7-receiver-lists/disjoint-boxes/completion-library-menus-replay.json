@@ -1,0 +1,103 @@
+{
+  "moment": {
+    "input_Lp": 80,
+    "output_Lq": 196,
+    "q_over_p": "49/20",
+    "center_radius": "1/96",
+    "centered_variance_bound": "3/8",
+    "phases": {
+      "weak": {
+        "distinct_channel_rows": 4,
+        "simplices_checked": 31251,
+        "tangent_leaves": 15399,
+        "central_leaves": 227,
+        "maximum_depth": 36
+      },
+      "strong": {
+        "distinct_channel_rows": 6,
+        "simplices_checked": 13197,
+        "tangent_leaves": 6529,
+        "central_leaves": 70,
+        "maximum_depth": 33
+      }
+    }
+  },
+  "method_limits": {
+    "weak_raw_L80_to_L200": {
+      "distinct_channel_rows": 4,
+      "simplices_checked": 47047,
+      "tangent_leaves": 23187,
+      "central_leaves": 337,
+      "maximum_depth": 38
+    },
+    "strong_merged_L80_to_L240": {
+      "distinct_channel_rows": 6,
+      "simplices_checked": 767,
+      "tangent_leaves": 373,
+      "central_leaves": 11,
+      "maximum_depth": 22
+    },
+    "auxiliary_center_radius": "1/128",
+    "merged_centered_variance_bound": "3/10",
+    "strong_raw_KL_coefficient_upper": "169/441",
+    "all_raw_KL_upper": "2/5",
+    "fine_KL_witness_strictly_above": "15/37"
+  },
+  "signal_one_given_strong_unordered_pair": {
+    "(0, 2)": "13/80",
+    "(1, 2)": "1/500",
+    "(2, 2)": "1/52"
+  },
+  "right_fraction_each_phase": "1/2",
+  "finite_degree_deficit_nats_per_site": "1/50000000",
+  "growth_bases": {
+    "capacity_cutoff": [
+      "3.31762980",
+      "3.31762981"
+    ],
+    "pattern_count": [
+      "2.64820498",
+      "2.64820499"
+    ],
+    "collection_size_for_one_fixed_pattern": [
+      "2.96051421",
+      "2.96051422"
+    ],
+    "collection_size_for_the_binary_signal": [
+      "3.30108340",
+      "3.30108341"
+    ],
+    "five_coordinate_library_size": [
+      "3.30108884",
+      "3.30108885"
+    ],
+    "maximum_menu_needed_in_any_code": [
+      "1.01434652",
+      "1.01434653"
+    ],
+    "minimum_menu_required_at_the_cutoff": [
+      "1.01232098",
+      "1.01232099"
+    ],
+    "maximum_rich_patterns_per_library": [
+      "2.61597360",
+      "2.61597361"
+    ],
+    "finite_rich_patterns_per_library": [
+      "2.61598386",
+      "2.61598387"
+    ],
+    "finite_minimum_menu_at_the_cutoff": [
+      "1.01231701",
+      "1.01231702"
+    ],
+    "bound_on_any_fine_moment_lower_base": [
+      "1.01240532",
+      "1.01240533"
+    ],
+    "lower_limit_of_raw_type_menu_formula": [
+      "1.01257400",
+      "1.01257401"
+    ]
+  }
+}
