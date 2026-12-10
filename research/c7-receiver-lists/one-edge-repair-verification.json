@@ -1,0 +1,25 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "OneEdgeRepair.lean",
+  "sha256": "f628b8f3713aa09453d79069677c8b18f115f90d34e8ce03093e0d8c2534544f",
+  "dependencies": {},
+  "olean_sha256": "685ab3a1df9a3ed98002bc92a3b091933313e214108c82c1488082579b6bf0f5",
+  "start_swapouts": 79523519,
+  "end_swapouts": 79523519,
+  "start_memory_free_percent": 65,
+  "end_memory_free_percent": 65,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.OneEdgeRepair.branching_record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.OneEdgeRepair.color_class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.OneEdgeRepair.edge_list_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.OneEdgeRepair.positive_tensor_branch' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.OneEdgeRepair.deleted_edge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.OneEdgeRepair.window_confusability' depends on axioms: [propext, Quot.sound]"
+  ]
+}

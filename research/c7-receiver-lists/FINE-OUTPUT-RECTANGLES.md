@@ -62,6 +62,8 @@ P=P_{\rm box}^{1/5} P_{\rm pin}^{4/5}=1.83059248\ldots,
 $$
 where $P_{\rm box}=2.06989205\ldots$ and $P_{\rm pin}=1.77522199\ldots$ are the complete right-box bases in free and pinned halves, respectively. For a specified box, a particular left beginning covers it with probability equal to the right code size divided by the orbit size. It can cover it at most once. Loads are sums of independent indicators over left beginnings, with mean $(LR/P)^n e^{o(n)}$. Since $LR/P=1.22734313\ldots>1$, a binomial upper tail and union bound give a choice with every box load at most twice that mean. Apply the candidate permutations to this fixed root code. Its retained population has base $LR$, forcing $P^n e^{-o(n)}$ different boxes each with $(LR/P)^n e^{-o(n)}$ distinct high beginnings. The attained box count exceeds $\sqrt B=1.82143619\ldots$. These two examples certify box and load counts; the separate nine-word path-packing test continues to impose its edge and common-label conditions.
 
+A second route to the strict gap cuts one edge and measures the number of colors needed to restore it. Full-rate path codes attain the smallest possible clique and ordinary spectral loads together. [Restoring one edge](ONE-EDGE-REPAIR.md)
+
 ## Verification
 
 Run the self-contained arithmetic replay from the research package.

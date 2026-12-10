@@ -1,0 +1,87 @@
+{
+  "rates": {
+    "multiplicative_bases": {
+      "balanced_path": [
+        "3.53602086",
+        "3.53602087"
+      ],
+      "theta": [
+        "3.31766720",
+        "3.31766721"
+      ],
+      "minimum_clique_load": [
+        "1.01029167",
+        "1.01029168"
+      ],
+      "minimum_spectral_load": [
+        "1.06581541",
+        "1.06581542"
+      ],
+      "known_seed_repair_upper": [
+        "1.08537947",
+        "1.08537948"
+      ],
+      "spectral_to_clique_ratio": [
+        "1.05495813",
+        "1.05495814"
+      ],
+      "necessary_parity_schedules": [
+        "1.14373805",
+        "1.14373806"
+      ],
+      "parity_schedules_at_optimal_clique_load": [
+        "1.20659576",
+        "1.20659577"
+      ]
+    },
+    "bits_per_raw_site": {
+      "strict_gap_threshold": [
+        "0.09195760",
+        "0.09195761"
+      ],
+      "known_seed_repair_upper": [
+        "0.11819953",
+        "0.11819954"
+      ],
+      "minimum_clique_load": [
+        "0.01477186",
+        "0.01477187"
+      ],
+      "best_single_template_repair_bound": [
+        "0.01477186",
+        "0.01477187"
+      ],
+      "typical_single_template": [
+        "0.00738593",
+        "0.00738594"
+      ],
+      "spectral_to_clique_gap": [
+        "0.07718574",
+        "0.07718575"
+      ],
+      "parity_schedule_requirement_at_threshold": [
+        "0.19375667",
+        "0.19375668"
+      ],
+      "rotation_example_global_to_local_lower": [
+        "0.01102653",
+        "0.01102654"
+      ]
+    }
+  },
+  "rotation": {
+    "balanced_words": 7,
+    "ordinary_conflict_edges": 7,
+    "global_colors": 3,
+    "templates_checked": 78125,
+    "largest_template": 2
+  },
+  "finite_list_grid": {
+    "raw_arrays": 2401,
+    "checksum_records": 128,
+    "ordinary_output_strings": 2401,
+    "largest_observed_list": 2,
+    "largest_ordinary_gram_row_sum": "5/4",
+    "tensor_operator_ceiling": "81/16"
+  }
+}
