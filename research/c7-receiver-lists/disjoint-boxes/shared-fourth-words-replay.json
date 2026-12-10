@@ -1,0 +1,144 @@
+{
+  "construction": "367 independent words in five coordinates; all 21 header pairs separate",
+  "phases": {
+    "strong": {
+      "distinct_coarse_predictions": 107,
+      "necessary_masks": [
+        {
+          "excess_above_independent_fraction": [
+            "0.0108561",
+            "0.0108562"
+          ],
+          "group": 4,
+          "mask_fraction": [
+            "0.2192539",
+            "0.2192540"
+          ],
+          "necessary_intersection_fraction": [
+            "0.0589284",
+            "0.0589285"
+          ],
+          "prefix_contexts": 28
+        }
+      ],
+      "prefix_contexts": 107
+    },
+    "weak": {
+      "distinct_coarse_predictions": 12,
+      "necessary_masks": [
+        {
+          "excess_above_independent_fraction": [
+            "0.0168861",
+            "0.0168862"
+          ],
+          "group": 1,
+          "mask_fraction": [
+            "0.2074987",
+            "0.2074988"
+          ],
+          "necessary_intersection_fraction": [
+            "0.0599419",
+            "0.0599420"
+          ],
+          "prefix_contexts": 6
+        },
+        {
+          "excess_above_independent_fraction": [
+            "0.0168861",
+            "0.0168862"
+          ],
+          "group": 2,
+          "mask_fraction": [
+            "0.2074987",
+            "0.2074988"
+          ],
+          "necessary_intersection_fraction": [
+            "0.0599419",
+            "0.0599420"
+          ],
+          "prefix_contexts": 6
+        },
+        {
+          "excess_above_independent_fraction": [
+            "0.0168861",
+            "0.0168862"
+          ],
+          "group": 3,
+          "mask_fraction": [
+            "0.2074987",
+            "0.2074988"
+          ],
+          "necessary_intersection_fraction": [
+            "0.0599419",
+            "0.0599420"
+          ],
+          "prefix_contexts": 6
+        }
+      ],
+      "prefix_contexts": 28
+    }
+  },
+  "rates": {
+    "adjacent_pair_blocks_required_at_B": [
+      "5.789341",
+      "5.789342"
+    ],
+    "all_forks_upper": [
+      "1606.759573",
+      "1606.759574"
+    ],
+    "complete_adjacent_pair_blocks_upper": [
+      "12.598900",
+      "12.598901"
+    ],
+    "distinct_near_maximal_lists_forced_at_B": [
+      "26.134673",
+      "26.134674"
+    ],
+    "forks_forced_at_B": [
+      "1603.598571",
+      "1603.598572"
+    ],
+    "grouped_triples_per_nearly_full_shared_list": [
+      "1.051337",
+      "1.051338"
+    ],
+    "max_extensions_for_specified_seven_type": [
+      "2.285119",
+      "2.285120"
+    ],
+    "seed_mean_extensions_for_specified_six_type": [
+      "2.222953",
+      "2.222954"
+    ],
+    "seed_seven_tuple_lower": [
+      "1411.993457",
+      "1411.993458"
+    ],
+    "seed_six_tuples_with_an_ambient_extension": [
+      "635.188022",
+      "635.188023"
+    ],
+    "seed_six_tuples_with_at_least_2_22_to_n_common_codewords": [
+      "617.907864",
+      "617.907865"
+    ],
+    "symmetric_fixed_shared_word_exact_degree": [
+      "17.346026",
+      "17.346027"
+    ],
+    "symmetric_forks_ceiling_and_threshold": [
+      "998.223778",
+      "998.223779"
+    ],
+    "symmetric_four_word_ceiling_and_threshold": [
+      "57.547692",
+      "57.547693"
+    ],
+    "unweighted_shared_six_tuples_forced_at_B": [
+      "604.078050",
+      "604.078051"
+    ]
+  },
+  "shared_pool_loss_per_different_coarse_prediction_at_least": "1/(8*10^22) nat"
+}

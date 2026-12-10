@@ -1,0 +1,29 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SharedFourthWords.lean",
+  "sha256": "c99dcf6379129bc1f5e018ab83095bebbfd54db199db09c5b407aa44f1c6ab1c",
+  "dependencies": {},
+  "olean_sha256": "f4abf3d7e7a9d80056cddac67fe03a022473335abc789b346d14caacf5001fad",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 59,
+  "end_memory_free_percent": 57,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SharedFourthWords.overlap_square' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.distinct_fork_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.pool_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.rich_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.shared_mask' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.probability_root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.signature_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.calibrated_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.rooted_moments' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedFourthWords.strict_gap_of_fork_cut' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
