@@ -1,0 +1,124 @@
+"""Exact constants and the two-letter Fourier replay for the masked pair model."""
+
+import json
+from fractions import Fraction
+from importlib.util import module_from_spec, spec_from_file_location
+from itertools import product
+from math import comb, factorial
+from pathlib import Path
+
+
+def load_algebra():
+    source = Path(__file__).with_name("paired_checks.py")
+    spec = spec_from_file_location("paired_checks", source)
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def verify_fourier(algebra):
+    half = Fraction(1, 2)
+
+    def cosine(index):
+        residue = index % 7
+        return algebra.scale(algebra.COS[min(residue, 7 - residue)], half)
+
+    def total(values):
+        result = algebra.ZERO
+        for value in values:
+            result = algebra.add(result, value)
+        return result
+
+    c = algebra.scale(cosine(3), -1)
+    denominator = algebra.inv(algebra.scale(c, 7))
+    h = [algebra.mul(algebra.add(c, cosine(3 * j)), denominator) for j in range(7)]
+    a = h[0]
+    theta = algebra.inv(a)
+    algebra.positive(algebra.sub(theta, algebra.scalar(Fraction(4147, 1250))))
+    algebra.positive(algebra.sub(algebra.scalar(Fraction(83, 25)), theta))
+    assert total(h) == algebra.ONE
+    assert h[1] == h[6] == algebra.ZERO
+    for j in (2, 3, 4, 5):
+        algebra.positive(algebra.sub(h[j], algebra.scalar(Fraction(1, 14))))
+
+    spectrum = [
+        total(algebra.mul(h[j], cosine(k * j)) for j in range(7)) for k in range(7)
+    ]
+    beta = algebra.inv(algebra.scale(c, 2))
+    assert spectrum == [
+        algebra.ONE,
+        algebra.ZERO,
+        algebra.ZERO,
+        beta,
+        beta,
+        algebra.ZERO,
+        algebra.ZERO,
+    ]
+
+    def ordered_mass(first, second):
+        if first == 0:
+            return algebra.mul(a, h[second])
+        return algebra.scale(h[first], Fraction(1, 7))
+
+    def ordered_transform(first, second):
+        if second == 0:
+            return spectrum[first]
+        return algebra.mul(a, spectrum[second])
+
+    words = list(product(range(7), repeat=2))
+    mass = {
+        (x, y): algebra.scale(algebra.add(ordered_mass(x, y), ordered_mass(y, x)), half)
+        for x, y in words
+    }
+    assert total(mass.values()) == algebra.ONE and mass[0, 0] == algebra.mul(a, a)
+    for x, y in words:
+        if (x, y) != (0, 0) and x in (0, 1, 6) and y in (0, 1, 6):
+            assert mass[x, y] == algebra.ZERO
+    for k, j in words:
+        empirical = total(
+            algebra.mul(mass[x, y], cosine(k * x + j * y)) for x, y in words
+        )
+        formula = algebra.scale(
+            algebra.add(ordered_transform(k, j), ordered_transform(j, k)), half
+        )
+        assert empirical == formula
+
+
+def verify_all_scales():
+    theta_lower = Fraction(4147, 1250)
+    theta_upper = Fraction(83, 25)
+    assert theta_lower**86 > 7**53
+    raw_gain = (7 / theta_upper) ** 53
+    assert raw_gain / 4 > 2
+    # A specified nonconfusable difference on one pair survives the mask
+    # with probability greater than (3/7)^(33t)/(594t).
+    prefactor = Fraction(1, 33 * 14 * 7) * Fraction(7, 3) ** 2
+    assert prefactor == Fraction(1, 594)
+    union_base = Fraction(3, 7) ** 33 * raw_gain / 16
+    assert union_base > 2 and union_base * prefactor / 4 > Fraction(11, 4)
+    smallest_n = 7**53
+    assert 20 * 33**2 // 2 < smallest_n
+    assert 4 <= smallest_n and 32 <= smallest_n
+    # For N>=7^53, exp(x)>x^8/8! at x=N/98 bounds the total bad
+    # probability below the finite-dimensional separating-hyperplane margin.
+    assert smallest_n**2 > 8 * factorial(8) * 98**8
+    return {
+        "single_direction_tests_at_scale_one": 20 * comb(33, 2),
+        "retained_independence_fraction_base": "1/4",
+        "masked_pair_probability_prefactor": str(prefactor),
+        "tail_exponent_per_input_lower": "11/4",
+        "theta_interval": [str(theta_lower), str(theta_upper)],
+        "raw_message_count_at_scale_one": smallest_n,
+    }
+
+
+if __name__ == "__main__":
+    algebra = load_algebra()
+    verify_fourier(algebra)
+    directions = algebra.DIRECTIONS
+    assert len(directions) == 20
+    assert all(abs(x) >= 2 or abs(y) >= 2 for x, y in directions)
+    report = verify_all_scales()
+    report["two_letter_fourier_coefficients_checked"] = 49
+    report["two_check_difference_classes"] = len(directions)
+    print(json.dumps(report, indent=2, sort_keys=True))

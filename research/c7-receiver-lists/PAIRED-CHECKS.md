@@ -46,6 +46,8 @@ $$
 $$
 Indeed, select the eleven directions independently and uniformly at every block. The probability a pair survives is its weight. Every resulting collision graph on $T$ has independence number at most $N(193/200)^t$. The elementary average-degree bound $\alpha\ge |T|^2/(|T|+2|E|)$ gives the inequality including its diagonal. Therefore all but at most a $(38793/40000)^t$ fraction of the input words have off-diagonal weighted row sum at least $(201/200)^t-1$. Apply the inequality to words of smaller row sum and use $193\cdot201=38793$.
 
+There is a joint model for these tests in which each near message pair is given a physically separating difference. In every table of the model, masking even one difference at any chosen pair of checks makes all but a fraction smaller than $4^{-t}$ of the messages coverable by a matching. The exact pair marginals also pass the Fourier positivity test. Every table violates a triangle identity that genuine check words satisfy. Thus large masked matchings across all these tests can coexist with incompatible pair labels. [Construction and exact bounds](PAIR-MASK-MODEL.md)
+
 ## What attaining the threshold of twelve would mean
 
 In all 15 equality patterns with exactly eight added directions, $G_S$ is linearly isomorphic to the disjunctive product $H=C_7\vee C_7$. In $H$ two vertices are adjacent if at least one of their coordinates is cyclically adjacent. The replay enumerates invertible pairs of linear forms $a,b$ over $\mathbb F_7$. It keeps the pairs for which each original confusable difference has $a(d)=\pm1$ or $b(d)=\pm1$ and checks equality of the resulting 15 masks with the certificate list.

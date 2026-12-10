@@ -1,0 +1,13 @@
+{
+  "masked_pair_probability_prefactor": "1/594",
+  "raw_message_count_at_scale_one": 616873509628062366290756156815389726793178407,
+  "retained_independence_fraction_base": "1/4",
+  "single_direction_tests_at_scale_one": 10560,
+  "tail_exponent_per_input_lower": "11/4",
+  "theta_interval": [
+    "4147/1250",
+    "83/25"
+  ],
+  "two_check_difference_classes": 20,
+  "two_letter_fourier_coefficients_checked": 49
+}
