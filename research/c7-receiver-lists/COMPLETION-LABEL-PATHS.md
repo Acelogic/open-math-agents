@@ -85,6 +85,8 @@ Fix the entire right raw root. On a quarter of the left half retain the $5/48$-p
 
 The candidate type now uses the fixed right root letter, the ordinary left schedule on its quarter, and the uniform candidate margin on the other left sites. Recompute the candidate density using these cell weights for each of the 360 ordinary labelings. Its certified minimum times seven exceeds $3.31941533>B$. The auxiliary chart density follows by concavity of its hidden-letter entropy loss, since the phase margins still average to uniform. Three candidate permutations in these cells give expected full degree for each root, with the usual upper cap. At every right pattern of these completions choose a label compatible with their one right root word. Every targeted tuple at this pattern survives because the $(J,X)$ data on the right are identical. Averaging and truncation keep the full beginning base at full retained degree. This is a separate one-box witness. An upper bound for the seven-cycle would still need to control many such heavily occupied complete boxes in a single code.
 
+Later constructions fill exponentially many complete boxes at once and give an equivalent cutoff test using four high roots in nearly opposite fine-output rectangles. [Fine-output rectangles and box loads](FINE-OUTPUT-RECTANGLES.md)
+
 ## Verification
 
 Run the exact arithmetic from the research package.

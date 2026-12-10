@@ -1,0 +1,79 @@
+{
+  "marked_sites_per_half_per_physical_length": "45/224",
+  "wildcards_per_half_per_physical_length": "15/224",
+  "local_pair_separation_checks": {
+    "ordinary": 360,
+    "weak": 35,
+    "strong": 420
+  },
+  "failure_bases_per_full_header": {
+    "missing_a_raw_pair_upper": [
+      "0.99931206",
+      "0.99931207"
+    ],
+    "identical_pattern_headers": [
+      "0.94117617",
+      "0.94117618"
+    ]
+  },
+  "ordinary_candidate_prices": {
+    "fixed_coarse_candidate_times_seven": [
+      "3.33469801",
+      "3.33469802"
+    ],
+    "mixed_candidate_times_seven": [
+      "3.31784675",
+      "3.31784676"
+    ]
+  },
+  "growth_bases": {
+    "cutoff": [
+      "3.31762980",
+      "3.31762981"
+    ],
+    "required_complete_right_boxes": [
+      "1.82143619",
+      "1.82143620"
+    ],
+    "previous_required_beginnings_per_box": [
+      "1.60280329",
+      "1.60280330"
+    ],
+    "fine_outputs_per_half": [
+      "1.90797298",
+      "1.90797299"
+    ],
+    "max_roots_per_coarse_cell_and_disjoint_grids": [
+      "1.20401815",
+      "1.20401816"
+    ],
+    "required_grid_rich_coarse_cells": [
+      "2.75546493",
+      "2.75546494"
+    ],
+    "constructed_grid_rich_coarse_cells": [
+      "2.02677172",
+      "2.02677173"
+    ],
+    "dense_example_beginnings_per_complete_box": [
+      "1.60793493",
+      "1.60793494"
+    ],
+    "dense_example_simultaneous_complete_boxes": [
+      "1.39729852",
+      "1.39729853"
+    ],
+    "wide_example_simultaneous_complete_boxes": [
+      "1.83059248",
+      "1.83059249"
+    ],
+    "wide_example_beginnings_per_complete_box": [
+      "1.22734313",
+      "1.22734314"
+    ],
+    "designated_root_population_in_each_example": [
+      "2.24676511",
+      "2.24676512"
+    ]
+  }
+}

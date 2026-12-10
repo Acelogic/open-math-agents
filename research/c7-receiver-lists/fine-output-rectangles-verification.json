@@ -1,0 +1,24 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "FineOutputRectangles.lean",
+  "sha256": "4f58f2f9253e5c00af357e4836489e25b23e86fe5ac3a501606cc62f96bd54c5",
+  "dependencies": {},
+  "olean_sha256": "d7cee61e1c82596f1643c63a85d79de3df3e71a5f8dba926c212684a97300c5a",
+  "start_swapouts": 79523519,
+  "end_swapouts": 79523519,
+  "start_memory_free_percent": 65,
+  "end_memory_free_percent": 65,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.FineOutputRectangles.occupied_cell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FineOutputRectangles.opposite_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FineOutputRectangles.common_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FineOutputRectangles.specified_positions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FineOutputRectangles.column_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
