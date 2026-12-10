@@ -1,0 +1,53 @@
+{
+  "actual_bit_prediction_nats_upper": "0.00000933",
+  "binary_channel_in_raw_letter_order": {
+    "strong": [
+      "1/2",
+      "5/12",
+      "1/2",
+      "5/12",
+      "1/2",
+      "5/12",
+      "1/4"
+    ],
+    "weak": [
+      "5/8",
+      "1/2",
+      "5/8",
+      "1/2",
+      "5/8",
+      "1/2",
+      "5/8"
+    ]
+  },
+  "different_heavily_used_actual_masks": [
+    "1.9749481",
+    "1.9749482"
+  ],
+  "geometric_mask_capacity_at_this_type": [
+    "1.9749666",
+    "1.9749667"
+  ],
+  "masks_for_each_full_root": [
+    "1.9520756",
+    "1.9520757"
+  ],
+  "native_rate": [
+    "2.9148461",
+    "2.9148462"
+  ],
+  "shared_full_roots_using_each_popular_mask": [
+    "2.8806603",
+    "2.8806604"
+  ],
+  "shared_word_rate": [
+    "2.9144403",
+    "2.9144404"
+  ],
+  "strong_contraction_upper": "67/1000",
+  "unconditional_ordinary_extension_type_lower": [
+    "3.1652721",
+    "3.1652722"
+  ],
+  "weak_contraction_upper": "1/60"
+}

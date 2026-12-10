@@ -1,0 +1,23 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "ActualExtensionMasks.lean",
+  "sha256": "8802869d05bbee70bb37b8a66852629bd702af6482459bd8766c940fe48ead36",
+  "dependencies": {},
+  "olean_sha256": "07bb1267fd8cb9818c2e1f0b8133562f79fc33badbf93007da2a9e3fc855dc15",
+  "start_swapouts": 79507723,
+  "end_swapouts": 79507723,
+  "start_memory_free_percent": 65,
+  "end_memory_free_percent": 66,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.ActualExtensionMasks.weak_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ActualExtensionMasks.strong_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ActualExtensionMasks.event_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ActualExtensionMasks.unpopular_mass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
