@@ -1,0 +1,25 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "ScheduleFamilies.lean",
+  "sha256": "2fc429748459a1a5564c762c46f89a4ebef621b19a8ba96919315182816b42e2",
+  "dependencies": {},
+  "olean_sha256": "5c326c95dda43c3d16444bde98468d9f857acbc6e82b150765a31df4a3d7df14",
+  "start_swapouts": 79507723,
+  "end_swapouts": 79507723,
+  "start_memory_free_percent": 64,
+  "end_memory_free_percent": 64,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.ScheduleFamilies.compatible_pin_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ScheduleFamilies.column_distance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ScheduleFamilies.average_bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ScheduleFamilies.plotkin_list' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ScheduleFamilies.monochrome_constants' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.ScheduleFamilies.service_count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

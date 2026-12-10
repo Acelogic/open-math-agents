@@ -1,0 +1,111 @@
+{
+  "actual_full_degree_candidates_with_many_pair_extension_lists": [
+    "2.2963238",
+    "2.2963239"
+  ],
+  "genuine_code_constructions": {
+    "release_strong_pins": {
+      "all_rich_refinements": [
+        "1.0188855",
+        "1.0188856"
+      ],
+      "exact_root_rate": [
+        "2.4402699",
+        "2.4402700"
+      ],
+      "ordinary_candidate_times_seven": [
+        "3.3177397",
+        "3.3177398"
+      ],
+      "ordinary_root_certificate": [
+        "2.6445709",
+        "2.6445710"
+      ],
+      "root_disjoint_rich_refinements": [
+        "1.0000000",
+        "1.0000000"
+      ]
+    },
+    "release_weak_groups": {
+      "all_rich_refinements": [
+        "1.0051639",
+        "1.0051640"
+      ],
+      "exact_root_rate": [
+        "2.4312039",
+        "2.4312040"
+      ],
+      "ordinary_candidate_times_seven": [
+        "3.3177014",
+        "3.3177015"
+      ],
+      "ordinary_root_certificate": [
+        "2.6361012",
+        "2.6361013"
+      ],
+      "root_disjoint_rich_refinements": [
+        "1.0051639",
+        "1.0051640"
+      ]
+    }
+  },
+  "new_fixed_position_factor": "1/25",
+  "schedule_overlap_rates": {
+    "all_six_positions_known_roots": [
+      "2.1015132",
+      "2.1015133"
+    ],
+    "candidates_in_one_schedule": [
+      "3.0929907",
+      "3.0929908"
+    ],
+    "candidates_serving_many_incompatible_schedules": [
+      "3.1219301",
+      "3.1219302"
+    ],
+    "extensions_of_a_root_candidate_pair": [
+      "5.9931621",
+      "5.9931622"
+    ],
+    "fixed_schedule_roots": [
+      "2.4187138",
+      "2.4187139"
+    ],
+    "geometrically_incompatible_schedules_forced": [
+      "1.2054025",
+      "1.2054026"
+    ],
+    "geometrically_incompatible_schedules_packing_upper": [
+      "1.2748359",
+      "1.2748360"
+    ],
+    "incompatible_schedules_per_candidate_elementary_ceiling": [
+      "1.2787749",
+      "1.2787750"
+    ],
+    "incompatible_schedules_per_candidate_packing_ceiling": [
+      "1.1942288",
+      "1.1942289"
+    ],
+    "incompatible_schedules_per_such_candidate": [
+      "1.1237839",
+      "1.1237840"
+    ],
+    "incompatible_schedules_submask_bound": [
+      "1.2832674",
+      "1.2832675"
+    ],
+    "roots_per_candidate_in_one_schedule": [
+      "2.2633402",
+      "2.2633403"
+    ],
+    "schedules_required_for_root_count_only": [
+      "1.3716503",
+      "1.3716504"
+    ],
+    "true_neighbors_of_a_root": [
+      "2.8943028",
+      "2.8943029"
+    ]
+  }
+}

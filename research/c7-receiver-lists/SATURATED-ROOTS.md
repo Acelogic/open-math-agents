@@ -65,3 +65,5 @@ This gives a sufficient remaining estimate. For some fixed $\delta,\eta>0$, show
 ## Verification
 
 Run `python3 -I disjoint-boxes/saturated_roots.py` from the research package. The standard-library replay verifies the actual seed, raw and candidate margins, each palette bound with integer weights, the auxiliary chart minima, the strict candidate comparison and the exact schedule identity. The common-code construction and its asymptotic counting proof are given above. [Exact replay](disjoint-boxes/saturated_roots.py) · [Certified results](disjoint-boxes/saturated-roots-replay.json)
+
+Lean verifies the finite root margins, independent role choices, simultaneous averaging, degree truncation, schedule incidence count, and rational candidate margin. The six declarations passed the guarded check. Later work constructs families of schedules that can saturate in the same code. [Lean source](disjoint-boxes/SaturatedRoots.lean) · [Compiler receipt](saturated-roots-verification.json) · [Disjoint schedules and their shared candidates](SCHEDULE-FAMILIES.md)

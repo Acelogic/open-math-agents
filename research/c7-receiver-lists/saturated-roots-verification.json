@@ -1,0 +1,25 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SaturatedRoots.lean",
+  "sha256": "f228a534d3bd8c271bcce1de7f410186beeb1711fef1beda2da5654bb897d5a6",
+  "dependencies": {},
+  "olean_sha256": "b74e46eae113e17b65133cab86a470224c8622e7059ee2ab1860ebdbc41a7bcd",
+  "start_swapouts": 79507723,
+  "end_swapouts": 79507723,
+  "start_memory_free_percent": 64,
+  "end_memory_free_percent": 64,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SaturatedRoots.root_margins' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SaturatedRoots.independent_choices' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SaturatedRoots.simultaneous_choice' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SaturatedRoots.numerous_roots' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SaturatedRoots.schedule_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SaturatedRoots.candidate_margin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
