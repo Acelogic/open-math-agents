@@ -1,0 +1,48 @@
+{
+  "rotation": {
+    "nonempty_pieces": 127,
+    "all_partitions": 877,
+    "split_partitions": 876,
+    "consecutive_split_partitions": 63
+  },
+  "score_cover": {
+    "ordinary_independent_subsets": 29,
+    "independence_number": 3,
+    "rational_neighbor_pairs_checked": 2209,
+    "largest_two_piece_neighbor_sum": "1",
+    "split_dual_word_weight": "1/2",
+    "split_primal_edge_weight": "1/2",
+    "exact_split_certificate_cost": "7/2",
+    "two_rotation_blocks": {
+      "words": 49,
+      "edge_product_tests": 49,
+      "exact_single_coordinate_cost": "49/4"
+    }
+  },
+  "crossing_intervals": {
+    "layouts_checked": 1328,
+    "largest_number_of_omitted_sites_in_one_block": 4
+  },
+  "joint_cost": [
+    "3.31766720",
+    "3.31766721"
+  ],
+  "split_to_joint_ratio": [
+    "1.05495813",
+    "1.05495814"
+  ],
+  "full_rate_frame_growth": [
+    "1.06581541",
+    "1.06581542"
+  ],
+  "one_percent_rotation_sites": {
+    "mixed_path_growth": [
+      "3.50136150",
+      "3.50136151"
+    ],
+    "split_to_joint_growth_lower_bound": [
+      "1.00007643",
+      "1.00007644"
+    ]
+  }
+}
