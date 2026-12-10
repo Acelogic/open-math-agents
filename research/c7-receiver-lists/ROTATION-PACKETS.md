@@ -142,4 +142,6 @@ A single pair of large suffix codes can already realize a large overlap. For bal
 
 ## Verification
 
+Conditioning all prefix fibers on a single cut-path observation forces short alternating cycles between different ordinary suffix codebooks. The equality case requires these cycles across exponentially many pairs of labels. A construction in the same analysis attains the partner counts at one chosen message. [Short cycles and complete rectangles](PREFIX-PATH-CELLS.md)
+
 The exact replay reconstructs all 13,180 balanced transition tables for $d=1,2,3,4$, enumerates the permutation case and checks the finite slice bound on all 23,137 ordered pairs of two explicit codes. It also checks a grouping by predicted differences against 2,649 sign words with up to two mistakes. Rational intervals certify the spectral and entropy comparisons. Lean verifies the finite flow, packing, cross-mass, slice, exceptional-size, Gram-test and prefix-fiber statements. The asymptotic estimates and the compound construction are proved in the text. [Exact replay](disjoint-boxes/rotation_packets.py) · [Replay output](disjoint-boxes/rotation-packets-replay.json) · [Lean lemmas](disjoint-boxes/RotationPackets.lean) · [Guard receipt](rotation-packets-verification.json)

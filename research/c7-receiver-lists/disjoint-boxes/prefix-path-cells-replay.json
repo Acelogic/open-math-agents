@@ -1,0 +1,166 @@
+{
+  "shared_prefix_cell": {
+    "prefix_sites": 21,
+    "suffix_sites": 56,
+    "available_prefixes": 512,
+    "used_prefixes": 71,
+    "raw_words": 421,
+    "suffix_pairs_checked": 88410,
+    "ordinary_confusable_pairs": 27720,
+    "ordinary_classes_at_center": 70,
+    "partners_per_class": 6,
+    "directed_uses_per_edge_at_center": 2,
+    "class_prediction_tests": 17920
+  },
+  "single_group": {
+    "group_length": 8,
+    "positive_changes": 2,
+    "negative_changes": 2,
+    "conditional_words": 420,
+    "ordinary_fixed_support_code": 6,
+    "zero_error_endpoint_code": 28,
+    "ordinary_clique_outputs": 256
+  },
+  "paired_cycle_graphs": {
+    "candidate_class_pairs": 2415,
+    "pairs_with_canonical_edges": 1260,
+    "canonical_edges": 12600,
+    "four_cycles": 2520,
+    "edges_on_four_cycles": 10080,
+    "largest_complete_rectangle_area_in_label_pair": 4,
+    "separate_complete_rectangle_shape": [
+      128,
+      128
+    ],
+    "complete_rectangle_edges_with_verified_type": 16384
+  },
+  "weighted_checksum": {
+    "physical_configurations": 1296,
+    "distinct_records": 63,
+    "full_observation_and_tilt_tests": 625
+  },
+  "rates": {
+    "bases": {
+      "full_path": [
+        "3.536020860",
+        "3.536020861"
+      ],
+      "target_theta": [
+        "3.317667207",
+        "3.317667208"
+      ],
+      "known_seed": [
+        "3.257865966",
+        "3.257865967"
+      ],
+      "cell_energy": [
+        "1.065815417",
+        "1.065815418"
+      ],
+      "max_prefix_class_rate": [
+        "1.085379477",
+        "1.085379478"
+      ],
+      "tilt_lower_tail": [
+        "1.065813651",
+        "1.065813652"
+      ],
+      "tilt_upper_tail": [
+        "1.065813658",
+        "1.065813659"
+      ],
+      "prediction_mass": [
+        "1.057315350",
+        "1.057315351"
+      ],
+      "few_partners_mass": [
+        "1.062792695",
+        "1.062792696"
+      ],
+      "exceptional_size": [
+        "3.536015025",
+        "3.536015026"
+      ],
+      "unconditional_partners_limit_at_052": [
+        "1.333782695",
+        "1.333782696"
+      ],
+      "conditional_upper_at_135": [
+        "3.297477970",
+        "3.297477971"
+      ],
+      "one_center_ordinary": [
+        "1.439978770",
+        "1.439978771"
+      ],
+      "one_center_cut_path": [
+        "1.529707071",
+        "1.529707072"
+      ],
+      "initial_star_colors": [
+        "1.062312238",
+        "1.062312239"
+      ],
+      "required_classes_at_equality": [
+        "1.065815417",
+        "1.065815418"
+      ],
+      "required_partners_at_equality": [
+        "1.363111189",
+        "1.363111190"
+      ],
+      "required_star_at_equality": [
+        "1.452824921",
+        "1.452824922"
+      ],
+      "covered_partners_per_class_at_mean_type": [
+        "1.327155715",
+        "1.327155716"
+      ],
+      "paired_mean_degree_from_seed": [
+        "1.338540991",
+        "1.338540992"
+      ],
+      "girth_gt8_fraction_at_equality": [
+        "0.990095125",
+        "0.990095126"
+      ],
+      "girth_gt10_fraction_from_seed": [
+        "0.946139049",
+        "0.946139050"
+      ],
+      "eight_cycle_threshold": [
+        "3.273924926",
+        "3.273924927"
+      ],
+      "balanced_biclique_side": [
+        "1.199991154",
+        "1.199991155"
+      ],
+      "rectangle_load_from_seed": [
+        "1.115459048",
+        "1.115459049"
+      ],
+      "rectangle_load_at_equality": [
+        "1.135934364",
+        "1.135934365"
+      ],
+      "conditional_upper_at_load_112": [
+        "3.271128498",
+        "3.271128499"
+      ]
+    },
+    "changed_fraction": [
+      "0.5260475418",
+      "0.5260475419"
+    ],
+    "directed_edge_fraction": [
+      "0.0375748244",
+      "0.0375748245"
+    ],
+    "rotation_coverage_lower": [
+      "0.5204475418",
+      "0.5204475419"
+    ]
+  }
+}
