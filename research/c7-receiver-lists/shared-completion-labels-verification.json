@@ -1,0 +1,24 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SharedCompletionLabels.lean",
+  "sha256": "ec969ae249d1ceb556af6115af152a7b38061e844a7026b2ed49f4b187ab7ee2",
+  "dependencies": {},
+  "olean_sha256": "9783cf4765df6478d22e6e1dffe7d97d6c72ab1a39fa5d01ec072b5a866f611b",
+  "start_swapouts": 79509561,
+  "end_swapouts": 79509561,
+  "start_memory_free_percent": 64,
+  "end_memory_free_percent": 63,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SharedCompletionLabels.handle_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedCompletionLabels.shared_pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedCompletionLabels.incidence_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedCompletionLabels.compatible_label_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SharedCompletionLabels.symmetric_bin_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

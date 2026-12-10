@@ -1,0 +1,170 @@
+{
+  "cycle_in_raw_symbols": [
+    0,
+    5,
+    2,
+    3,
+    1,
+    4,
+    6
+  ],
+  "handle_coefficients_in_cycle_order": [
+    [
+      2550,
+      2595,
+      2589,
+      2588,
+      2591,
+      2577,
+      2516
+    ],
+    [
+      4185,
+      375,
+      0,
+      860,
+      426,
+      2626,
+      5412
+    ]
+  ],
+  "soft_kernel_parameter": "1/100",
+  "far_comparisons": [
+    "1/250",
+    "1/40"
+  ],
+  "adjacent_fraction_above": "1/125",
+  "far_fraction_open_interval": [
+    "3/500",
+    "1/20"
+  ],
+  "partners_per_good_root": "211/200",
+  "shared_labels_per_retained_pair": "10083/10000",
+  "far_fraction_above_in_each_of_left_and_strong_right": "3/1000",
+  "distinct_right_words_per_good_root": "128/125",
+  "distinct_right_marker_profiles_per_good_root": "201/200",
+  "strong_marker_given_raw_in_cycle_order": [
+    "179/6240",
+    "151/156000",
+    "0",
+    "151/156000",
+    "151/156000",
+    "179/12480",
+    "4777/104000"
+  ],
+  "affinity_cost_in_nats_per_physical_site": {
+    "forced_pair_upper_interval": [
+      "978949/1000000000",
+      "19579/20000000"
+    ],
+    "independent_raw_pair_interval": [
+      "27973/10000000",
+      "2797301/1000000000"
+    ]
+  },
+  "growth_bases": {
+    "cutoff": [
+      "3.31762980",
+      "3.31762981"
+    ],
+    "menu_size": [
+      "1.01434652",
+      "1.01434653"
+    ],
+    "labels_per_root": [
+      "1.00928755",
+      "1.00928756"
+    ],
+    "independent_label_subset_overlap": [
+      "1.00425382",
+      "1.00425383"
+    ],
+    "balanced_handle_gain": [
+      "1.00406781",
+      "1.00406782"
+    ],
+    "weighted_mean_per_root_label": [
+      "1.02220347",
+      "1.02220348"
+    ],
+    "shared_label_threshold": [
+      "1.00832757",
+      "1.00832758"
+    ],
+    "exceptional_population_upper": [
+      "3.31753908",
+      "3.31753909"
+    ]
+  },
+  "exceptional_bases_by_event": {
+    "small_far_left": [
+      "3.31514503",
+      "3.31514504"
+    ],
+    "small_far_strong_right": [
+      "3.31606712",
+      "3.31606713"
+    ],
+    "large_far": [
+      "3.27985993",
+      "3.27985994"
+    ],
+    "small_adjacent": [
+      "3.31345300",
+      "3.31345301"
+    ],
+    "predicted": [
+      "3.31180246",
+      "3.31180247"
+    ],
+    "few_partners": [
+      "3.31531549",
+      "3.31531550"
+    ],
+    "few_right_words": [
+      "3.31562833",
+      "3.31562834"
+    ],
+    "few_right_profiles": [
+      "3.31697283",
+      "3.31697284"
+    ],
+    "few_shared_labels": [
+      "3.31753908",
+      "3.31753909"
+    ]
+  },
+  "two_right_word_construction": {
+    "states": 815,
+    "dictionaries": 7,
+    "adjacent_fraction": "6715/32256",
+    "left_far_fraction": "1265/32256",
+    "strong_right_far_fraction": "1/250",
+    "total_far_fraction": "174253/4032000",
+    "right_words": 2,
+    "right_marker_profiles": 2,
+    "adjacent_flag_fraction": "125/9216",
+    "growth_bases": {
+      "endpoint_population": [
+        "1.10617434",
+        "1.10617435"
+      ],
+      "degree": [
+        "1.06200326",
+        "1.06200327"
+      ],
+      "predicted_fraction_upper": [
+        "0.99768917",
+        "0.99768918"
+      ],
+      "shared_rich_labels_lower": [
+        "1.00928311",
+        "1.00928312"
+      ],
+      "ordinary_candidate_density_times_seven": [
+        "3.31773975",
+        "3.31773976"
+      ]
+    }
+  }
+}
