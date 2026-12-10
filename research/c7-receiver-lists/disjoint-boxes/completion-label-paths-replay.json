@@ -1,0 +1,146 @@
+{
+  "steps": 8,
+  "vertices": 9,
+  "shared_path_labels_required": "1001/1000",
+  "necessary": {
+    "handle_mean": [
+      "1.02220347",
+      "1.02220348"
+    ],
+    "compressed_triple_norm": [
+      "1.01286208",
+      "1.01286209"
+    ],
+    "profile_operator_cap": [
+      "1.01484867",
+      "1.01484868"
+    ],
+    "shared_label_threshold_for_eight_steps": [
+      "1.00163318",
+      "1.00163319"
+    ],
+    "repeated_profile_fraction_upper": [
+      "0.99944034",
+      "0.99944035"
+    ],
+    "exception_from_repeated_profiles": [
+      "3.31739765",
+      "3.31739766"
+    ],
+    "exception_from_few_path_labels": [
+      "3.31736757",
+      "3.31736758"
+    ],
+    "exception_from_few_edge_labels": [
+      "3.31753908",
+      "3.31753909"
+    ],
+    "roots_per_fixed_right_profile_upper": [
+      "1.88830526",
+      "1.88830527"
+    ],
+    "required_profile_disjoint_paths": [
+      "1.75693510",
+      "1.75693511"
+    ],
+    "number_of_balanced_right_profiles": [
+      "1.99659258",
+      "1.99659259"
+    ],
+    "number_of_balanced_complete_right_boxes": [
+      "2.06989205",
+      "2.06989206"
+    ],
+    "required_distinct_complete_box_paths": [
+      "1.82143619",
+      "1.82143620"
+    ],
+    "required_distinct_beginnings_per_heavy_complete_box": [
+      "1.60280329",
+      "1.60280330"
+    ]
+  },
+  "construction": {
+    "active_fractions_left_right": [
+      "2/25",
+      "13/16"
+    ],
+    "source_step_probability": "2/3",
+    "adjacent_fraction": "22831/122880",
+    "far_fractions_left_strong_right": [
+      "253/80640",
+      "16445/516096"
+    ],
+    "single_box_construction": {
+      "individual_ordinary_cycles": 360,
+      "growth_bases": {
+        "ordinary_candidate_density_times_seven": [
+          "3.31941533",
+          "3.31941534"
+        ],
+        "full_completion_beginnings_with_one_right_word": [
+          "1.74092350",
+          "1.74092351"
+        ]
+      }
+    },
+    "growth_bases": {
+      "roots_per_layer": [
+        "1.79331371",
+        "1.79331372"
+      ],
+      "degree_between_layers": [
+        "1.05515757",
+        "1.05515758"
+      ],
+      "right_partner_profiles": [
+        "1.05009176",
+        "1.05009177"
+      ],
+      "simultaneous_rich_labels_on_an_edge": [
+        "1.00847665",
+        "1.00847666"
+      ],
+      "simultaneous_rich_labels_on_eight_steps": [
+        "1.00245372",
+        "1.00245373"
+      ],
+      "profile_disjoint_paths_in_one_code": [
+        "1.77522199",
+        "1.77522200"
+      ],
+      "left_filler_tags": [
+        "1.50737539",
+        "1.50737540"
+      ],
+      "right_profiles_per_tag": [
+        "1.18012758",
+        "1.18012759"
+      ],
+      "tag_profile_incidences": [
+        "1.77889528",
+        "1.77889529"
+      ],
+      "displayed_roots_per_profile_upper": [
+        "1.01019124",
+        "1.01019125"
+      ],
+      "predicted_fraction_per_list": [
+        "0.99798023",
+        "0.99798024"
+      ],
+      "predicted_edge_label_tuple_fraction_upper": [
+        "0.99878269",
+        "0.99878270"
+      ],
+      "root_schedule_capacity": [
+        "2.44026995",
+        "2.44026996"
+      ],
+      "candidate_density_times_seven": [
+        "3.31773975",
+        "3.31773976"
+      ]
+    }
+  }
+}
