@@ -1,4 +1,26 @@
 {
+  "extra_pilot_certificate_limits_at_two_schedules": {
+    "convex_hull_density_upper_times_seven_before_extra_labels": [
+      "3.3005367",
+      "3.3005368"
+    ],
+    "method_population_ceiling_if_extension_density_reaches_cutoff": [
+      "2.9042216",
+      "2.9042217"
+    ],
+    "neighbor_information_factor_with_required_population": [
+      "1.0016544",
+      "1.0016545"
+    ],
+    "refined_density_upper_times_seven_at_required_population": [
+      "3.3059974",
+      "3.3059975"
+    ],
+    "sharp_neighbor_information_factor_at_zero_chart_loss": [
+      "1.0004994",
+      "1.0004995"
+    ]
+  },
   "forced_distinct_serving_words": [
     "3.3176298",
     "3.3176299"

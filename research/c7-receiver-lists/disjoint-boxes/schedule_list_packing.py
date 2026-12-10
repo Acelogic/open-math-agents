@@ -107,6 +107,102 @@ def auxiliary_density(arity, classify):
     return schedules.plus(schedules.LOG7, schedules.roots.minimum((native_site, other_site)))
 
 
+
+def upper_fifth_root(value):
+    """Round the positive fifth root up on a rational grid."""
+    unit = 10**10
+    low, high = 0, unit
+    target = unit**5 * value.numerator
+    assert 0 < value <= 1
+    while low < high:
+        middle = (low + high) // 2
+        if middle**5 * value.denominator < target:
+            low = middle + 1
+        else:
+            high = middle
+    assert (high-1)**5 * value.denominator < target <= high**5 * value.denominator
+    return F(high, unit)
+
+
+def ordinary_potentials():
+    seed = json.loads((HERE.parent / "phase-patterns" / "seed367.json").read_text())
+    assert len(set(map(tuple, seed))) == len(seed) == 367
+    hit = {tuple(F(int((j-i) % 7 in (0, 2, 4))) for j in range(7)) for i in range(7)}
+    hit.add((upper_fifth_root(F(367, 7**5)),) * 7)
+    for coord in range(5):
+        counts = [sum(word[coord] == j for word in seed) for j in range(7)]
+        for sign in (-1, 1):
+            for shift in range(7):
+                hit.add(tuple(upper_fifth_root(F(counts[(sign*j+shift) % 7], 7**4))
+                              for j in range(7)))
+    return hit
+
+
+def pilot_bounds(pair_capacity, pair_requirement):
+    chart_loss = schedules.shared.linear((1, pair_capacity), (-1, pair_requirement))
+    native, cost, free, overhead = [], [], [], []
+    potentials = ordinary_potentials()
+    for phase, fraction in (("weak", schedules.W), ("strong", schedules.S)):
+        channel = schedules.pair_channel(phase)
+        chart = ((0, 2, 4, 6),) if phase == "weak" else (0, 2, 4, (1, 3, 5), 6)
+        if phase == "weak":
+            assert all(channel[y] == channel[0] for y in (2, 4, 6))
+        else:
+            assert channel[1] == channel[3] == channel[5]
+            assert all(channel[0][j]+channel[2][j] == 2*channel[4][j] for j in range(7))
+
+        def output(row):
+            return tuple(sum(row[i] * channel[i][j] for i in range(7)) for j in range(7))
+
+        for mass, y in posterior_cells(phase, 2):
+            z = output(y)
+            native.append((fraction*mass, schedules.roots.chart_value(y, chart)))
+            reference = tuple((1+7*p)/2 for p in z)
+            normalizer = max(sum(p*h/d for p, h, d in zip(z, atom, reference)) for atom in potentials)
+            tangent = schedules.shared.linear((1, schedules.rect.log_bounds(normalizer)),
+                                               *[(p, schedules.rect.log_bounds(d))
+                                                 for p, d in zip(z, reference)])
+            cost.append((fraction*mass, tangent))
+            if phase != "strong":
+                continue
+            a, b, w = y[0], y[2], y[4]
+            if not (a+b and w):
+                continue
+            marked = a+b+w
+            f = w/marked
+            only_wild = list(y)
+            only_wild[0], only_wild[2], only_wild[4] = 0, 0, marked
+            only_spec = list(y)
+            only_spec[0], only_spec[2], only_spec[4] = marked*a/(a+b), marked*b/(a+b), 0
+            assert all(y[j] == f*only_wild[j]+(1-f)*only_spec[j] for j in range(7))
+
+            def gain(whole, wild, spec):
+                return schedules.shared.linear((1, schedules.roots.entropy(whole)),
+                                                (-f, schedules.roots.entropy(wild)),
+                                                (f-1, schedules.roots.entropy(spec)))
+
+            free.append((fraction*mass, gain(z, output(only_wild), output(only_spec))))
+            mixed_spec = tuple((a*channel[0][j]+b*channel[2][j])/(a+b) for j in range(7))
+            mixed_marked = tuple(f*v+(1-f)*u for v,u in zip(channel[4], mixed_spec))
+            overhead.append((fraction*mass*marked, gain(mixed_marked, channel[4], mixed_spec)))
+
+    schedules.close(schedules.shared.linear(*native), pair_capacity)
+    free_gain = schedules.shared.linear(*free)
+    overhead_gain = schedules.shared.linear(*overhead)
+    info_cap = schedules.plus(chart_loss, overhead_gain)
+    before = schedules.plus(schedules.LOG7, schedules.shared.linear(*cost))
+    after = schedules.plus(before, info_cap)
+    word_cap = schedules.shared.linear((1, pair_capacity), (1, before), (1, overhead_gain),
+                                       (-1, schedules.B))
+    assert 0 < free_gain[0] < free_gain[1] < overhead_gain[0]
+    assert after[1] < schedules.B[0] and word_cap[1] < pair_requirement[0]
+    return {"sharp_neighbor_information_factor_at_zero_chart_loss": free_gain,
+            "neighbor_information_factor_with_required_population": info_cap,
+            "convex_hull_density_upper_times_seven_before_extra_labels": before,
+            "refined_density_upper_times_seven_at_required_population": after,
+            "method_population_ceiling_if_extension_density_reaches_cutoff": word_cap}
+
+
 def replay():
     counts = schedules.counts()
     pack = counts["geometrically_incompatible_schedules_forced"]
@@ -153,6 +249,8 @@ def replay():
     result["pair_type"] = {"sharp_actual_candidate_base": bracket(pair_capacity),
                            "ordinary_density_times_seven": bracket(pair_ordinary),
                            "auxiliary_density_times_seven": bracket(pair_aux)}
+    result["extra_pilot_certificate_limits_at_two_schedules"] = {
+        name: bracket(value) for name, value in pilot_bounds(pair_capacity, gamma[2]).items()}
     root, follow = coverage_certificate(24, classify=True, include_extensions=True)
     coarse_aux = auxiliary_density(24, classify=True)
     density = schedules.roots.minimum((root, coarse_aux))

@@ -73,6 +73,34 @@ theorem pair_geometry :
     (4*((5:ℚ)/8)^2+12*((1:ℚ)/8)^2+6*((1:ℚ)/2)^2)/7 = 13/28 := by
   norm_num
 
+/-- The finite entropy change-of-measure bound used for every extra pilot label.
+The normalizer may include points outside the positive support of p. -/
+theorem log_potential_bound {I : Type*} (s : Finset I) (p q hit : I → ℝ) (M : ℝ)
+    (hp : ∀ i ∈ s, 0 < p i) (hq : ∀ i ∈ s, 0 < q i) (hh : ∀ i ∈ s, 0 < hit i)
+    (hM : 0 < M) (total : ∑ i ∈ s, p i = 1)
+    (normalizer : ∑ i ∈ s, q i * hit i ≤ M) :
+    ∑ i ∈ s, p i * Real.log (hit i) ≤
+      (∑ i ∈ s, p i * Real.log (p i / q i)) + Real.log M := by
+  have point (i : I) (hi : i ∈ s) :
+      p i * Real.log (hit i) ≤ p i * Real.log (p i / q i) + p i * Real.log M +
+        (q i * hit i / M - p i) := by
+    have pp := hp i hi
+    have pq := hq i hi
+    have ph := hh i hi
+    have h := mul_le_mul_of_nonneg_left (Real.log_le_sub_one_of_pos
+      (show 0 < q i * hit i / (p i * M) by positivity)) pp.le
+    have rhs : p i * (q i * hit i / (p i * M) - 1) = q i * hit i / M - p i := by
+      field_simp
+    rw [rhs, Real.log_div (mul_ne_zero pq.ne' ph.ne') (mul_ne_zero pp.ne' hM.ne'),
+      Real.log_mul pq.ne' ph.ne', Real.log_mul pp.ne' hM.ne'] at h
+    rw [Real.log_div pp.ne' pq.ne']
+    linarith
+  have bound := sum_le_sum point
+  have scaled : (∑ i ∈ s, q i * hit i) / M ≤ 1 := (div_le_one hM).2 normalizer
+  rw [sum_add_distrib, sum_add_distrib, sum_sub_distrib, ← sum_div, ← sum_mul, total,
+      one_mul] at bound
+  linarith
+
 #print axioms SevenCycle.ScheduleListPacking.separated_minima
 #print axioms SevenCycle.ScheduleListPacking.cover_count
 #print axioms SevenCycle.ScheduleListPacking.simultaneous_tests
@@ -80,6 +108,7 @@ theorem pair_geometry :
 #print axioms SevenCycle.ScheduleListPacking.equalized_rate
 #print axioms SevenCycle.ScheduleListPacking.two_pin_moments
 #print axioms SevenCycle.ScheduleListPacking.pair_geometry
+#print axioms SevenCycle.ScheduleListPacking.log_potential_bound
 
 end
 end SevenCycle.ScheduleListPacking
