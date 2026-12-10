@@ -59,19 +59,19 @@ theorem thirteen_fibers {I : Type*} [Fintype I] (size : I → ℕ) (many : 37 �
   omega
 
 /-- Once every fixed five-input summary has complementary theta at least
-1046/25, the original raw and check dimensions limit how often it can occur. -/
+418429/10000, the original raw and check dimensions limit how often it can occur. -/
 theorem fixed_summary_budget {t q d : ℕ} (positive : 0<t) (length : d+5*q=53*t)
-    (cap : (1046/25:ℝ)^q * (7/theta)^d ≤ theta^(33*t)) : 8*q < 43*t := by
-  let S : ℝ := 1046/25
+    (cap : (418429/10000:ℝ)^q * (7/theta)^d ≤ theta^(33*t)) : 6*q < 29*t := by
+  let S : ℝ := 418429/10000
   have sp : 0<S := by norm_num [S]
   have base : (7:ℝ)^5 < S*theta^5 :=
     (by norm_num [S] : (7:ℝ)^5 < S*(3317667/1000000:ℝ)^5).trans_le
       (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (by norm_num) theta_window.1.le _) sp.le)
-  have cross : theta^473 < S^43 * 7^209 :=
-    (pow_le_pow_left₀ theta_pos.le theta_window.2.le 473).trans_lt (by
-      change (33176673/10000000:ℝ)^473 < (1046/25:ℝ)^43 * 7^209
+  have cross : theta^371 < S^29 * 7^173 :=
+    (pow_le_pow_left₀ theta_pos.le theta_window.2.le 371).trans_lt (by
+      change (33176673/10000000:ℝ)^371 < (418429/10000:ℝ)^29 * 7^173
       rw [div_pow,div_pow,div_mul_eq_mul_div,div_lt_div_iff₀ (by positivity) (by positivity)]
-      exact_mod_cast (show (33176673:ℕ)^473 * 25^43 < 1046^43 * 7^209 * 10000000^473
+      exact_mod_cast (show (33176673:ℕ)^371 * 10000^29 < 418429^29 * 7^173 * 10000000^371
         by decide +kernel))
   change S^q * (7/theta)^d ≤ theta^(33*t) at cap
   have ratio_pos : 0 < 7/theta := div_pos (by norm_num) theta_pos
@@ -89,10 +89,10 @@ theorem fixed_summary_budget {t q d : ℕ} (positive : 0<t) (length : d+5*q=53*t
     nlinarith only [bounds,congrArg (fun x : ℝ => x*Real.log theta) dims,
       congrArg (fun x : ℝ => x*Real.log 7) dims]
   have gain : 0 < Real.log S + 5*Real.log theta - 5*Real.log 7 := by linarith only [gb]
-  have gap : 8*(86*Real.log theta - 53*Real.log 7) <
-      43*(Real.log S + 5*Real.log theta - 5*Real.log 7) := by linarith only [cb]
+  have gap : 6*(86*Real.log theta - 53*Real.log 7) <
+      29*(Real.log S + 5*Real.log theta - 5*Real.log 7) := by linarith only [cb]
   by_contra! bad
-  have bad' : 43*(t:ℝ) ≤ 8*q := by exact_mod_cast bad
+  have bad' : 29*(t:ℝ) ≤ 6*q := by exact_mod_cast bad
   have tp : (0:ℝ)<t := by exact_mod_cast positive
   nlinarith only [compare,mul_lt_mul_of_pos_right gap tp,mul_nonneg (sub_nonneg.mpr bad') gain.le]
 

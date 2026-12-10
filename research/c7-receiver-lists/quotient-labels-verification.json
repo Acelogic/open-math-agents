@@ -6,7 +6,7 @@
     "-M12288"
   ],
   "source": "QuotientLabels.lean",
-  "sha256": "6e57f8c28dfd6b8fdb2b9837c639fbe573fa6f48593cf3b5109fe31661c191fb",
+  "sha256": "5d254d2ddb678ce7cd8abe6abda8307ac08c0dc27818dcca2b03b4b592b9c2cb",
   "dependencies": {
     "SummaryBudget": "0c48421fff3183c75fd0a68c2a26a0bb91efdd5417713504a418365ff3239423",
     "Systematic35": "782d844a7095dc392e130f017fd0c22521905c882458c54d9f5fdf20b8100eb0",
@@ -14,11 +14,11 @@
     "ReceiverLists": "3903034372bc74502b8b413346742daf146389b738b8751ecffdab59fa7c4cf5",
     "ErasureOrthogonal": "e5cb458033b8657f8fd665834d29f98042c7f5f43e9a5fc03288e0e855c9cdc6"
   },
-  "olean_sha256": "b0547879e3a0a2e53c8dc1c6f9dc048d6aa4991b00f1f02fce7f9baabfd5999d",
+  "olean_sha256": "034a380861aca43c141114bf8d5384a2292d9ae442f6951dd86584758b7018b8",
   "start_swapouts": 79006765,
   "end_swapouts": 79006765,
-  "start_memory_free_percent": 60,
-  "end_memory_free_percent": 60,
+  "start_memory_free_percent": 59,
+  "end_memory_free_percent": 59,
   "exit_code": 0,
   "axiom_audit": [
     "'SevenCycle.QuotientLabels.exceptional_count' depends on axioms: [propext, Classical.choice, Quot.sound]",

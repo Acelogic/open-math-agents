@@ -10,15 +10,26 @@
     }
   },
   "ramsey_12_lower_certificates": 11,
-  "lowest_certified_12_vertex_primal": "186273/38467",
+  "lowest_certified_12_vertex_primal": "242147779/50000072",
   "ramsey_12_upper_certificates": 1,
   "impossible_core_upper_bound": "481/100",
-  "lower_bound_for_every_fixed_49_label_quotient": "1046/25",
-  "systematic_53t_to_33t_necessary_budget": "8*q < 43*t",
+  "lower_bound_for_every_fixed_49_label_quotient": "418429/10000",
+  "systematic_53t_to_33t_necessary_budget": "6*q < 29*t",
   "ten_disjoint_five_input_maps_with_at_most_49_labels_each": "excluded at every positive scale",
   "unrestricted_53_to_33_five_sets_requiring_at_least_50_response_functions": {
-    "at_least": 1712304,
+    "at_least": 1906884,
     "out_of": 2869685,
-    "asymptotic_fraction_lower_limit": "(381/424)^5"
+    "asymptotic_fraction_lower_limit": "(289/318)^5"
+  },
+  "map_passing_every_local_response_count_with_a_collision": {
+    "raw_sites": 53,
+    "check_sites": 33,
+    "all_five_sets_minimum_response_functions": 343,
+    "explicit_colliding_near_difference": [
+      1,
+      -1,
+      -1,
+      1
+    ]
   }
 }

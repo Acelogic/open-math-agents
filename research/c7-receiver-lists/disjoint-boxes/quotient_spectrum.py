@@ -1,7 +1,7 @@
 """Replay the exact small-graph certificates for arbitrary fixed five-input summaries."""
 from fractions import Fraction
 from functools import lru_cache
-from itertools import combinations, combinations_with_replacement, permutations
+from itertools import combinations, combinations_with_replacement, permutations, product
 from pathlib import Path
 import hashlib
 import json
@@ -143,6 +143,26 @@ def symmetric(n, lower):
     return a
 
 
+def check_response_example():
+    corners = [(0,0,0),(1,0,0),(0,1,0),(1,1,0)]
+    points = corners + [p for p in product(range(7),repeat=3) if p not in corners][:49]
+    columns = {(1,*p,*(v*v%7 for v in p)) for p in points}
+    assert len(columns)==53
+    # The leading one turns linear dependence of three distinct columns
+    # into a third column in the interior of their affine line.
+    for a,b in combinations(columns,2):
+        for t in range(2,7):
+            assert tuple((x+t*(y-x))%7 for x,y in zip(a,b)) not in columns
+    def encode(raw):
+        cols=[(1,*p,*(v*v%7 for v in p)) for p in points]
+        return tuple(sum(d*col[i] for d,col in zip(raw,cols))%7 for i in range(7))+(0,)*26
+    zero = (0,)*53
+    nearby = (1,6,6,1)+(0,)*49
+    assert zero!=nearby and set(nearby)<={0,1,6} and encode(zero)==encode(nearby)
+    return {"raw_sites":53,"check_sites":33,"all_five_sets_minimum_response_functions":343,
+            "explicit_colliding_near_difference":[1,-1,-1,1]}
+
+
 def verify():
     cert = json.loads(CERT.read_text())
     # McKay's published complete catalogues. The SHA-256s cover the
@@ -185,7 +205,7 @@ def verify():
             positive_definite(a)
             assert all(a[i][j]==0 for i,j in pairs(12) if (g[i]>>j)&1)
             value=Fraction(sum(map(sum,a)),sum(a[i][i] for i in range(12)))
-            assert value>Fraction(121,25)
+            assert value>Fraction(48429,10000)
             lower_values.append(value)
         else:
             assert entry["type"]=="dual" and entry["denominator"]==5
@@ -199,19 +219,20 @@ def verify():
     def cubic(x):
         return x**3+7*x**2-49*x+49
     assert cubic(lo)<0<cubic(h)
-    s=Fraction(1046,25)
-    assert 37+Fraction(481,100)<(7/h)**5 and 37+Fraction(121,25)==s
-    assert s*(lo/7)**5>1 and s**43*7**209>h**473
+    s=Fraction(418429,10000)
+    assert 37+Fraction(481,100)<(7/h)**5 and 37+Fraction(48429,10000)==s
+    assert s*(lo/7)**5>1 and s**29*7**173>h**371
     assert 343*s**10>h**36
-    assert 53 >= 9*5+5 and 387*2+40 <= 424*2
-    assert comb(48,5)==1712304 and comb(53,5)==2869685
+    assert 9*29+6*5 <= 6*53
+    assert comb(49,5)==1906884 and comb(53,5)==2869685
     return {"triangle_extensions":totals, "ramsey_12_lower_certificates":len(lower_values),
             "lowest_certified_12_vertex_primal":str(min(lower_values)), "ramsey_12_upper_certificates":upper_count,
-            "impossible_core_upper_bound":"481/100","lower_bound_for_every_fixed_49_label_quotient":"1046/25",
-            "systematic_53t_to_33t_necessary_budget":"8*q < 43*t",
+            "impossible_core_upper_bound":"481/100","lower_bound_for_every_fixed_49_label_quotient":"418429/10000",
+            "systematic_53t_to_33t_necessary_budget":"6*q < 29*t",
             "ten_disjoint_five_input_maps_with_at_most_49_labels_each":"excluded at every positive scale",
             "unrestricted_53_to_33_five_sets_requiring_at_least_50_response_functions":{
-                "at_least":comb(48,5),"out_of":comb(53,5),"asymptotic_fraction_lower_limit":"(381/424)^5"}}
+                "at_least":comb(49,5),"out_of":comb(53,5),"asymptotic_fraction_lower_limit":"(289/318)^5"},
+            "map_passing_every_local_response_count_with_a_collision":check_response_example()}
 
 
 if __name__=="__main__":
