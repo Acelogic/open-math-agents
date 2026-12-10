@@ -1,0 +1,25 @@
+{
+  "raw_sites": 53,
+  "check_sites": 35,
+  "prefix_colors": 79792266297612001,
+  "tail_words": 31,
+  "tail_translates_checked": 343,
+  "five_site_differences_checked": 243,
+  "ordered_syndrome_pairs_with_near_representatives": 2401,
+  "pairs_in_check_seed_verified": 67161,
+  "raw_colors": 882862817421965331,
+  "available_check_words": 896731549611390223,
+  "end_to_end_near_pairs_checked": 110,
+  "scalar_haemers_target_over_raw_coloring": "22539340290692258087863249/22110011240126881216856064",
+  "necessary_adaptive_five_check_chain": {
+    "367": "27*q < t",
+    "392": "7*q < t",
+    "401": "5*q < 7*t"
+  },
+  "necessary_49_label_five_input_budget_at_33_checks": "48*q < t",
+  "minimum_check_sites_at_scale_one_for_the_ten_syndromes_and_full_tail": 35,
+  "some_context_minimum_distinct_outputs_for_any_five_raw_sites_at_53_33": {
+    "lovasz_bound_only": 43,
+    "using_published_five_site_bound_392": 45
+  }
+}

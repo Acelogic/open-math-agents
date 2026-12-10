@@ -1,0 +1,25 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "Systematic35.lean",
+  "sha256": "157e8c441aa7a0a022cdc2c38eadcb3931524916be627fd75618d9b0c2b87292",
+  "dependencies": {},
+  "olean_sha256": "782d844a7095dc392e130f017fd0c22521905c882458c54d9f5fdf20b8100eb0",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 59,
+  "end_memory_free_percent": 58,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.Systematic35.check_separates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.Systematic35.tail_separates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.Systematic35.syndrome_separates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.Systematic35.syndrome_cross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.Systematic35.one_block_separates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.Systematic35.systematic_53_35' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

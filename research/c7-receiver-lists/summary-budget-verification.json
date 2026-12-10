@@ -1,0 +1,32 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SummaryBudget.lean",
+  "sha256": "a07a3abf3f5d69abd87f744aab522a4735ee7a570a1d8029a5d2ff21dafa9f1e",
+  "dependencies": {
+    "Systematic35": "782d844a7095dc392e130f017fd0c22521905c882458c54d9f5fdf20b8100eb0",
+    "SeparatorColours": "c9c40e356f79ffbb39b0c347b80c9d72c01fc43f615c5c6e91a965396aa24f7f",
+    "ReceiverLists": "3903034372bc74502b8b413346742daf146389b738b8751ecffdab59fa7c4cf5",
+    "ErasureOrthogonal": "e5cb458033b8657f8fd665834d29f98042c7f5f43e9a5fc03288e0e855c9cdc6"
+  },
+  "olean_sha256": "0c48421fff3183c75fd0a68c2a26a0bb91efdd5417713504a418365ff3239423",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 57,
+  "end_memory_free_percent": 56,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SummaryBudget.records_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.raw_block_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.syndrome_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.only_few_local_syndromes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.no_34_recode' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.heavy_records_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.some_slice_43' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SummaryBudget.some_slice_45_of_cap392' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
