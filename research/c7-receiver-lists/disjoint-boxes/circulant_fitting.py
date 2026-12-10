@@ -152,11 +152,21 @@ def square(v):
     return a*a,b*b
 
 
+def xlogx(v):
+    if v[1]==0:
+        return point(0)
+    if v[0]==0:
+        assert v[1]<F(1,4)
+        return v[1]*repair.log(v[1])[0],F(0)
+    return mul(v,repair.shared.log_interval(*v))
+
+
 def pencil_score(cosines,d,b,e,x,y):
     # H_k has diagonal 1+b cos(k), d+e cos(k) and upper right
     # x exp(ik)+y exp(-ik). The imaginary off-diagonal of T cancels
     # between conjugate frequencies. Use rational outward intervals.
     t00=t11=z=point(0)
+    spectrum=[]
     for c in cosines:
         v=add(point(1),times(b,c))
         w=add(point(d),times(e,c))
@@ -166,8 +176,10 @@ def pencil_score(cosines,d,b,e,x,y):
         sin2=add(point(1),times(-1,square(c)))
         imag2=times((x-y)**2,sin2)
         radius=sqrtv(add(square(diagonal),square(re),imag2))
-        plus=sqrtv(magnitude(add(center,radius)))
-        minus=sqrtv(magnitude(add(center,times(-1,radius))))
+        high=magnitude(add(center,radius))
+        low=magnitude(add(center,times(-1,radius)))
+        spectrum.extend((high,low))
+        plus,minus=sqrtv(high),sqrtv(low)
         midpoint=times(F(1,2),add(plus,minus))
         if radius==point(0):
             direction=point(0)
@@ -182,7 +194,22 @@ def pencil_score(cosines,d,b,e,x,y):
     assert determinant[0]>0
     trace=mul(add(t11,times(d,t00)),reciprocal(determinant))
     compression=magnitude(trace) if d>0 else sqrtv(add(square(trace),times(-4*d,reciprocal(determinant))))
-    return times(F(1,7),mul(add(t00,t11),reciprocal(compression)))
+    total=add(t00,t11)
+    feasible=times(F(1,7),mul(total,reciprocal(compression)))
+    all_weights_floor=times(F(1,14)/(1+abs(d)),square(total))
+    l1=add(*spectrum)
+    logv=lambda v:repair.shared.log_interval(*v)
+    entropy=add(logv(l1),times(-1,mul(reciprocal(l1),add(*(xlogx(v) for v in spectrum)))))
+    log_scale=logv(times(F(1,14),l1))
+    if abs(d)==1:
+        # L1 >= seven times the trace norm of the mean A, which is 14.
+        scale_floor=max(0,log_scale[0])
+    else:
+        # This branch covers p in [1,2]. The scalar compression in the
+        # first coordinate supplies the lower bound for all larger p.
+        scale_floor=min(log_scale[0],2*log_scale[0])
+    uniform_log_floor=entropy[0]+scale_floor-repair.log(1+abs(d))[1]
+    return feasible,all_weights_floor,uniform_log_floor
 
 
 def rank_two_search(cosines):
@@ -191,18 +218,22 @@ def rank_two_search(cosines):
     tested=0
     possible_minimizers=[]
     for d,b,e,x,y in product((F(1),F(-1),F(1,2)),(-1,0,1),(-1,0,1),(F(1,2),F(1),F(3,2)),(-1,0,1)):
-        result=pencil_score(cosines,d,b,e,x,y)
-        assert result[0]>theta[1]
-        if result[0]<=F(7,2):
+        result,all_weights_floor,uniform_log_floor=pencil_score(cosines,d,b,e,x,y)
+        assert all_weights_floor[0]>theta[1]
+        if (d,b,e,x,y)!=(1,0,0,1,0):
+            assert uniform_log_floor>repair.log(F(7,2))[1]
+        if all_weights_floor[0]<=F(7,2):
             possible_minimizers.append((d,b,e,x,y))
-        lower=result[0] if lower is None else min(lower,result[0])
+        lower=all_weights_floor[0] if lower is None else min(lower,all_weights_floor[0])
         upper=result[1] if upper is None else min(upper,result[1])
         tested+=1
     assert lower<=F(7,2)<=upper and upper-lower<F(1,10**6)
     assert possible_minimizers==[(1,0,0,1,0)]
+    assert F('4.607280569')/(1+F(1,2)**2)>F(7,2)
     return {"hermitian_pencils":tested,"exact_formula":"Tr(T)/(7 ||T^(-1/2) A T^(-1/2)||_1)",
             "minimum_interval":repair.fixed_point_bounds((lower,upper),7),
-            "exact_minimum":"7/2","minimizer_d_b_e_x_y":[1,0,0,1,0]}
+            "exact_minimum":"7/2","minimum_over":"all feasible Fourier weights and all real Schatten exponents p >= 1",
+            "minimizer_d_b_e_x_y":[1,0,0,1,0]}
 
 
 if __name__=="__main__":

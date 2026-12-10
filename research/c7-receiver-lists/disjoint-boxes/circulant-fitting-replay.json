@@ -75,6 +75,7 @@
       "3.5000001"
     ],
     "exact_minimum": "7/2",
+    "minimum_over": "all feasible Fourier weights and all real Schatten exponents p >= 1",
     "minimizer_d_b_e_x_y": [
       1,
       0,

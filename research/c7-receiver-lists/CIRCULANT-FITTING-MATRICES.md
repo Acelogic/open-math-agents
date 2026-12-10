@@ -53,13 +53,22 @@ The displayed numbers are rounded. The third spectrum is nonnegative, so $L_3=7$
 
 The larger family already reaches $7/2$ for every $p$. Take $A=I_2$ and $H_k$ with diagonal ones and upper-right entry $\omega^k$. Its eigenvalues are $0,2$, and $T=7\cdot2^{s-1}I_2$. Equivalently take $S=I_7$ and project vertex $i$ onto the two ordinary cycle edges containing it. Nonneighbor projections are orthogonal and every compressed operator has two nonzero eigenvalues, both equal to one.
 
-We tested the explicit $T$ construction at $p=1$ on the following 243 two-dimensional Hermitian pencils:
+There is a lower bound valid for **every choice of the positive weights** for a given pencil. For any density matrix $D$, put $C_k=X_k^{-1/2}H_k X_k^{-1/2}$ and $W_k=X_k^{1/2}D^{1/2}$. Then $D^{1/2}H_kD^{1/2}=W_k^\dagger C_k W_k$. The Schatten product inequality with $1/s=1/2+1/p+1/2$ gives $\|W_k^\dagger C_k W_k\|_s\le(\operatorname{Tr}D X_k)\|C_k\|_p$. The inequality for positive exponents follows by taking exterior powers to bound each product of the largest singular values of a product, passing from weak log-majorization to sums of their $s$th powers, and applying scalar Hölder. Since $\sum_k\operatorname{Tr}D X_k=1$, scalar Hölder over $k$ now gives the certificate lower bound
+\[
+ \frac{\left(\sum_k\operatorname{Tr}|D^{1/2}H_kD^{1/2}|^s\right)^{p+1}}
+ {7^p\|A\|_p^p}.
+\]
+This test permits singular $D$, including projections onto one internal direction. [Singular-value product inequality and weak log-majorization](https://userpages.umbc.edu/~gowda/papers/trGOW20-02.pdf)
+
+We tested the following 243 two-dimensional Hermitian pencils:
 \[
  H_k=\begin{pmatrix}
   1+b\cos(2\pi k/7) & x\omega^k+y\omega^{-k}\\
   x\omega^{-k}+y\omega^k & d+e\cos(2\pi k/7)
  \end{pmatrix}.
 \]
-Here $d$ ranges over $1,-1,1/2$, $b,e,y$ over $-1,0,1$, and $x$ over $1/2,1,3/2$. This includes indefinite matrices and noncommuting Fourier coefficients. Rational outward intervals put all 242 other tested values strictly above $7/2$. The exact minimum is attained at $(d,b,e,x,y)=(1,0,0,1,0)$. The unconstrained matrix $B$ and the separate positive weights $X_k$ in the exact formulation remain available. A ratio strictly below the exact $\theta$ would prove the gap.
+Here $d$ ranges over $1,-1,1/2$, $b,e,y$ over $-1,0,1$, and $x$ over $1/2,1,3/2$. This includes indefinite matrices and noncommuting Fourier coefficients. **The minimum over these pencils, all admissible weights $X_k$, and all real $p\ge1$ is exactly $7/2$.** It is attained at $(d,b,e,x,y)=(1,0,0,1,0)$.
+
+To verify the lower bound, first use $D=I_2/2$. Let $L$ be the sum of all fourteen absolute eigenvalues of the $H_k$, and $P$ these values normalized by $L$. The bound becomes $(L/14)^p\exp H_s(P)/(1+|d|^p)$. If $|d|=1$ then $L\ge7\|A\|_1=14$ by the triangle inequality. The lower bound for all $p$ is therefore $(L/14)\exp H(P)/2$. For $d=1/2$ and $1\le p\le2$, use $\min(L/14,(L/14)^2)\exp H(P)/(1+|d|)$. For $d=1/2$, $p\ge2$, the projection $D$ onto the first coordinate gives a scalar pencil with mean one. Its lower bound divided by $1+2^{-p}$ exceeds $4.607280569/(1+1/4)>7/2$. Rational intervals certify that the appropriate entropy bounds strictly exceed $7/2$ for every pencil except the stated minimizer, whose nonzero eigenvalues are all two. The replay also evaluates the feasible $T$ construction at $p=1$. The free matrix $B$, arbitrary block dimension, and the full positive weights in the seven-block formula give the remaining search space. A ratio strictly below the exact $\theta$ would prove the gap.
 
 The reproducible calculation isolates the three cosine roots of $8z^3+4z^2-4z-1$ and bounds every logarithm and square root by rationals. It also checks 3,969 values of correlated two-site polynomials. Six extremal slices are recognized exactly in the seventh cyclotomic field. Four Lean lemmas check finite slice composition, the strict-concavity endpoint step, product moments and the flat-diagonal identity. The Fourier argument and the variational equivalence are proved above. [Exact replay](disjoint-boxes/circulant_fitting.py) · [Output](disjoint-boxes/circulant-fitting-replay.json) · [Lean lemmas](disjoint-boxes/CirculantFitting.lean) · [Compiler receipt](circulant-fitting-verification.json)
