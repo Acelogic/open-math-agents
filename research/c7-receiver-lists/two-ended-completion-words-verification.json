@@ -1,0 +1,22 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "TwoEndedCompletionWords.lean",
+  "sha256": "a0ed72cc2b66b6d3c9832f88eea56d2add0bbed041c6aba744fa7c81acdfe33d",
+  "dependencies": {},
+  "olean_sha256": "27af671a7d2754d508a022370f4c3c353c8ed4b9bc6590636bc0aa75db88392f",
+  "start_swapouts": 79509561,
+  "end_swapouts": 79509561,
+  "start_memory_free_percent": 64,
+  "end_memory_free_percent": 64,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.TwoEndedCompletionWords.opposite_sign_moment' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.TwoEndedCompletionWords.independent_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.TwoEndedCompletionWords.label_mass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

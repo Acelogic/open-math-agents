@@ -64,4 +64,6 @@ For each satellite one may use equal masks containing the step-three positions i
 
 ## Verification
 
+There is now a construction with full four-word degree and exponentially many surviving neighbors at both endpoints in one prescribed collection. The high-rate case also has a stronger requirement across many labels. [Two-ended completion neighborhoods](TWO-ENDED-COMPLETION-WORDS.md)
+
 Run `python3 -I disjoint-boxes/completion_distance_shell.py` from the research package. It checks the rational trigonometric enclosure, both mask comparisons, the factorial-length estimates, the collision count after assigning a collection, and all 455 charts in the center construction. Lean verifies the finite spectral multiplier estimate, the direction of the adjacent-weight ratio comparison, and subtraction of the excluded energy. The tensor representation and the asymptotic deductions are given above. [Exact replay](disjoint-boxes/completion_distance_shell.py) · [Numerical certificates](disjoint-boxes/completion-distance-shell-replay.json) · [Lean source](disjoint-boxes/CompletionDistanceShell.lean) · [Compiler receipt](completion-distance-shell-verification.json)
