@@ -1,0 +1,63 @@
+{
+  "far_fraction_strictly_above": "9/4000",
+  "far_fraction_at_most": "1/200",
+  "mask_tilt": "1/585",
+  "comparison_parameter": "3/2000",
+  "shell_growth_bases": {
+    "mean_energy_for_small_far_count": [
+      "1.03949002",
+      "1.03949003"
+    ],
+    "partition_mean_at_rate_3_317_lower": [
+      "1.03955302",
+      "1.03955303"
+    ],
+    "small_far_exceptional_base": [
+      "3.31626484",
+      "3.31626485"
+    ],
+    "small_adjacent_exceptional_base": [
+      "3.31699342",
+      "3.31699343"
+    ],
+    "low_degree_exceptional_base": [
+      "3.31679220",
+      "3.31679221"
+    ],
+    "neighbors_in_one_menu_lower": [
+      "1.00508058",
+      "1.00508059"
+    ]
+  },
+  "star": {
+    "uniform_fraction_available_in_strong_zero_cells": "99223/104000",
+    "far_fraction": "3/1250",
+    "adjacent_fraction": "19/40",
+    "chart_counts": [
+      35,
+      420
+    ],
+    "growth_bases": {
+      "weak_star_chart_minimum": [
+        "1.83356434",
+        "1.83356435"
+      ],
+      "strong_star_chart_minimum": [
+        "1.68097909",
+        "1.68097910"
+      ],
+      "satellites": [
+        "1.38991821",
+        "1.38991822"
+      ],
+      "center_predicted_fraction_upper": [
+        "0.95112327",
+        "0.95112328"
+      ],
+      "center_weight_lower": [
+        "1.05078175",
+        "1.05078176"
+      ]
+    }
+  }
+}

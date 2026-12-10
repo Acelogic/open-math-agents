@@ -1,0 +1,22 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "CompletionDistanceShell.lean",
+  "sha256": "1bba0f0f0092bdd353056963cd66b9c03b2aa4eff891d0df1bb9cd49b4318d30",
+  "dependencies": {},
+  "olean_sha256": "16d0fb0618a9058ac279ae903d155a59771dede8bdc2f2f924738167de7569eb",
+  "start_swapouts": 79509561,
+  "end_swapouts": 79509561,
+  "start_memory_free_percent": 65,
+  "end_memory_free_percent": 64,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.CompletionDistanceShell.spectral_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CompletionDistanceShell.adjacent_ratio_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CompletionDistanceShell.energy_in_shell' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

@@ -87,4 +87,6 @@ It follows that any observation using the two formulas for $K_U$ and $M_U$ above
 
 ## Reproduction
 
+The ordinary cycle separation also restricts the distances between high-multiplicity completion words in these collections. [Distances between completion words](COMPLETION-DISTANCE-SHELL.md)
+
 Run `python3 -I disjoint-boxes/completion_library_menus.py` from the research package. It reconstructs the channels from the seven-cycle, checks the simplex covers and the divergence witness, and certifies the size and count intervals. Four finite Lean lemmas verify the normalized Jensen majorant, the centered variance estimate, the power count and the retention argument. The product, asymptotic covering and high-rate deductions are proved above. [Replay](disjoint-boxes/completion_library_menus.py) · [Channel verifier](disjoint-boxes/fine_channel_moments.py) · [Exact output](disjoint-boxes/completion-library-menus-replay.json) · [Lean source](disjoint-boxes/CompletionLibraryMenus.lean) · [Compiler receipt](completion-library-menus-verification.json)
