@@ -79,4 +79,6 @@ These labels can be realized as actual prefixes of a single path observation. Th
 
 ## Verification
 
+A separate test of the new Schatten upper bounds gives an exact seven-block matrix formulation and rules out its scalar translation-invariant certificates on every strong power. [Schatten fitting matrices for the seven-cycle](CIRCULANT-FITTING-MATRICES.md)
+
 The arithmetic replay checks all 88,410 pairs in a 421-word code with one shared prefix output, 17,920 prediction tests and 625 complete weighted checksum tests. Among 2,415 candidate label pairs it finds 12,600 exact-type edges and 2,520 distinct four-cycles. A separate $128$ by $128$ complete rectangle is checked edge by edge. Rational intervals certify the rate comparisons. Eleven finite Lean lemmas verify cell separation and averaging, weighted branching, prediction charging, row accounting, the local move graphs, uniqueness of the opposite midpoint, and the product Kraft inequality. The asymptotic constructions, graph counting and their application to capacity are proved in the text. [Replay](disjoint-boxes/prefix_path_cells.py) · [Replay output](disjoint-boxes/prefix-path-cells-replay.json) · [Lean lemmas](disjoint-boxes/PrefixPathCells.lean) · [Compiler receipt](prefix-path-cells-verification.json)

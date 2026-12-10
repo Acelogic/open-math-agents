@@ -1,0 +1,86 @@
+{
+  "one_site_candidates": [
+    {
+      "zero_frequencies": [
+        1,
+        6
+      ],
+      "trace_norm_over_seven": [
+        "1.172535849",
+        "1.172535850"
+      ],
+      "schatten_one_candidate": [
+        "5.552067453",
+        "5.552067454"
+      ],
+      "uniform_in_p_floor": [
+        "5.300360903",
+        "5.300360904"
+      ]
+    },
+    {
+      "zero_frequencies": [
+        2,
+        5
+      ],
+      "trace_norm_over_seven": [
+        "2.742238479",
+        "2.742238480"
+      ],
+      "schatten_one_candidate": [
+        "13.540998843",
+        "13.540998844"
+      ],
+      "uniform_in_p_floor": [
+        "13.365824451",
+        "13.365824452"
+      ]
+    },
+    {
+      "zero_frequencies": [
+        3,
+        4
+      ],
+      "trace_norm_over_seven": [
+        "1.000000000",
+        "1.000000000"
+      ],
+      "schatten_one_candidate": [
+        "4.788569147",
+        "4.788569148"
+      ],
+      "uniform_in_p_floor": [
+        "4.607280569",
+        "4.607280570"
+      ]
+    }
+  ],
+  "two_site": {
+    "correlated_two_site_polynomials": 81,
+    "seven_point_slices": 567,
+    "exact_extremal_slices": 6,
+    "frequencies_evaluated": 3969
+  },
+  "rank_two_comparison": {
+    "orthogonal_coordinates": 7,
+    "rank_per_vertex": 2,
+    "all_vertex_pairs_checked": 49,
+    "schatten_ratio_for_every_p": "7/2"
+  },
+  "rank_two_fitting_search": {
+    "hermitian_pencils": 243,
+    "exact_formula": "Tr(T)/(7 ||T^(-1/2) A T^(-1/2)||_1)",
+    "minimum_interval": [
+      "3.4999999",
+      "3.5000001"
+    ],
+    "exact_minimum": "7/2",
+    "minimizer_d_b_e_x_y": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  }
+}

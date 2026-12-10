@@ -1,0 +1,28 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "CirculantFitting.lean",
+  "sha256": "3591b7639e0ea1914f615120b53ef377d0d292ed2ea4de55fa025bbed4967584",
+  "dependencies": {
+    "PrefixPathCells": "484332d94d460cdb80463a5681ddc64baba0f1a5ff0868beff0c662ca72ebffc",
+    "RotationPackets": "7beb1ef2ef37472d4e003955c3306823293e239cd366d62289472beff1f15366",
+    "AdaptiveBlockHandles": "a598dfab99b8002eae2af7215c4044db66a5c0739c795e83e682b6cfd4a24234",
+    "OneEdgeRepair": "685ab3a1df9a3ed98002bc92a3b091933313e214108c82c1488082579b6bf0f5"
+  },
+  "olean_sha256": "753bbaaa446080627e1a42cdea8e7747e9b9a7724291bd2492af81061fc0de42",
+  "start_swapouts": 79523519,
+  "end_swapouts": 79523519,
+  "start_memory_free_percent": 57,
+  "end_memory_free_percent": 57,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.CirculantFitting.slice_induction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CirculantFitting.improving_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CirculantFitting.product_moment' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.CirculantFitting.flat_diagonal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
