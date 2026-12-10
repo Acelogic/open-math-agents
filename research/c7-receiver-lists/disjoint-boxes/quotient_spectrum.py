@@ -223,6 +223,9 @@ def verify():
     assert 37+Fraction(481,100)<(7/h)**5 and 37+Fraction(48429,10000)==s
     assert s*(lo/7)**5>1 and s**29*7**173>h**371
     assert 343*s**10>h**36
+    g=Fraction(10035285,10**7)
+    assert 1<g<343*s**10/h**36 and g**197>2
+    assert g**212>7/lo and g**213>s*(h/7)**4
     assert 9*29+6*5 <= 6*53
     assert comb(49,5)==1906884 and comb(53,5)==2869685
     return {"triangle_extensions":totals, "ramsey_12_lower_certificates":len(lower_values),
@@ -230,6 +233,10 @@ def verify():
             "impossible_core_upper_bound":"481/100","lower_bound_for_every_fixed_49_label_quotient":"418429/10000",
             "systematic_53t_to_33t_necessary_budget":"6*q < 29*t",
             "ten_disjoint_five_input_maps_with_at_most_49_labels_each":"excluded at every positive scale",
+            "context_dependent_ten_block_summaries":{
+                "distinct_summary_tuples_K_selected_by_the_raw_tail":"K^197 > 2^t",
+                "raw_letters_a_probed_only_in_the_tail":"212*a > t",
+                "raw_letters_a_probed_anywhere_before_choosing_the_block_maps":"213*a > t"},
             "unrestricted_53_to_33_five_sets_requiring_at_least_50_response_functions":{
                 "at_least":comb(49,5),"out_of":comb(53,5),"asymptotic_fraction_lower_limit":"(289/318)^5"},
             "map_passing_every_local_response_count_with_a_collision":check_response_example()}

@@ -16,6 +16,11 @@
   "lower_bound_for_every_fixed_49_label_quotient": "418429/10000",
   "systematic_53t_to_33t_necessary_budget": "6*q < 29*t",
   "ten_disjoint_five_input_maps_with_at_most_49_labels_each": "excluded at every positive scale",
+  "context_dependent_ten_block_summaries": {
+    "distinct_summary_tuples_K_selected_by_the_raw_tail": "K^197 > 2^t",
+    "raw_letters_a_probed_only_in_the_tail": "212*a > t",
+    "raw_letters_a_probed_anywhere_before_choosing_the_block_maps": "213*a > t"
+  },
   "unrestricted_53_to_33_five_sets_requiring_at_least_50_response_functions": {
     "at_least": 1906884,
     "out_of": 2869685,

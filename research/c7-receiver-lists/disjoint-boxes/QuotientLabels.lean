@@ -124,6 +124,35 @@ theorem simultaneous_decoder {q : ℕ} {X Z Y : Type*} {I : Fin q → Type*}
         (correct i (label i (x i))).symm) z).trans ih
   simpa [hybrid,canon] using agrees univ
 
+/-- If the remaining raw tail selects among K tuples of ten local maps
+per scale, its number of distinct choices must grow exponentially. -/
+theorem tail_selection_budget {t K : ℕ} (positive : 0<t)
+    (cap : (418429/10000:ℝ)^(10*t) * 7^(3*t) ≤ K * theta^(36*t)) :
+    2^t < K^197 := by
+  let S : ℝ := 418429/10000
+  let g : ℝ := 10035285/10000000
+  have gp : 0<g := by norm_num [g]
+  have base : theta^36 * g < S^10 * 343 :=
+    (mul_le_mul_of_nonneg_right (pow_le_pow_left₀ theta_pos.le theta_window.2.le 36) gp.le).trans_lt
+      (by norm_num [g,S])
+  have binary : 2 < g^197 := by
+    change 2 < (10035285/10000000:ℝ)^197
+    rw [div_pow,lt_div_iff₀ (by positivity)]
+    exact_mod_cast (show 2*(10000000:ℕ)^197 < 10035285^197 by decide +kernel)
+  have mulcap := pow_lt_pow_left₀ base (mul_nonneg (pow_nonneg theta_pos.le _) gp.le) positive.ne'
+  rw [mul_pow,mul_pow,← pow_mul,← pow_mul] at mulcap
+  change S^(10*t) * 7^(3*t) ≤ (K:ℝ) * theta^(36*t) at cap
+  rw [pow_mul (7:ℝ),show (7:ℝ)^3=343 by norm_num] at cap
+  have gt : g^t < (K:ℝ) := by
+    have combine := mulcap.trans_le cap
+    rw [mul_comm (K:ℝ)] at combine
+    exact lt_of_mul_lt_mul_left combine (pow_nonneg theta_pos.le _)
+  have bin := pow_lt_pow_left₀ binary (by norm_num) positive.ne'
+  have number := pow_lt_pow_left₀ gt (pow_nonneg gp.le _) (by decide : 197≠0)
+  rw [←pow_mul] at bin number
+  rw [Nat.mul_comm 197 t] at bin
+  exact_mod_cast bin.trans number
+
 end SevenCycle.QuotientLabels
 
 #print axioms SevenCycle.QuotientLabels.exceptional_count
@@ -131,3 +160,4 @@ end SevenCycle.QuotientLabels
 #print axioms SevenCycle.QuotientLabels.thirteen_fibers
 #print axioms SevenCycle.QuotientLabels.fixed_summary_budget
 #print axioms SevenCycle.QuotientLabels.simultaneous_decoder
+#print axioms SevenCycle.QuotientLabels.tail_selection_budget
