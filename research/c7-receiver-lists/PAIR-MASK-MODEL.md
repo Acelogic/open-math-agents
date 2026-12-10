@@ -12,7 +12,7 @@ Choose two check sites and one of their 20 nonconfusable differences modulo sign
 * Every table violates the triangle identity on at least one triangle from a fixed, explicit family. Consequently every table is incompatible with a single encoder.
 * There is a second observable distinction. In any prescribed binary input cube, fix a pairing of all but at most one check. Every genuine encoder has more than $100^t$ messages with the same list of differences within its check pairs. The model can be chosen so that even nine messages in this cube never have all their mutual labels consistent with such a list.
 
-In particular, the uniform matching and subset edge-count inequalities obtained by retaining eleven directions per chosen pair can all hold simultaneously in a pair-label model. The result leaves the strict Shannon capacity gap open. It identifies consistency between pairs sharing messages as an additional requirement of an encoder. Related distance bounds at the zero-error endpoint attain the Lovász threshold. [Dalai and Polyanskiy, Theorem 1 and `2.3](https://arxiv.org/pdf/1508.03020)
+In particular, the uniform matching and subset edge-count inequalities obtained by retaining eleven directions per chosen pair can all hold simultaneously in a pair-label model. The result leaves the strict Shannon capacity gap open. It identifies consistency between pairs sharing messages as an additional requirement of an encoder. Related distance bounds at the zero-error endpoint attain the Lovász threshold. [Dalai and Polyanskiy, Theorem 1 and section 2.3](https://arxiv.org/pdf/1508.03020)
 
 ## Pair laws
 

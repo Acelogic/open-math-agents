@@ -1,0 +1,20 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "DisjunctiveRank.lean",
+  "sha256": "9870bad056c52d6de2a229bd9d3a55f1f1ca1cf25d655c5f00bb3518435cee54",
+  "start_swapouts": 79006765,
+  "end_swapouts": 79006765,
+  "start_memory_free_percent": 60,
+  "end_memory_free_percent": 58,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.DisjunctiveRank.only_scalar_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.DisjunctiveRank.no_scalar_above_eleven' depends on axioms: [propext, Quot.sound]",
+    "'SevenCycle.DisjunctiveRank.systematic_margin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

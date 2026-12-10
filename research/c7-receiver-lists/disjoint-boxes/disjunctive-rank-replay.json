@@ -1,0 +1,23 @@
+{
+  "certified_lower_bound": "285880985/26064066",
+  "inequality_counts": {
+    "cardinality": 5,
+    "growth_upper": 4,
+    "independent": 85,
+    "nonnegative": 1,
+    "submodular": 314
+  },
+  "proper_nonempty_orbits_with_residual": 0,
+  "residual_penalty_before_normalization": "0",
+  "possible_single_patch_parameters_below_theta_squared": [
+    {
+      "vertices": 49,
+      "rank": 11,
+      "translated_cost": "11"
+    }
+  ],
+  "direct_systematic_fractional_haemers_comparison": {
+    "source_code_on_53_sites": 1196807788168695000521616123,
+    "target_over_source_lower_bound_at_scale_one": "1196807788168695000521616123/685410348443933094384238592"
+  }
+}

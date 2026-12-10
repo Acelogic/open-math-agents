@@ -99,7 +99,7 @@ Reproduce the rank obstruction and the $193/200$ matching comparison with `pytho
 
 Bukh and Cox prove $\mathcal H_f(C_7;\mathbb F)=7/2$ for every field and multiplicativity under the **strong** product. Hence $\mathcal H_f(C_7\boxtimes C_7;\mathbb F)=49/4$ for every field. For the original strong square these results exclude a gain from any translated ordinary fitting patch, at every rank. For the **disjunctive** square $H$, restricting an arbitrary $d$-representation to the second symbols $0,2,4$ gives a $3d$-representation of $C_7$, so $\mathcal H_f(H;\mathbb F)\ge21/2$. Its graph-specific upper-bound question remains relevant to the twelve-direction subcase. [Bukh and Cox, Theorem 3 and Proposition 4](https://arxiv.org/pdf/1802.00476)
 
-For $H$, no translated fitting patch of rank at most **five** on any field can beat $\theta^2$. The first possible rank for this particular method is six, requiring at least 27 of the 49 vertices. The value of $\mathcal H_f(H)$ remains open here.
+For $H$, no translated fitting patch of rank at most **five** on any field can beat $\theta^2$. The finite proof below also supplies the rank-specific obstructions. A subsequent all-field certificate excludes every translated ordinary patch on a proper subset at every rank. Only a rank-eleven matrix on all 49 words can improve the squared Lovász bound by this method, and it must break translations along both axes. [All-field rank certificate](DISJUNCTIVE-SQUARE-RANK.md)
 
 | Rank | Smallest patch that would improve $\theta^2$ | Candidate arrays after margin normalization | Survived projective identifications | Survived coordinate-support test |
 | ---: | ---: | ---: | ---: | ---: |
