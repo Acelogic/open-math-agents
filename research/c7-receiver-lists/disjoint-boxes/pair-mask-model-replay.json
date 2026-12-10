@@ -2,6 +2,64 @@
   "cube_agreement_lower_at_scale_one": 272,
   "cube_agreement_lower_base": 100,
   "input_box_families": {
+    "adaptive_two_input_replay": [
+      {
+        "missing": [
+          1,
+          2
+        ],
+        "near_pairs": 110,
+        "words": 36
+      },
+      {
+        "missing": [
+          2,
+          5
+        ],
+        "near_pairs": 180,
+        "words": 47
+      },
+      {
+        "missing": [
+          4,
+          2
+        ],
+        "near_pairs": 188,
+        "words": 48
+      },
+      {
+        "missing": [
+          4,
+          5
+        ],
+        "near_pairs": 196,
+        "words": 49
+      },
+      {
+        "missing": [
+          3,
+          1
+        ],
+        "near_pairs": 196,
+        "words": 49
+      },
+      {
+        "missing": [
+          4,
+          3
+        ],
+        "near_pairs": 196,
+        "words": 49
+      },
+      {
+        "missing": [
+          5,
+          5
+        ],
+        "near_pairs": 196,
+        "words": 49
+      }
+    ],
     "all_coordinates_restricted_family_base": 7,
     "family_size_at_first_large_scale": 65536,
     "family_size_exponent_denominator": 128,

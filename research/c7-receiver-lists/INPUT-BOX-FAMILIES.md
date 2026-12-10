@@ -5,7 +5,7 @@ In the open systematic step for $C_7$, a raw word $x\in\mathbb F_7^{53t}$ gets $
 * At every $t\ge1$, **any prescribed family of at most $7^t$ boxes with no full coordinates has a single zero-error encoder on its union**. In particular, this holds for families of binary input cubes.
 * At every $t\ge2048$, **any prescribed family of at most $2^{\lfloor t/128\rfloor}$ boxes, each with at most $31t$ full coordinates, has a single zero-error encoder on its union**. At the first scale this allows 65,536 boxes. The check values of an input in several boxes are the same throughout the family.
 
-The map may depend on the full family of boxes. The result rules out an obstruction consisting solely of incompatible encoders on unions of this size and form. An argument using the entire input space or constraining how encoders for different families relate remains open. The construction extends the earlier restricted-domain argument to a simultaneous map on arbitrary overlaps and differing sets of full coordinates. [Earlier construction](https://github.com/lefttosolve2/open-math-agents/pull/241544#issuecomment-7566930582)
+The boxes can even arrive one at a time, with each choice depending on the check words already assigned. The encoder can answer each round with permanent values for every newly covered message. This rules out a contradiction forced solely by that many adaptive box queries. The global problem still requires one map on the entire input space. The construction extends the earlier restricted-domain argument to arbitrary overlaps and differing sets of full coordinates. [Earlier construction](https://github.com/lefttosolve2/open-math-agents/pull/241544#issuecomment-7566930582)
 
 ## Coloring the input and assigning output words
 
@@ -14,6 +14,8 @@ Any proper subset of the seven input letters lies in a six-vertex path, obtained
 For a family of $M$ boxes, assign each input to the first box containing it and tag its color by that box's index. This gives a proper coloring of the whole domain with at most the sum of the per-box color counts. Inputs assigned to different boxes have different tags. Inject these colors into one independent code of check words. Any two near inputs with distinct colors then have separated checks, including on overlaps.
 
 Let $A_n=367^{\lfloor n/5\rfloor}3^{n\bmod 5}$. This is the size of an explicit independent code on $n$ sites, obtained from the verified length-five code and the one-site triple $\{0,2,4\}$. Six copies of the length-five code and three triples give **65,972,075,856,968,763** check words on 33 sites. This is more than $7\cdot2^{53}$. Taking $t$ copies supplies the $7^t2^{53t}$ colors sufficient for the first result. [Length-five code](phase-patterns/seed367.json)
+
+For the adaptive version, reserve disjoint groups of independent check words for rounds $1,\ldots,M$ before any box arrives. The color bound for one box is uniform over its shape. Upon receiving a box, use its round's group for the previously unseen messages in it, leaving all earlier answers fixed. Two near messages first seen in the same round have different colors. Messages first seen in different rounds use distinct independent check words. The argument applies after every round, whatever information the next choice uses.
 
 ## Boxes with full coordinates
 
@@ -29,4 +31,4 @@ $$
 $$
 Exact integer arithmetic gives $E>65/64$. Since $(129/128)^{128}>2$, the stipulated $M$ is at most $(129/128)^t$. The quotient of these two exponential bases is $130/129$. At $t=2048$ we have $(130/129)^t>4(62t+2)$. From that point on, $130/129$ is greater than the ratio of two successive linear factors. This proves the inequality at all permitted scales.
 
-The exact replay checks the one-letter colorings, the length-five code, and all numerical comparisons. The proof of the cover is by expectation. [Verifier](disjoint-boxes/pair_mask_model.py) · [Exact output](disjoint-boxes/pair-mask-model-replay.json)
+The exact replay checks the one-letter colorings, the length-five code, and all numerical comparisons. It also runs seven adaptive six-by-six queries on two raw coordinates. The first four rounds cover 36, 47, 48 and 49 messages, and the verifier checks all 196 near pairs on the full torus while preserving every previous answer. The large-scale cover follows from the expectation bound. [Verifier](disjoint-boxes/pair_mask_model.py) · [Exact output](disjoint-boxes/pair-mask-model-replay.json)

@@ -3,7 +3,7 @@
 import json
 from fractions import Fraction
 from importlib.util import module_from_spec, spec_from_file_location
-from itertools import product
+from itertools import combinations, product
 from math import comb, factorial
 from pathlib import Path
 
@@ -121,6 +121,40 @@ def verify_all_scales():
     }
 
 
+def replay_adaptive_boxes():
+    """Encode seven successive six-by-six boxes with permanent answers on overlaps."""
+    raw_words = list(product(range(7), repeat=2))
+    palette = list(product((0, 2, 4), repeat=4))
+    answers = {}
+    rounds = []
+    for step in range(7):
+        unseen = [word for word in raw_words if word not in answers]
+        target = unseen[0] if unseen else raw_words[step]
+        # The next query reads earlier output values and includes a new word
+        # whenever any remain. Both omitted symbols differ from the target.
+        feedback = sum(sum(value) for value in answers.values())
+        missing = tuple(
+            (x + 1 + (feedback + step + i) % 6) % 7 for i, x in enumerate(target)
+        )
+        previous = answers.copy()
+        for word in raw_words:
+            if word in answers or any(x == y for x, y in zip(word, missing)):
+                continue
+            first, second = (((x - y - 1) % 7) % 2 for x, y in zip(word, missing))
+            answers[word] = palette[4 * step + 2 * first + second]
+        assert all(answers[word] == value for word, value in previous.items())
+        near_pairs = 0
+        for (x, fx), (y, fy) in combinations(answers.items(), 2):
+            if all((a - b) % 7 in (0, 1, 6) for a, b in zip(x, y)):
+                near_pairs += 1
+                assert any((a - b) % 7 not in (0, 1, 6) for a, b in zip(fx, fy))
+        rounds.append(
+            {"missing": missing, "words": len(answers), "near_pairs": near_pairs}
+        )
+    assert len(answers) == 49
+    return rounds
+
+
 def verify_input_boxes(algebra):
     seed_path = (
         Path(__file__).resolve().parent.parent / "phase-patterns" / "seed367.json"
@@ -143,6 +177,7 @@ def verify_input_boxes(algebra):
     assert Fraction(130, 129) ** first_scale > 4 * (62 * first_scale + 2)
     assert 62 * first_scale + 2 > 129 * 62
     return {
+        "adaptive_two_input_replay": replay_adaptive_boxes(),
         "separated_output_words_at_scale_one": palette,
         "all_coordinates_restricted_family_base": 7,
         "full_raw_coordinates_per_scale": 31,
