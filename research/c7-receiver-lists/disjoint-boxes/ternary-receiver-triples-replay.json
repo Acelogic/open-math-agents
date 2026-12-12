@@ -6,6 +6,17 @@
     2
   ],
   "rational_certificate": {
+    "translation": {
+      "box_identities": 343,
+      "tag_weight": 4,
+      "mean": "120/49",
+      "translated_triples": 117649,
+      "threshold_at_theta": [
+        "89.43008147",
+        "89.43008148"
+      ],
+      "sufficient_upper": "89.43"
+    },
     "upper": {
       "edge_costs": [
         22,

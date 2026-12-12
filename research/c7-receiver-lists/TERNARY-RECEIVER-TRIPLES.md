@@ -15,10 +15,43 @@ For three letters use the following symmetric weight $w$. A common receiver is a
 Put $Z(C)=\sum_{x,y,z\in C}\prod_i w(x_i,y_i,z_i)$, including repetitions. Let $Z_n$ be its maximum. Then
 
 * For every positive length, $Z(C)\le 28.456650^n M$ and $Z_n<94.410^n$.
-* If $\Theta(C_7)=\theta$, then $\sup_n Z_n^{1/n}>89.18$. In particular **$Z_n\le89^n$ at all lengths would prove the strict capacity gap**. The bound $89^n$ remains a conjectural sufficient condition.
+* If $\Theta(C_7)=\theta$, then $\sup_n Z_n^{1/n}>89.43008$. In particular **$Z_n\le89.43^n$ at all lengths would prove the strict capacity gap**. This stronger reduction uses just two extra coordinates.
 * In fact under equality, every sequence of codes of rate tending to $\log\theta$ contains many distinct triples with the predicted behavior outside one common set of $o(n)$ positions. Their average statistics come from a one-parameter family of laws described below.
 
 The two five-site 367-word codes have exact totals $4\,507\,876\,572$ and $4\,501\,869\,396$, both below $86^5$. A product of any such blocks still has weighted growth below 86 because $Z$ is multiplicative on product codes. Counting only the existence of a common receiver gives 404,850 and 404,784 ordered triples of distinct words, already exceeding the unweighted threshold $10.9215^5$ below.
+
+## The same count is a probability about one packing
+
+Let $O(C)$ be the union of the boxes $x+\{0,1\}^n$ for $x\in C$. The boxes are disjoint by independence. Draw three output words together, independently across sites. At each site use the following experiment.
+
+* With probability $1/5$, give all three outputs the same uniformly chosen letter.
+* Otherwise choose a uniform cycle edge and one of the six ordered assignments using both its endpoints, uniformly.
+
+Every letter triple has probability $L/105$ where $L=3$ on equal letters, $L=2$ on two distinct adjacent letters, and $L=0$ otherwise. Direct enumeration gives
+\[
+ w(x,y,z)=\sum_{i,j,k\in\{0,1\}}L(x+i,y+j,z+k).
+\]
+Expanding the product and using disjointness proves the exact identity
+\[
+ \Pr(\text{all three outputs belong to }O(C))=Z(C)/105^n .
+\]
+The sufficient upper bound becomes $(89.43/105)^n$. Each individual output word is uniform but the three are dependent. The statement concerns one and the same packing on all three draws.
+
+## A two-coordinate reduction by translation
+
+Let $\mathcal Z=\sup_{n\ge1}Z_n^{1/n}$. In fact
+\[
+ \boxed{\displaystyle \mathcal Z\ \ge\ \frac{120}{49}\Theta(C_7)^3.}
+\]
+Here the three roles may initially use completely different independent codes. Given three length-$n$ codes $C_1,C_2,C_3$, append the respective tags $(0,0),(0,2),(2,0)$ and take their union. This is an independent code because any two different tags differ by two somewhere. The triples with one word from each designated role have their original weights multiplied by four. Thus if the mixed total is $B$, applying the same construction to the $k$th powers of the three codes gives $Z_{kn+2}\ge4B^k$. Taking roots and letting $k$ grow proves $B\le\mathcal Z^n$. The reverse inclusion uses $C_1=C_2=C_3$, so the mixed and ordinary versions have the same supremum of exponential rates.
+
+For the lower bound take three copies of $C$ and independently translate each by a uniform vector in $(\mathbb Z/7)^n$. Every fixed ordered triple now has independent uniform letters across roles and positions. The 343 letter triples consist of seven of class E, 42 each of S, A and R, and 210 of weight zero. Their mean weight is $(7\cdot18+42(11+4+2))/343=120/49$. The expected mixed sum is $M^3(120/49)^n$, proving the claim by taking a maximum and then a supremum. This argument uses no entropy limit.
+
+If $\mathcal Z\le89.43$, then
+\[
+ \Theta(C_7)\le(49\cdot89.43/120)^{1/3}<3.3176662<\theta.
+\]
+An estimate $\mathcal Z\le89$ would imply $\Theta(C_7)<3.312341$. Both estimates on $\mathcal Z$ are open. The translation argument alone says nothing about the distribution of triples in a prescribed, unmodified code. For that purpose we give a separate posterior argument below.
 
 ## An upper bound from covering the third word
 
@@ -98,7 +131,7 @@ Denote this final distribution on triples by $Q$. For any four positive weights 
 \]
 The final expression is affine in $h$ before the error term. At both endpoints the unweighted rate exceeds $\log(10.9215)$ and the rate with $v=(18,11,4,2)$ exceeds $\log(89.18)$ by fixed positive margins.
 
-To obtain ordinary full-length triples, encode each erased raw symbol injectively by three bits from $\{0,2\}$. Retain the other coordinates. A pair separated in a replaced position still differs by two in a bit, so the new code is independent. Every new bit triple has weight at least two. The length becomes $n+2|E|=n+o(n)$, proving the stated implication for $Z_n$.
+To obtain ordinary full-length triples, encode each erased raw symbol injectively by three bits from $\{0,2\}$. Retain the other coordinates. A pair separated in a replaced position still differs by two in a bit, so the new code is independent. Every new bit triple has weight at least two. The length becomes $n+2|E|=n+o(n)$, giving a second lower bound above $89.18$ for $\mathcal Z$ under equality. This construction preserves the original words outside $E$.
 
 There are two additional count consequences on the **original** code, using the same $T$. The mean of the per-site score $\log R_j$ under $Q$ exceeds $\log(10.9215)$ by a fixed margin. Since the scores are bounded, a positive fraction of the probability lies above that threshold by a smaller fixed margin. Each such triple has span two on more than $0.1836$ of $T$, since $0.8164\log R_S+0.1836\log R_R<\log(10.9215)$ and $R_E<R_S<R_A<R_R$. The atom bound gives at least $10.9215^n$ such distinct ordered triples for all sufficiently large lengths along the sequence. Similarly, a positive fraction have span two on at least $0.3059$ of $T$. Since $0.6941\log R_E+0.3059\log R_A>\log(8.183)$, these number at least $8.183^n$.
 
@@ -119,10 +152,10 @@ Rotate and reflect as needed, then take their product. This attains $\prod_i N(x
 
 Now take $k$ copies of the first 367-word seed, with $M=367^k$ and $n=5k$. Append 0 to every original word. For a given pair, include the two tagged words in its own third-word code, counting a repeated word only once. Take the indicated product of maximizing third letters and append 2 to each word. There is room because $3^{5k}+2\le367^k$. Fill the rest from the original product code with tag 4. The three tags are mutually nonconfusable. The result is independent, has the required cardinality and contains both original words. Every maximizing third word gets a factor $w(0,0,2)=2$ on the extra site.
 
-The exact sum $\sum_{x,y}\prod_i N(x_i-y_i)$ on the first seed is $6\,303\,683\,768$. The relaxed totals at lengths $5k+1$ are therefore at least $2(6\,303\,683\,768)^k$. Their limiting lower growth rate is $91.18405\ldots$, above $89.18$. On the very same tagged codes the genuine totals are $18(4\,507\,876\,572)^k$, with limiting growth below 86. The obstruction persists even if each pair's private optimization is performed over the entire block at once. It leaves the shared-code inequality open.
+The exact sum $\sum_{x,y}\prod_i N(x_i-y_i)$ on the first seed is $6\,303\,683\,768$. The relaxed totals at lengths $5k+1$ are therefore at least $2(6\,303\,683\,768)^k$. Their limiting lower growth rate is $91.18405\ldots$, above $89.43$. On the very same tagged codes the genuine totals are $18(4\,507\,876\,572)^k$, with limiting growth below 86. The obstruction persists even if each pair's private optimization is performed over the entire block at once. It leaves the shared-code inequality open.
 
 ## Verification and the remaining gap
 
 [Replay](disjoint-boxes/ternary_receiver_triples.py) · [Exact output](disjoint-boxes/ternary-receiver-triples-replay.json) · [First seed](phase-patterns/seed367.json) · [Second seed](phase-patterns/seed367-distant.json)
 
-Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $94.410$ to $89$ would settle the target. No such improvement is claimed here.
+Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, verifies the box expansion and every translated letter triple, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $94.410$ to $89.43$ would settle the target. No such improvement is claimed here.

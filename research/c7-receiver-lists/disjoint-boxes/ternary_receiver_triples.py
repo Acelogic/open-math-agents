@@ -160,6 +160,34 @@ def upper(c):
                 per_word_upper=enclose(const),total_upper=enclose(total))
 
 
+def translation(c):
+    def out(t):
+        return (3,2,0,0,0)[TYPES[t]]
+    assert sum(map(out,TYPES))==105
+    for t in TYPES:
+        expanded=sum(out(tuple((x+u)%7 for x,u in zip(t,bit)))
+                     for bit in product((0,1),repeat=3))
+        assert expanded==(*WEIGHTS,0)[TYPES[t]]
+    tags=((0,0),(0,2),(2,0))
+    assert all(any((a-b)%7 not in (0,1,6) for a,b in zip(x,y))
+               for x,y in combinations(tags,2))
+    assert prod((*WEIGHTS,0)[TYPES[t]] for t in zip(*tags))==4
+    mean=F(sum((*WEIGHTS,0)[j] for j in TYPES.values()),7**3)
+    assert mean==F(120,49)
+    # For any original letters the translations just permute the summation.
+    for base in TYPES:
+        total=sum((*WEIGHTS,0)[TYPES[tuple((x+y)%7 for x,y in zip(base,shift))]]
+                  for shift in TYPES)
+        assert total==7**3*mean
+    theta=times(point(7),c,inv(plus(point(1),c)))
+    lower=times(point(mean),theta,theta,theta)
+    assert lower[0]>F('89.43008')
+    assert F('89.43') < mean*F('3.3176662')**3 < lower[0]
+    assert F(89) < mean*F('3.312341')**3 < lower[0]
+    return dict(box_identities=343,tag_weight=4, mean=str(mean), translated_triples=7**6,
+                threshold_at_theta=enclose(lower), sufficient_upper='89.43')
+
+
 def bounds():
     c=F('0.90096886790241'),F('0.90096886790242')
     cubic=lambda x:8*x**3-4*x**2-4*x+1
@@ -215,7 +243,7 @@ def bounds():
     assert plus(times(point(1-p),logv(rates[1])),times(point(p),logv(rates[3])))[1]<logq(F('10.9215'))[0]
     p=F('0.3059')
     assert plus(times(point(1-p),logv(rates[0])),times(point(p),logv(rates[2])))[0]>logq(F('8.183'))[1]
-    return dict(upper=upper(c), ordered_local_triples=len(TYPES), classes=[list(TYPES.values()).count(i) for i in range(5)],
+    return dict(translation=translation(c), upper=upper(c), ordered_local_triples=len(TYPES), classes=[list(TYPES.values()).count(i) for i in range(5)],
                 rate_factors=[enclose(x) for x in rates], endpoints=result,
                 lower_bounds={'weighted':'89.18','span_0.1836':'10.9215','span_0.3059':'8.183'})
 
