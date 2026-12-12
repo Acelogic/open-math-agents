@@ -1,0 +1,47 @@
+{
+  "counterexample": {
+    "binary_rank": 8,
+    "collision": true,
+    "separating_walk_labels": [
+      127,
+      155,
+      179,
+      182,
+      205,
+      217,
+      230,
+      236
+    ]
+  },
+  "refinement": {
+    "cheap_mask_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 29,
+      "4": 71,
+      "5": 78,
+      "6": 107,
+      "7": 121,
+      "8": 135
+    },
+    "gain_per_bit": "15/4",
+    "gain_per_check": "15/2",
+    "masks": 255,
+    "matrix_checks": 765,
+    "table_sha256": "5d6652281528755861cae71350017b62c8ecf10f3f7de7e15f73628bbab2733b",
+    "tables": 35,
+    "worst_price": "809033/250000"
+  },
+  "seed": {
+    "all_far_edges_rank": 70,
+    "eight_bit_rank": 40,
+    "sha256": "0724657fef0d9878069ece202171392d7e15ed0d0b0f8149f9d777e63027e86b",
+    "unordered_pairs": 67161,
+    "winding_rank": 5
+  },
+  "winding": {
+    "price": "460325/178171",
+    "scales": 76,
+    "winding_triples": 84
+  }
+}
