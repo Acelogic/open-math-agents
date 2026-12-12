@@ -141,7 +141,7 @@ Then
  h\sqrt c\,n_y&hcI
  \end{pmatrix}\succeq0.
 \]
-Indeed $hc\le\beta$, $1-\beta^2>\beta$, and the Schur complement in $T_y/a$ is $hc(I-h n_y n_y^\top)$. The complementary matrix is $\ell_x^\top T_y\ell_z=a^2 B_h(x,y,z)$. The complementary projections on adjacent letters are orthogonal. Applying the tensor projection inequality (2) in the [shared projection proof](SHARED-TRIPLE-GRAM.md) gives $\sum_{x,y,z}H_y(x,z)a^2 B_h(x,y,z)\le7$ and its $k$-site counterpart with right side $7^k$. Dropping terms outside the support proves (4). The same expectation bound applies to convex mixtures of the indicated product laws. Genuinely correlated block laws outside their convex hull remain a possible direction.
+Indeed $hc\le\beta$, $1-\beta^2>\beta$, and the Schur complement in $T_y/a$ is $hc(I-h n_y n_y^\top)$. The complementary matrix is $\ell_x^\top T_y\ell_z=a^2 B_h(x,y,z)$. The complementary projections on adjacent letters are orthogonal. Applying the tensor projection inequality (2) in the [shared projection proof](SHARED-TRIPLE-GRAM.md) gives $\sum_{x,y,z}H_y(x,z)a^2 B_h(x,y,z)\le7$ and its $k$-site counterpart with right side $7^k$. Dropping terms outside the support proves (4). The same expectation bound applies to convex mixtures of the indicated product laws. A [separate two-coordinate test](POSTERIOR-PAIR.md) rules out one family of correlated priors on linearly many disjoint pairs, even though these priors give uniform outputs.
 
 ## Further finite checks and reproduction
 
