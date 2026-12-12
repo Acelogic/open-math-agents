@@ -1,0 +1,159 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "WindingChecks.lean",
+  "source_sha256": "c95b2fb393ae68fc4776dbc99b25a9972a2878c7be936ff597e559ad8cdebdd3",
+  "dependency_source_hashes": {
+    "ErasureOrthogonal": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19",
+    "ReceiverLists": "46167c2339d89178e1b5cf366f2abf06e59925db1102d8dc325682f47cb25748",
+    "SeparatorColours": "3914c0d058e1f2e91366160016ab8d8318baab3684d6cd17e9c3c9deeac0c033"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.WindingChecks.short_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.short_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.small_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.axis_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.transport_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.transport_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.volume_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.potential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.axis_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.total_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.total_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.total_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.total_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.sparse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.lift_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.gram7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.gram5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.mixed_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.slab_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.slab_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.flat_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.flat_checks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.every_check_turns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.paint_separates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.WindingChecks.two_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

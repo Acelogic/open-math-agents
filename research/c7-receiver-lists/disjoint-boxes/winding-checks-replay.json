@@ -1,0 +1,137 @@
+{
+  "scalar": {
+    "triples": {
+      "0": 259,
+      "1": 84
+    },
+    "budget_multiplier": 71,
+    "cube_winding_lower": "29/1000"
+  },
+  "two_inputs": {
+    "messages": 98,
+    "pairs": 4753,
+    "near_pairs": 833,
+    "output_palette": 10
+  },
+  "lifts": [
+    {
+      "degree": [
+        1,
+        1,
+        1
+      ],
+      "slab_size": 8,
+      "ordered_steps": 64
+    },
+    {
+      "degree": [
+        1,
+        0,
+        0
+      ],
+      "slab_size": 98,
+      "ordered_steps": 1764
+    },
+    {
+      "degree": [
+        0,
+        0,
+        0
+      ],
+      "slab_size": 343,
+      "ordered_steps": 9261
+    },
+    {
+      "degree": [
+        2,
+        1,
+        0
+      ],
+      "slab_size": 28,
+      "ordered_steps": 336
+    }
+  ],
+  "matrices": {
+    "sha256": "60beb935b796ca3941cee38b61ac6b7df09dbe57cf7f9be707b07d1bae55b3b9",
+    "records": [
+      {
+        "t": "97/100",
+        "integer_scale": 97000000000,
+        "positive_minors": 49,
+        "determinant_sha256": "fd8ebb479518bc041b0584a1c0574e7b7ce639cf77ee2881d03bbb56d76c69c1"
+      },
+      {
+        "t": "51/50",
+        "integer_scale": 17000000000,
+        "positive_minors": 49,
+        "determinant_sha256": "6346b2fda510532fa226fbed7f5529e1942995d672a6a26fc9e49ef704150179"
+      }
+    ],
+    "tail_factor": "999971/1000000"
+  },
+  "seed": {
+    "sha256": "0724657fef0d9878069ece202171392d7e15ed0d0b0f8149f9d777e63027e86b",
+    "ordered_pairs": 134689,
+    "examples": [
+      {
+        "anchor": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": {
+          "0": 33435,
+          "1": 53524,
+          "2": 34774,
+          "3": 11014,
+          "4": 1808,
+          "5": 134
+        }
+      },
+      {
+        "anchor": [
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "counts": {
+          "0": 33315,
+          "1": 53070,
+          "2": 35304,
+          "3": 10994,
+          "4": 1846,
+          "5": 160
+        }
+      },
+      {
+        "anchor": [
+          6,
+          6,
+          0,
+          2,
+          5
+        ],
+        "counts": {
+          "0": 32951,
+          "1": 53372,
+          "2": 34998,
+          "3": 11400,
+          "4": 1848,
+          "5": 120
+        }
+      }
+    ]
+  },
+  "limitation": {
+    "first_moment_upper": "993/1000",
+    "sparse_rows_upper": "6/1000",
+    "cube_min_letter_mass_lower": "1/20",
+    "cube_rooted_winding_lower": "3/100",
+    "passes_both_moment_tests": true
+  },
+  "anchored_cases": 896
+}
