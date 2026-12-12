@@ -136,6 +136,7 @@
     "seed367.json": {
       "words": 367,
       "ordered": 480349,
+      "pair_relaxation": 6303683768,
       "distinct_ordered": 404850,
       "histogram_bins": 40,
       "weighted_total": 4507876572
@@ -143,6 +144,7 @@
     "seed367-distant.json": {
       "words": 367,
       "ordered": 480319,
+      "pair_relaxation": 6300152408,
       "distinct_ordered": 404784,
       "histogram_bins": 40,
       "weighted_total": 4501869396

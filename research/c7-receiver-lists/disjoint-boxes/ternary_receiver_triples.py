@@ -50,7 +50,13 @@ def replay_seed(file):
                 distinct += copies if copies == 6 else 0
     total = sum(m*prod(w**k for w,k in zip(WEIGHTS,nums)) for nums,m in totals.items())
     assert total < 86**5 and distinct > F('10.9215')**5
-    return dict(words=len(words), ordered=count, distinct_ordered=distinct,
+    relaxation = sum(prod((22,15,4,0,0,4,15)[(x-y)%7] for x,y in zip(u,v))
+                     for u,v in product(words, repeat=2))
+    assert relaxation > F('91.17')**5 and 3**5+2 < len(words)
+    if file=='seed367.json':
+        assert F('91.18405')**5 < relaxation < F('91.18406')**5
+    return dict(words=len(words), ordered=count, pair_relaxation=relaxation,
+                distinct_ordered=distinct,
                 histogram_bins=len(totals), weighted_total=total)
 
 
@@ -121,6 +127,18 @@ def upper(c):
             assert count == needed
     costs = [sum(k for _,k in cover) for cover in covers]
     assert costs == [22,15,4,0]
+    # These independent sets attain the one-site upper limits. Rotation
+    # and sign preserve both the distance constraint and all four weights.
+    choices = [(5,0,2),(6,1),(0,2),()]
+    for x,y in product(V,repeat=2):
+        delta=(y-x)%7
+        d=min(delta,7-delta)
+        sign=1 if delta<=3 else -1
+        zs=[(x+sign*k)%7 for k in choices[d]]
+        assert all((u-v)%7 not in (0,1,6) for u,v in combinations(zs,2))
+        assert sum((*WEIGHTS,0)[TYPES[x,y,z]] for z in zs)==costs[d]
+        # A trailing 2 separates every such word from both pinned words.
+        assert (*WEIGHTS,0)[TYPES[0,0,2]]==2 and TYPES[0,0,4]==4
     # Frequencies 0,1,2,3 represent all real conjugate pairs.
     g1=plus(times(point(2),c,c),point(-1))
     g2=plus(times(point(2),g1,g1),point(-1))

@@ -102,8 +102,27 @@ To obtain ordinary full-length triples, encode each erased raw symbol injectivel
 
 There are two additional count consequences on the **original** code, using the same $T$. The mean of the per-site score $\log R_j$ under $Q$ exceeds $\log(10.9215)$ by a fixed margin. Since the scores are bounded, a positive fraction of the probability lies above that threshold by a smaller fixed margin. Each such triple has span two on more than $0.1836$ of $T$, since $0.8164\log R_S+0.1836\log R_R<\log(10.9215)$ and $R_E<R_S<R_A<R_R$. The atom bound gives at least $10.9215^n$ such distinct ordered triples for all sufficiently large lengths along the sequence. Similarly, a positive fraction have span two on at least $0.3059$ of $T$. Since $0.6941\log R_E+0.3059\log R_A>\log(8.183)$, these number at least $8.183^n$.
 
+## Why the third word must come from a common code
+
+There is a concrete obstruction to optimizing each pair separately. For each ordered pair $x,y$ in the original code $C$, allow the third word to range over its own independent code $D_{xy}$ **of size $M$ containing both $x$ and $y$**. Even this restricted relaxation cannot give the desired upper bound. Its supremum of exponential growth rates exceeds $91.18$.
+
+First drop the size and containment requirements. The edge cover above is exact at every length. At a site with $x=0$ and $y=d$, take the following independent sets of third letters:
+
+| $d$ | Third letters | Sum of weights |
+|---|---|---:|
+| 0 | $\{5,0,2\}$ | 22 |
+| 1 | $\{6,1\}$ | 15 |
+| 2 | $\{0,2\}$ | 4 |
+| 3 | empty | 0 |
+
+Rotate and reflect as needed, then take their product. This attains $\prod_i N(x_i-y_i)$ and uses at most $3^n$ words.
+
+Now take $k$ copies of the first 367-word seed, with $M=367^k$ and $n=5k$. Append 0 to every original word. For a given pair, include the two tagged words in its own third-word code, counting a repeated word only once. Take the indicated product of maximizing third letters and append 2 to each word. There is room because $3^{5k}+2\le367^k$. Fill the rest from the original product code with tag 4. The three tags are mutually nonconfusable. The result is independent, has the required cardinality and contains both original words. Every maximizing third word gets a factor $w(0,0,2)=2$ on the extra site.
+
+The exact sum $\sum_{x,y}\prod_i N(x_i-y_i)$ on the first seed is $6\,303\,683\,768$. The relaxed totals at lengths $5k+1$ are therefore at least $2(6\,303\,683\,768)^k$. Their limiting lower growth rate is $91.18405\ldots$, above $89.18$. On the very same tagged codes the genuine totals are $18(4\,507\,876\,572)^k$, with limiting growth below 86. The obstruction persists even if each pair's private optimization is performed over the entire block at once. It leaves the shared-code inequality open.
+
 ## Verification and the remaining gap
 
 [Replay](disjoint-boxes/ternary_receiver_triples.py) · [Exact output](disjoint-boxes/ternary-receiver-triples-replay.json) · [First seed](phase-patterns/seed367.json) · [Second seed](phase-patterns/seed367-distant.json)
 
-Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, checks all edge covers and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $94.410$ to $89$ would settle the target. No such improvement is claimed here.
+Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $94.410$ to $89$ would settle the target. No such improvement is claimed here.
