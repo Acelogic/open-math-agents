@@ -53,6 +53,12 @@ If $\mathcal Z\le89.43$, then
 \]
 An estimate $\mathcal Z\le89$ would imply $\Theta(C_7)<3.312341$. Both estimates on $\mathcal Z$ are open. The translation argument alone says nothing about the distribution of triples in a prescribed, unmodified code. For that purpose we give a separate posterior argument below.
 
+[Lean source](disjoint-boxes/WeightedTripleGap.lean) · [Compiler receipt and axiom audit](weighted-triple-gap-verification.json)
+
+Lean verifies the sufficient implication for $89.43$ directly against the upstream definitions. It leaves the middle copy fixed and sums over the $49^n$ relative shifts of the outer copies. The two tags and the assumed bound give $4M^3 120^n\le49^n(89.43)^{n+2}$. Applying this inequality to all powers of the starting code removes the fixed cost. The theorems `upstream` and `strict_gap` both take the unproved hypothesis `Target`. The audit covers all 18 theorems in the file. To reproduce, compile [ErasureOrthogonal](disjoint-boxes/ErasureOrthogonal.lean), [ReceiverLists](disjoint-boxes/ReceiverLists.lean), [SeparatorColours](disjoint-boxes/SeparatorColours.lean) and then the source with Lean 4.33.1 in the upstream project environment, putting the generated modules on `LEAN_PATH`.
+
+A [different cubic count](RECEIVER-MOMENT.md) uses the actual receiver probabilities. For that count we prove that **any** uniform exponential saving from one in the normalized moment is equivalent to the capacity gap.
+
 ## An upper bound from covering the third word
 
 For fixed letters $x,y$, cover the weight function $z\mapsto w(x,y,z)$ by copies of ordinary edges. After rotation and reflection assume $x=0$ and $y=d\in\{0,1,2,3\}$. The following lists give the initial vertex and multiplicity of each edge $\{j,j+1\}$. They reproduce the function exactly.
@@ -158,4 +164,4 @@ The exact sum $\sum_{x,y}\prod_i N(x_i-y_i)$ on the first seed is $6\,303\,683\,
 
 [Replay](disjoint-boxes/ternary_receiver_triples.py) · [Exact output](disjoint-boxes/ternary-receiver-triples-replay.json) · [First seed](phase-patterns/seed367.json) · [Second seed](phase-patterns/seed367-distant.json)
 
-Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, verifies the box expansion and every translated letter triple, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $89.578$ to $89.43$ would settle the target. The [second certificate](SHARED-TRIPLE-GRAM.md) bounds the reach of the shared projection method even for arbitrary blocks.
+Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, verifies the box expansion and every translated letter triple, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument remains in prose. The conditional reduction at $89.43$ is checked in Lean. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $89.578$ to $89.43$ would settle the target. The [second certificate](SHARED-TRIPLE-GRAM.md) bounds the reach of the shared projection method even for arbitrary blocks.
