@@ -1,0 +1,21 @@
+{
+  "check_changes": 0,
+  "checked_column_pairs": 561270,
+  "checks": 660,
+  "colliding_nonzero_positions": [
+    0,
+    1,
+    2
+  ],
+  "free_letters": 5,
+  "linear_family_dimension": 5300,
+  "parity_letters": 640,
+  "raw": 1060,
+  "raw_change": [
+    0,
+    6
+  ],
+  "scale": 20,
+  "seam_limit": 2,
+  "ternary_letters": 15
+}
