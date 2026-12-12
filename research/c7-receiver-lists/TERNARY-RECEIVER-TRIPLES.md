@@ -14,7 +14,7 @@ For three letters use the following symmetric weight $w$. A common receiver is a
 
 Put $Z(C)=\sum_{x,y,z\in C}\prod_i w(x_i,y_i,z_i)$, including repetitions. Let $Z_n$ be its maximum. Then
 
-* For every positive length, $Z(C)\le 28.456650^n M$ and $Z_n<94.410^n$.
+* For every positive length, the [shared projection proof](SHARED-TRIPLE-GRAM.md) gives $Z(C)\le 27.00029236^n M$ and $Z_n<89.578^n$. The simpler edge-cover estimate below gives $94.410^n$.
 * If $\Theta(C_7)=\theta$, then $\sup_n Z_n^{1/n}>89.43008$. In particular **$Z_n\le89.43^n$ at all lengths would prove the strict capacity gap**. This stronger reduction uses just two extra coordinates.
 * In fact under equality, every sequence of codes of rate tending to $\log\theta$ contains many distinct triples with the predicted behavior outside one common set of $o(n)$ positions. Their average statistics come from a one-parameter family of laws described below.
 
@@ -158,4 +158,4 @@ The exact sum $\sum_{x,y}\prod_i N(x_i-y_i)$ on the first seed is $6\,303\,683\,
 
 [Replay](disjoint-boxes/ternary_receiver_triples.py) · [Exact output](disjoint-boxes/ternary-receiver-triples-replay.json) · [First seed](phase-patterns/seed367.json) · [Second seed](phase-patterns/seed367-distant.json)
 
-Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, verifies the box expansion and every translated letter triple, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $94.410$ to $89.43$ would settle the target. No such improvement is claimed here.
+Run the replay with Python 3 in isolated mode. It enumerates the 343 local triples, verifies the box expansion and every translated letter triple, checks all edge covers, attaining independent sets and spectra, bounds the logarithms with rational series and remainder bounds, and computes the complete weighted totals of both codes. The entropy argument and asymptotic reduction are proofs in prose. The four integers were selected using the two seed computations. The all-length upper bound is independent of that selection. A further uniform improvement from $89.578$ to $89.43$ would settle the target. The [second certificate](SHARED-TRIPLE-GRAM.md) bounds the reach of the shared projection method even for arbitrary blocks.
