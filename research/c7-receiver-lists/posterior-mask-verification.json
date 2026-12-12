@@ -1,0 +1,36 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "PosteriorMask.lean",
+  "source_sha256": "a5108456477d36438edccf80127090a06ead92346c1320f1fb9a3e0c0704d235",
+  "dependency_source_hashes": {},
+  "imports": [
+    "Mathlib"
+  ],
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.PosteriorMask.cross_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PosteriorMask.square_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PosteriorMask.total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PosteriorMask.simultaneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

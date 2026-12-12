@@ -1,0 +1,50 @@
+{
+  "key_collision": [
+    "0.822036355",
+    "0.822036356"
+  ],
+  "construction": {
+    "payload": 85986800,
+    "inputs": 52993500,
+    "primary_letters": 6000,
+    "outer_inputs": 500,
+    "outer_checks": 700,
+    "total": 86000000,
+    "probes": 50,
+    "rate_interval": [
+      "3.31766324",
+      "3.31766325"
+    ],
+    "logarithmic_upper_bounds": {
+      "deficit": "102.65854565",
+      "joint": "-260.91745938",
+      "header": "-43.80235793",
+      "raw": "-115.47535862",
+      "adaptive": "-27.79246954",
+      "seed_joint": "-409.06678100"
+    }
+  },
+  "sections": {
+    "disjoint_denominators": {
+      "3": 4800,
+      "4": 1840,
+      "5": 456
+    },
+    "overlap_ratio": [
+      "0.96734253",
+      "0.96734254"
+    ]
+  },
+  "example": {
+    "codes": 49,
+    "words_each": 49,
+    "tested_subsets": 4,
+    "reference_noise": [
+      9,
+      5,
+      5
+    ],
+    "predicted": "2502087128/329321167",
+    "measured": "2502087128/329321167"
+  }
+}
