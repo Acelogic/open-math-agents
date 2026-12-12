@@ -1,0 +1,289 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "CollisionDirections.lean",
+  "source_sha256": "e27ee5643f56372eee63e50c72d09562ecfd8306ec0aaa60cc219ce15e018523",
+  "dependency_source_hashes": {
+    "ErasureOrthogonal": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.CollisionDirections.ortho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.parseval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.w_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.advance_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.weight_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.update_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.V_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.cut_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.cut_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.residual_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.P_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.P_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.update_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.double_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.V_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.tail_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.rare_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.late_drop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.bank_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.step_bank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.path_bank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.threshold_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.many_exceptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.score_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.sum_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.total_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.weighted_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.count_passes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.signal_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.avoids_passes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.count_avoiding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.signal_origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.profile_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.inversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.profile_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.count_directions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.entry_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.outside_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.outside_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.outside_far": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.pairs_amp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.power_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.power_origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.differences_amp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.differences_signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.differences_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.differences_avoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.count_code": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.letter_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.mass_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.mass_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.mass_far": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CollisionDirections.count_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

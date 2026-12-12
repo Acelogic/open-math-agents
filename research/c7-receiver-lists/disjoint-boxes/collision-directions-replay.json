@@ -1,0 +1,52 @@
+{
+  "constants": {
+    "block_fraction_min": "1/1000",
+    "block_min": 1024,
+    "exponent": "53/86",
+    "group_size_loss_bound": "2507/2500",
+    "near_threshold": "11/5",
+    "robust_exponent": "1/8192",
+    "single_exponent": "1/1024",
+    "theta_interval": [
+      "3317667/1000000",
+      "33176673/10000000"
+    ],
+    "transcript_cost_per_b_squared_at_most": "3087/4194304"
+  },
+  "fixed_check": {
+    "invertible": 2016,
+    "invertible_passes": 216,
+    "matrices": 2401,
+    "singular_passes": 48,
+    "size": 10,
+    "support": 19
+  },
+  "linear_square": {
+    "both_merges_pass": 1000,
+    "changes": 2401,
+    "disagree_with_linear": 0,
+    "first_merge_passes": 1960,
+    "offset_11": [
+      0,
+      0
+    ]
+  },
+  "nonlinear_square": {
+    "both_merges_pass": 648,
+    "changes": 2401,
+    "disagree_with_linear": 620,
+    "first_merge_passes": 1617,
+    "offset_11": [
+      1,
+      2
+    ]
+  },
+  "two_letters": {
+    "invertible": 2016,
+    "invertible_passes": 8,
+    "matrices": 2401,
+    "singular_passes": 0,
+    "size": 10,
+    "support": 33
+  }
+}
