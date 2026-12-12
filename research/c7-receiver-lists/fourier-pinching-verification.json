@@ -1,0 +1,28 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "FourierPinching.lean",
+  "sha256": "35ff3efbcef418c0f066f5517f82792257695b3f418bcce6c55d64aa4fd1e21a",
+  "dependencies": {},
+  "olean_sha256": "7c1ce30930e464e4d1c819d0b9abb83d74b6e8dc587ce4b8e7d253a432f435a2",
+  "start_swapouts": 79935019,
+  "end_swapouts": 79935019,
+  "start_memory_free_percent": 60,
+  "end_memory_free_percent": 59,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.FourierPinching.code_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.tensor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.extract_rate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.power_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.spectral_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.shift_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.slice_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.FourierPinching.neighbor_energy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

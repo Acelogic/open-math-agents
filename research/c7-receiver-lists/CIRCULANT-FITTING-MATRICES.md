@@ -4,6 +4,8 @@ Yinan Li’s December 9 preprint gives a family $O_p$ of upper bounds on entangl
 
 ## An exact formulation with seven matrix blocks
 
+The [direct Fourier argument](FOURIER-PINCHING.md) eliminates the auxiliary positive weights in the optimized objective. It also proves the exact lower limit of $7/2$ for positive semidefinite samples of any dimension.
+
 Fix $1\le p<\infty$. The preprint takes the infimum, over Hermitian $S$ and projections $Q_i$, of $\|S\|_p^p/\min_i\|Q_iSQ_i\|_p^p$. The denominator is positive and $Q_i S Q_j=0$ whenever $i,j$ are distinct nonneighbors. Schatten norms here are unnormalized. Any feasible certificate on the cycle can be made cyclically covariant by taking seven direct sums with all vertex rotations. All compressed norms to the $p$th power then equal the sum of the original seven values, and the numerator is seven times its original value. The ratio can only decrease. The new $S$ commutes with the cyclic shift $U$ and $Q_i=U^i Q_0 U^{-i}$. [Definition and product theorem for the Schatten parameters](https://arxiv.org/html/2612.15316v1#S5)
 
 Let $V$ isometrically embed the range of $Q_0$ in the ambient space, whose character spaces for $U$ are indexed by $k=0,\ldots,6$. Write $V_k,S_k$ for the corresponding blocks, $X_k=V_k^\dagger V_k$, and $H_k=7 V_k^\dagger S_k V_k$. Thus $\sum X_k=I$, $\operatorname{supp} H_k\subseteq\operatorname{supp} X_k$, and the seven Fourier coefficients of the list $H_k$ vanish except at displacements $0,\pm1$. In particular for $\omega=e^{2\pi i/7}$,

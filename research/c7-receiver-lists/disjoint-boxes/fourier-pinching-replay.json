@@ -1,0 +1,43 @@
+{
+  "compression": {
+    "seed_words": 367,
+    "codeword_pairs": 67161,
+    "one_site_cyclotomic_sums": 196,
+    "distinct_endpoint_outputs": 11744,
+    "five_site_displacements": 16807,
+    "certified_gram_entries": 137921536,
+    "gram_diagonal": 16807,
+    "gram_off_diagonal": 0
+  },
+  "product_moment": {
+    "frequency_words": 19607,
+    "last_product_mass": 759375
+  },
+  "positive_blocks": {
+    "matrix_size": 14,
+    "vertex_block_size": 2,
+    "neighbor_blocks_checked": 14,
+    "edge_frame_second_moment_slack": "0",
+    "augmented_second_moment_slack": "1157558632531473032/91218572082015625"
+  },
+  "thresholds": {
+    "lovasz_threshold": [
+      "3.3176672073",
+      "3.3176672074"
+    ],
+    "necessary_moment_ratio_at_half": [
+      "0.6884420514",
+      "0.6884420515"
+    ],
+    "positive_floor_at_half": [
+      "0.7071067811",
+      "0.7071067812"
+    ],
+    "positive_certificate_minimum": "7/2",
+    "common_shift_necessary_fraction_at_half": [
+      "0.0109335455",
+      "0.0109335456"
+    ],
+    "rank_one_weight_choices_checked": 10000
+  }
+}
