@@ -1,0 +1,30 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ReceiverPower.lean",
+  "source_sha256": "5ebca46d91d8b7871ebe8b90b38596690f762170c2bf16a69adb302b26236c09",
+  "dependency_source_hashes": {
+    "ErasureOrthogonal": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19",
+    "ReceiverMoment": "efdee8300e5b366f886ef8106c9218345f88db8377b6343c479078711d6f86e7"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ReceiverPower.interpolate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ReceiverPower.cubic_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
