@@ -1,0 +1,46 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "CausalRepair.lean",
+  "source_sha256": "987d0bc41c3f0ee151138b56a669fba72b5aabce16f674c226f4b2b6fcd13ea5",
+  "dependency_source_hashes": {
+    "ErasureOrthogonal": "da96a9463f985c4edf2e5926e1aa3f71fcb881f3f77939409c3aa63d6e6a5f19",
+    "ReceiverLists": "46167c2339d89178e1b5cf366f2abf06e59925db1102d8dc325682f47cb25748"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.CausalRepair.common_side": [
+      "propext"
+    ],
+    "SevenCycle.CausalRepair.no_alternation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CausalRepair.cross": [
+      "propext"
+    ],
+    "SevenCycle.CausalRepair.rotate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CausalRepair.scalar_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.CausalRepair.repair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
