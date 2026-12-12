@@ -1,0 +1,35 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1",
+    "-M12288"
+  ],
+  "source": "SevenPointBarrier.lean",
+  "sha256": "558bd0da0823f723ada5bad97dc4cc4f5967dbf2b7fc6bc69d687c562f48009c",
+  "dependencies": {
+    "FourierPinching": "7c1ce30930e464e4d1c819d0b9abb83d74b6e8dc587ce4b8e7d253a432f435a2"
+  },
+  "olean_sha256": "122d211299aabbfc80079b8cd1a7f92fb1597b01711f021df8e6996344d0815f",
+  "start_swapouts": 79935019,
+  "end_swapouts": 79935019,
+  "start_memory_free_percent": 41,
+  "end_memory_free_percent": 43,
+  "exit_code": 0,
+  "axiom_audit": [
+    "'SevenCycle.SevenPointBarrier.peak_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.cubic_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.moment_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.middle_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.li_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.cosine_control' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.multiplier_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.far_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.spectral_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.peak_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.rate_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SevenCycle.SevenPointBarrier.no_strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

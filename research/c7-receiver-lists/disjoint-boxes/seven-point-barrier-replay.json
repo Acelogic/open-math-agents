@@ -1,0 +1,52 @@
+{
+  "harmonics": {
+    "rotated_mode_identities": 21,
+    "ordered_words_checked": 39,
+    "surviving_words": {
+      "1": [
+        "A"
+      ],
+      "2": [
+        "+-",
+        "-+",
+        "AA"
+      ],
+      "3": [
+        "+-A",
+        "+A-",
+        "-+A",
+        "-A+",
+        "A+-",
+        "A-+",
+        "AAA"
+      ]
+    },
+    "centered_cubic_words_surviving": 0
+  },
+  "translation": [
+    {
+      "length": 1,
+      "translated_rows": 49,
+      "entry_positions": 343
+    },
+    {
+      "length": 2,
+      "translated_rows": 2401,
+      "entry_positions": 117649
+    }
+  ],
+  "constants": {
+    "theta_interval": [
+      "3.3176672073",
+      "3.3176672075"
+    ],
+    "mean_cutoff": "23/50",
+    "peak_lower_bound": "473/1000",
+    "three_lower_bounds": [
+      "1566103/460000",
+      "106421/31250",
+      "7/2"
+    ],
+    "li_certificate_floor": "17/5"
+  }
+}
