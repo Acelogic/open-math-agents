@@ -1,0 +1,34 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreeMoment.lean",
+  "source_sha256": "92e13dc7a8b77e2ec59fc8b69cc28c1e371968e1ecb586d91f6b5556d88e4fc5",
+  "dependency_source_hashes": {
+    "ThreeTest": "e7f81105b46364023cc4d8f1d28cf75e640eac82ad391421d9b3db842160c3f2"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreeMoment.repeat_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMoment.pair_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMoment.to_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

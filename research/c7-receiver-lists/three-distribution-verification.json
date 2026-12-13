@@ -1,0 +1,54 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreeDistribution.lean",
+  "source_sha256": "f249e3fbef9d255ec0a6713b70f769b9565e6bf52a8055e28b97726091cc0d82",
+  "dependency_source_hashes": {
+    "ThreeMoment": "92e13dc7a8b77e2ec59fc8b69cc28c1e371968e1ecb586d91f6b5556d88e4fc5"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreeDistribution.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.nn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.below": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeDistribution.necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

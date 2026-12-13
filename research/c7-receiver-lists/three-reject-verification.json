@@ -1,0 +1,29 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreeReject.lean",
+  "source_sha256": "3352a94858388c710c12cbf5a60f1de7e4cdf186facba8e3d0f4cc3c67da4beb",
+  "dependency_source_hashes": {
+    "ThreeLoss": "08ff2a8fd8b3825e1ca045461b59ae6c4c93d7e3952596eb6f712b8714b19f89"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreeReject.diffuse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeReject.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "coefficients": {
+    "cost_base": ".99",
+    "fourier_upper_millionths": [
+      1621769,
+      1621717,
+      1620922,
+      1617863
+    ],
+    "large_far_base": ".85",
+    "spatial_cap": ".76"
+  },
+  "integer_inputs": {
+    "denominator_factor": 14,
+    "hypermetric_share": "1/2",
+    "minimum_length": 200000,
+    "options": [
+      {
+        "decay": "997/1000",
+        "labels_base": "1001/1000",
+        "radius": "33/200",
+        "tilt": 30
+      },
+      {
+        "decay": "183/200",
+        "labels_base": "103/100",
+        "radius": "7/50",
+        "tilt": 37
+      }
+    ],
+    "relative_margin_base": "81/100"
+  },
+  "margins": {
+    "comparison_factor": "1/100000",
+    "length": 200000,
+    "relative_deficit_base": ".9999"
+  },
+  "tilt": {
+    "base": ".99984",
+    "pivots_billionths_lower": [
+      119394510,
+      39066664,
+      103080560,
+      95168885,
+      92306730,
+      94149485,
+      51401
+    ],
+    "upper": "1.00396"
+  }
+}

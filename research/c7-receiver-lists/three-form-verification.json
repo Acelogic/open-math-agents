@@ -1,0 +1,59 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreeForm.lean",
+  "source_sha256": "1967d41bfd0bbff5fd4caa63f4318248035230b5dc519addb15e78514266592e",
+  "dependency_source_hashes": {
+    "ThreeQuad": "220afb6c8d399061f19eaf88e5a489f222ac8bf3b8bd509a9b31176e5a42ad69"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreeForm.symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.killed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.rank_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeForm.center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

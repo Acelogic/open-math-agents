@@ -1,0 +1,55 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreeMatrix.lean",
+  "source_sha256": "050958c9d4a515e742b9ecf76a52e425463d23ff26bf9b1c15123308def08ebc",
+  "dependency_source_hashes": {
+    "ThreeScale": "bb2cccb9fa995287b7b28d894156e8a004c0fc58496df062b0f172f046a2b2a3",
+    "ThreeForm": "1967d41bfd0bbff5fd4caa63f4318248035230b5dc519addb15e78514266592e"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreeMatrix.mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.row_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.form_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.evaluate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreeMatrix.small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

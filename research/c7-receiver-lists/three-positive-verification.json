@@ -1,0 +1,44 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "ThreePositive.lean",
+  "source_sha256": "a9d24c005f8eac692e36462ecf901db7a4246bb3da1208b98c501896539a05dd",
+  "dependency_source_hashes": {
+    "ThreeCounts": "f7d7bfd07bab16c69fffbb14007c9bc74683d0a4ee1e56e0c44d384c46e0f9b0"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.ThreePositive.joint_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreePositive.joint_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreePositive.ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreePositive.base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.ThreePositive.rest_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
