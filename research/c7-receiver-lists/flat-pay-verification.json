@@ -1,0 +1,49 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "FlatPay.lean",
+  "source_sha256": "f91b5e1a2ab043439cac3cd455fdd213ee6766133936482794138e9e9d1d7e8e",
+  "dependency_source_hashes": {
+    "FlatPin": "9d250b90be573807de6e3ee88f03dbe74de25d004445e894eea85fae47bb14e5"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.FlatPay.shifted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatPay.reflected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatPay.controls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatPay.atom_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatPay.pay_atom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatPay.corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

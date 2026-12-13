@@ -1,0 +1,80 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "FlatLift.lean",
+  "source_sha256": "ad2c09d1a900f943d63d0d72593993b31abd122f91185e054100774744147c11",
+  "dependency_source_hashes": {
+    "FlatProduct": "932a6dab076c5b7c2ae8db6a6042248e20032e38b37fe5d4d2da2f6bb9050f15",
+    "FlatPadding": "6bc6b88635f0670c4decd847050e6c353ca292fe77d507fba3cea7fe06208451"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.FlatLift.cone_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.mass_nn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.geometric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.chunk_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.each_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.access": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.promote": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.lift_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.small_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatLift.lift_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

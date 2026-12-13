@@ -1,0 +1,75 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "FlatActual.lean",
+  "source_sha256": "40f2a5752d85892f6688dcb760184610989bd0ba7c2636e7ad6d3c77d055bacb",
+  "dependency_source_hashes": {
+    "FlatCross": "e6adf35541ebc6248e43e1a5b0617c3d34ae325921d626581bdf2751acb6706b",
+    "FlatCover": "b3481238dc60b81e08337d7ac1fced4ddeef2db2328ba4e4d522ce8cf4f10de0"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.FlatActual.bit_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.coincident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.part_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.entire": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.absent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.pair_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatActual.impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

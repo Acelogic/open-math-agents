@@ -1,0 +1,59 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "FlatMarginal.lean",
+  "source_sha256": "209ee39e61c2278999e91dcf9361e6ad90392b16e8654f93cdc6488b79b97bea",
+  "dependency_source_hashes": {
+    "FlatLift": "ad2c09d1a900f943d63d0d72593993b31abd122f91185e054100774744147c11"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.FlatMarginal.split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.event_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.select": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.kill": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.diff_kill": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.chunk_vanish": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.new_vanish": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatMarginal.lift_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "flat-bounds.json": "9e714f320d0ddb4f975950f23402820d1744682050b23709a2b791971008cb26",
+    "flat_bounds.py": "31a6a09ce8b0b3c6a33712e8b167e5fd2596b2ebea4964353231acc29cc938b8",
+    "flat_verify.py": "455e121d9412918ee33e4e6e940c291eacb0364fd91df1aae7470c58742846b4",
+    "pair-five.txt": "fcb7836954e5e803d1195c5cb19f9b46165cc46680a7f4451b95550a2a2a9356",
+    "tensor_verify.py": "11a44991d45b54077cda96c9e2d09dcc835270669fb8f86c8ce0efe46f9f7710",
+    "uniform_tags.py": "a0ab2a8e7783f1a27538330bad40d24b6fd4cde65195f7c14fba62a10e479cd6"
+  },
+  "lean": {
+    "checked": 246,
+    "flags": [
+      "-DElab.async=false",
+      "-j1"
+    ],
+    "lean": "4.33.1",
+    "sources": {
+      "FlatActual": "40f2a5752d85892f6688dcb760184610989bd0ba7c2636e7ad6d3c77d055bacb",
+      "FlatAdjust": "85cb95442f777939d8d7aa6e054a3e973c2e0424679589d0a1aeea2d0d5dbb42",
+      "FlatBounds": "dd7658b79b3e2f99262a4e811f8445c1b1ac4feb25fe17135e115ead10f60af0",
+      "FlatCover": "b3481238dc60b81e08337d7ac1fced4ddeef2db2328ba4e4d522ce8cf4f10de0",
+      "FlatCross": "e6adf35541ebc6248e43e1a5b0617c3d34ae325921d626581bdf2751acb6706b",
+      "FlatDistance": "acb66a4e650a6fd64fe3eee00eb4815a1bd4174f1acc149d2859eaa99cce3bcf",
+      "FlatDual": "787fec467ceea6c7f08232e48595ac3c4a8de2206873146ba822efab2aaeae4f",
+      "FlatLift": "ad2c09d1a900f943d63d0d72593993b31abd122f91185e054100774744147c11",
+      "FlatMarginal": "209ee39e61c2278999e91dcf9361e6ad90392b16e8654f93cdc6488b79b97bea",
+      "FlatMaximum": "96dbf0888601920b7fde662fc53138c3958ca9da7280232701b7540ded79aeba",
+      "FlatPadding": "6bc6b88635f0670c4decd847050e6c353ca292fe77d507fba3cea7fe06208451",
+      "FlatPair": "62da71de6a6e839df37cc4a8463b5338e34dba2fa8dfe64d86d2fe8cadb7fb56",
+      "FlatPay": "f91b5e1a2ab043439cac3cd455fdd213ee6766133936482794138e9e9d1d7e8e",
+      "FlatPin": "9d250b90be573807de6e3ee88f03dbe74de25d004445e894eea85fae47bb14e5",
+      "FlatProduct": "932a6dab076c5b7c2ae8db6a6042248e20032e38b37fe5d4d2da2f6bb9050f15",
+      "FlatReserve": "5c4bec8b45e6941e9b20bfd2bbd343be6d3af2ab3117a9565aba9a38dc4ed74d",
+      "FlatSolve": "36ef39460020107f82a7ae92fe118e37758f0b3054e6655db3df15186e487f3e",
+      "FlatSparse": "38ed090b7ce968ee703d7aa51b3c6793cec7f86f84962f1f9d198abfcd833622",
+      "FlatWitness": "5781a292297b1314308a4ddb3029eb67fecf2b25523ea58ca614d995bca974f1",
+      "PairBalanced": "ede091e27eed3f651caf381197e5f6795106008011011fe397c14ee998bbfb29",
+      "PairBox": "272f798552fcb6e8efbba6e1402a18568cf870956dd79a6522df0091e9904a44",
+      "PairEstimate": "15a152b1246964c1403af4ddc6f325d07ff64589c2960259cb5f004ef67b6c3a",
+      "PairKernel": "7397b9e6bcc4ea24ac49204c396fefc19660824ab19cedf2da31199e1a36394a",
+      "PairMixture": "2d4de6ca60d8e135ec7f80f9062cfbd42ce81df50a376ac5b92ed461b6a89d1f",
+      "PairRelaxation": "8279f66f940a174e03e468712aee39de398aaed0038d0c0557c64909592eaf18",
+      "PairSeed": "a01ced3504aa40eef8db8ad865487edab0e68f5f99ebe12136c3c08aee63ef9d",
+      "PairTheta": "a41c53c21d272f4536e0bd806b228eb3144cce0a7dc592a76094176656faba78"
+    }
+  }
+}

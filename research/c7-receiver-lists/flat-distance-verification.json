@@ -1,0 +1,49 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "FlatDistance.lean",
+  "source_sha256": "acb66a4e650a6fd64fe3eee00eb4815a1bd4174f1acc149d2859eaa99cce3bcf",
+  "dependency_source_hashes": {
+    "FlatSparse": "38ed090b7ce968ee703d7aa51b3c6793cec7f86f84962f1f9d198abfcd833622"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.FlatDistance.tilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatDistance.volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatDistance.rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatDistance.small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatDistance.enough": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.FlatDistance.ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
