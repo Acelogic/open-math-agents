@@ -1,0 +1,75 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "UniformMasks.lean",
+  "source_sha256": "07747f0de3ab475954d2a440c896a9609d039f22fe6df737469b9b94ac5b81a0",
+  "dependency_source_hashes": {
+    "UniformFive": "085bf0527da9d1c1c627e49dbb55171f559e2210d963329852a0695d0f35b8c7",
+    "UniformTags": "45f714a4dc17f13cb279e0cd90d79ca10db86071e1fe0ad8f03f3c920781f808"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.UniformMasks.spot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.tag_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.offset_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.masks_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.tag_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.old_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.mixed_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.onto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.covers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.log_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformMasks.length_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

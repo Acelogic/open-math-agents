@@ -1,0 +1,54 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "UniformLocal.lean",
+  "source_sha256": "82afdf8c425f4cdcf3820c6a02157bcf623e2fff057b48a048fd1ff3bb8c7764",
+  "dependency_source_hashes": {
+    "UniformFive": "085bf0527da9d1c1c627e49dbb55171f559e2210d963329852a0695d0f35b8c7",
+    "UniformBands": "b86a822feda315a954bfe0e235789b4aa36ac94ea25586f6f86c95ab7773e97b"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.UniformLocal.near_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.can_insert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.meet_both": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.no_distance_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.cross_levels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.cross_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.UniformLocal.uniform_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

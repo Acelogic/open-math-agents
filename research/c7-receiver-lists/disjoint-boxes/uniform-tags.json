@@ -1,0 +1,26 @@
+{
+  "linear": {
+    "base": 2192470,
+    "block": 2193000,
+    "comparison": "6635333/2000000",
+    "denominator": 54825,
+    "exponent": 1351500,
+    "growth_lower_fraction": [
+      137055736995867,
+      100000000000000
+    ],
+    "key": 284,
+    "rate_numerator": 1351216,
+    "strength": 40,
+    "tag": 530
+  },
+  "projective": {
+    "base_pairs": 67161,
+    "coordinate_pairs": 45,
+    "covered_pairs": 7922950140,
+    "frequency": 2569,
+    "sha256_lex_key_input_order": "0723336e2cc218fbf146a114a1377a9dd7e86cf7ec16620330b2dc0da3d083aa",
+    "tag_pairs": 58653,
+    "words": 125881
+  }
+}

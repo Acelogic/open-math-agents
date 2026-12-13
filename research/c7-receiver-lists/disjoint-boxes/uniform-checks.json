@@ -1,0 +1,37 @@
+{
+  "additional_inputs": {
+    "pair-five.txt": "fcb7836954e5e803d1195c5cb19f9b46165cc46680a7f4451b95550a2a2a9356",
+    "tensor_verify.py": "11a44991d45b54077cda96c9e2d09dcc835270669fb8f86c8ce0efe46f9f7710",
+    "uniform-tags.json": "f60c335db559a796541a7d6a67eccb9104fa6b67fbd49f9290acf3c6a964b799",
+    "uniform/othergram.cpp": "5ad5c8b4c577057a48155aa48aa7dfc774dace4a55c6f224615e212391fece20",
+    "uniform/otherprice.py": "e9b6ea6deec3a631a848fa8aa2eb82743af7f9b02dd421385cf95e6f4111aeed",
+    "uniform_tags.py": "a0ab2a8e7783f1a27538330bad40d24b6fd4cde65195f7c14fba62a10e479cd6",
+    "uniform_verify.py": "ca073a0f9670706b15b7fd79f72734f74c7860abca9b8dca4f300a9cd58a4aaa"
+  },
+  "independent_arithmetic": {
+    "columns": 18897,
+    "denominator": 10000000000000000000000000000,
+    "gram_sha256": "18dbbe723e7f70c7e673d1e47a5613a0d03c3ee5f0ed31b3e93c573511a94af3",
+    "margin": 39683413867453806152,
+    "ordered": 109574,
+    "upper_numerator": 15000000000881760000000000000
+  },
+  "lean": {
+    "checked": 76,
+    "flags": [
+      "-DElab.async=false",
+      "-j1"
+    ],
+    "lean": "4.33.1",
+    "sources": {
+      "UniformBands": "b86a822feda315a954bfe0e235789b4aa36ac94ea25586f6f86c95ab7773e97b",
+      "UniformEnergy": "7cb8da2e0cf6e16c669a3740faa737fb52f0ecd7df923b85ff603cd6187934ae",
+      "UniformFive": "085bf0527da9d1c1c627e49dbb55171f559e2210d963329852a0695d0f35b8c7",
+      "UniformLocal": "82afdf8c425f4cdcf3820c6a02157bcf623e2fff057b48a048fd1ff3bb8c7764",
+      "UniformMasks": "07747f0de3ab475954d2a440c896a9609d039f22fe6df737469b9b94ac5b81a0",
+      "UniformRates": "cb435379c2fc90eb097f2dc7a9855779dfba134feba6bdc513c667979cac1c92",
+      "UniformTags": "45f714a4dc17f13cb279e0cd90d79ca10db86071e1fe0ad8f03f3c920781f808"
+    }
+  },
+  "search_receipt": "c3c26e121c2923cab3ff317f376440b060978552abee698407d1d1270e548345"
+}

@@ -1,0 +1,224 @@
+{
+  "averaging": {
+    "columns": 18897,
+    "denominator": 10000000000000000000000000000,
+    "gram_sha256": "18dbbe723e7f70c7e673d1e47a5613a0d03c3ee5f0ed31b3e93c573511a94af3",
+    "margin": 39683413867453806152,
+    "ordered": 109574,
+    "upper_numerator": 15000000000881760000000000000
+  },
+  "cases": {
+    "by_extra": [
+      [
+        11196294,
+        12267128,
+        12267128,
+        6
+      ],
+      [
+        1439842,
+        928672,
+        15787424,
+        6
+      ],
+      [
+        144133,
+        56590,
+        8658270,
+        0
+      ],
+      [
+        10768,
+        2646,
+        2563974,
+        0
+      ],
+      [
+        534,
+        96,
+        465120,
+        0
+      ],
+      [
+        15,
+        4,
+        81396,
+        0
+      ]
+    ],
+    "disjoint_reports": [
+      [
+        1,
+        209,
+        5335,
+        0,
+        1,
+        1445,
+        21,
+        31,
+        10
+      ],
+      [
+        1,
+        209,
+        6477,
+        0,
+        1,
+        1445,
+        21,
+        31,
+        10
+      ],
+      [
+        1,
+        209,
+        14279,
+        0,
+        1,
+        1445,
+        21,
+        31,
+        10
+      ],
+      [
+        1,
+        8000,
+        15,
+        1,
+        1,
+        1436,
+        21,
+        90,
+        4
+      ],
+      [
+        1,
+        8000,
+        9548,
+        1,
+        1,
+        1436,
+        21,
+        90,
+        4
+      ],
+      [
+        1,
+        8000,
+        13240,
+        1,
+        1,
+        1436,
+        21,
+        90,
+        4
+      ],
+      [
+        1,
+        11932,
+        4299,
+        0,
+        4,
+        36651,
+        5,
+        269,
+        1
+      ],
+      [
+        1,
+        11932,
+        6146,
+        0,
+        4,
+        36651,
+        5,
+        269,
+        1
+      ],
+      [
+        1,
+        11932,
+        14619,
+        0,
+        4,
+        36651,
+        5,
+        269,
+        1
+      ],
+      [
+        209,
+        355,
+        5461,
+        1,
+        4,
+        8266,
+        5,
+        255,
+        3
+      ],
+      [
+        209,
+        355,
+        5916,
+        1,
+        4,
+        8266,
+        5,
+        255,
+        3
+      ],
+      [
+        209,
+        355,
+        15424,
+        1,
+        4,
+        8266,
+        5,
+        255,
+        3
+      ]
+    ],
+    "slabs_sha256": "50452d1f76683e0d87cd7ff95e9ff060a25c2356b9004d3c513d16efa4658c33",
+    "splits": 39823312,
+    "survivors": 0
+  },
+  "catalogue": {
+    "32": {
+      "classes": 7266200,
+      "common_normal_form": "ac81fc4a6416a0f4dafdc47d902ae84a1cda753f1133f932dc6ce623d766911c",
+      "labelled": 119617597736,
+      "sha256": "7c70954574d461ae68ce5c7d9df449e5f51eb96d2a39b8d12591f3e4250e9778"
+    },
+    "33": {
+      "classes": 1016,
+      "common_normal_form": "2e40b9932abcfbf5c13a36c2de6a1ee39974b9e194251463e08507a06e20f340",
+      "labelled": 16672544,
+      "sha256": "986ab8b82cf8fc2034e03518c99e8ba85bc8abf418165f2dd1610941f1d387ab"
+    }
+  },
+  "inputs": {
+    "LICENSE-catalog": "4f18c2fa7a088847afebba1a21b39b719fdf67c8b5b46e24b2007e3b7467e548",
+    "catalog.cpp": "ef4a2521d574f49eda30b9b22bff36f7eba33d876a0e6f32c098e4e07d7728b8",
+    "checkprice.py": "dd887f633123ec10971c325ec3a850f95552a727972a0fe85ed363338ef0d61e",
+    "crossings.hpp": "534da5fb68c435b8f54a636c2af27be86719ceb0cf8949de527ffa34731569b2",
+    "eqterms.txt": "d88e14595415c8c2892552e2f58d004ea8fb8988907a618e42aa350eab6f5e8d",
+    "finish.cpp": "d282a36f1a7b8389f838e784ceedc01c62c1989d3fbcb1cb4e3e838dd17c792e",
+    "gramcheck.cpp": "f6d371fe50c75012b58acbec4072c2c04a26049f3b39f9c8d93accaaffcc7b91",
+    "hunt.cpp": "3f942a405085c226b88053d4d7d3ee1b7cb58244a987c8d51dd2a59141ce6473",
+    "motions.hpp": "01783778b0cf5b1967de6e0a8d7f9ca3a505ffc341da18d94e2ecc9c1e3d33a4",
+    "powers.txt.gz": "dac0ab2a7a2d92135920fb5c8ecb8496e8b69b562d0b82ca43100946c97a932b",
+    "prices.cpp": "97c2360fae28ede472817ebbd685a98cdf4cacb87154903423190c24de8096ee",
+    "rate.txt": "cab6a306725125d33aa3de8abf7d2935d27ca9f6426152176de7ec7660897ccb",
+    "replay.py": "147e55495f90399a3c1161e246e6c730aeb76e9e4b8bb08f558c9bee98bccfc7",
+    "second_catalog.cpp": "364018b389e287bbd901cfe08b5ff70dfd9216fefbf5b5bf26e3da1ce54c67b9"
+  },
+  "lower": {
+    "cell_count": 7,
+    "separated_pairs": 58653,
+    "sha256_flattened_bytes": "800c1c96d775f53d7e7dee8d83dfd4056b65e58df112cd7dd42b022dc21d0e8a",
+    "words": 343
+  },
+  "prices_sha256": "ef6fb14edfda5c68bd848d9353c8b9ffc99ca743b05e35e9f32fd43c61893399"
+}
