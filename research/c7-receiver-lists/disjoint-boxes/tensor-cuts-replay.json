@@ -1,0 +1,59 @@
+{
+  "matrices": [
+    {
+      "after_scaling_second_moment": "0",
+      "bits": 14,
+      "decisions": 229376,
+      "denominator": 1,
+      "diagonal_signal": "1",
+      "drift": "0",
+      "input_vectors": 16384,
+      "mistakes": 0,
+      "multiplier_per_side": 1,
+      "rank": 7,
+      "relative_squared_error": "0",
+      "worst_bit_error": "0"
+    },
+    {
+      "after_scaling_second_moment": "5/32",
+      "bits": 14,
+      "decisions": 229376,
+      "denominator": 8,
+      "diagonal_signal": "1",
+      "drift": "1/8",
+      "input_vectors": 16384,
+      "mistakes": 2688,
+      "multiplier_per_side": 1,
+      "rank": 7,
+      "relative_squared_error": "5/32",
+      "worst_bit_error": "3/256"
+    },
+    {
+      "after_scaling_second_moment": "0",
+      "bits": 14,
+      "decisions": 229376,
+      "denominator": 256,
+      "diagonal_signal": "1/256",
+      "drift": "0",
+      "input_vectors": 16384,
+      "mistakes": 0,
+      "multiplier_per_side": 16,
+      "rank": 7,
+      "relative_squared_error": "65025/65536",
+      "worst_bit_error": "0"
+    }
+  ],
+  "table_six": {
+    "opposite_graph_failures": 0,
+    "original_graph_failures": 0,
+    "pairs": 595,
+    "pairwise_near_word_limit": 32,
+    "step_sets": {
+      "12": 98,
+      "123": 420,
+      "13": 77
+    },
+    "words": 35
+  },
+  "total_decisions": 688128
+}

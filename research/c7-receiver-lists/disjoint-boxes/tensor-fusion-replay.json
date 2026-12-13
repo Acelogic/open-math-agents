@@ -1,0 +1,63 @@
+{
+  "balanced_counterexample": {
+    "block": 1008,
+    "common_blocks": 271,
+    "copies_per_symbol": 40320,
+    "distinct_rows": 3,
+    "far_counts": [
+      4536,
+      4536,
+      4536
+    ],
+    "j": 8,
+    "length": 282240,
+    "sha256_of_concatenated_rows": "3b73a4a10674ef20552b20eb44bfbc7bf718c148d41d77145ed45229f3af6dfc",
+    "witness_blocks": 9
+  },
+  "checked_entries": 343,
+  "contractions": 78125,
+  "field": 5,
+  "forbidden_three_term_threshold": "1/125",
+  "merges": [
+    {
+      "accepted": 39,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "accepted": 13,
+      "pair": [
+        0,
+        2
+      ]
+    }
+  ],
+  "one_use_counterexample": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "outside_cliques": 26,
+  "partition_rank": 4,
+  "rank_histogram": {
+    "0": 125,
+    "2": 500,
+    "4": 3500,
+    "5": 2500,
+    "6": 15500,
+    "7": 56000
+  },
+  "support": 39,
+  "zero_probability": "95693/48828125"
+}

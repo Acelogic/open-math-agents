@@ -1,0 +1,28 @@
+{
+  "checked": 135,
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "lean": "4.33.1",
+  "replays": {
+    "tensor_cuts": "4790e84de64464a4bc268454f11eb59ad87d4dd25dd3e48c9e0297aae47591f8",
+    "tensor_fusion": "e5de938ae37a43943ee7514f915fc85f1f8fb26f88f98123b4974c9604da1778"
+  },
+  "sources": {
+    "TensorAmplification": "6ae4d2f4066a9bf76ffd80c5cc176aac3cf59d99cef5ef813e7664a72dc58990",
+    "TensorBalanced": "ad3487dbffe6403d9f6b977f154dfc8f9b2f81c634d58739f48de8e9ece0f04e",
+    "TensorBias": "07250c1318e19c5c9c585f93723937734ca40d249c36ca9ee522dfdf1788566b",
+    "TensorBiasLower": "ce59482c89b9989c0ecc96403794902812283155ab6c17dcf1c98c56fdc9ae15",
+    "TensorBiasUpper": "afba59b0212ee878a0fd3e6cee985c72ecb81439a94df0dbcefe677b80b774f0",
+    "TensorCuts": "2b2ce0699f302c3e45251d67a497c11edda3811a3dc12c6ffba6cdc0022b22b5",
+    "TensorDecoder": "bf89f39a699ca446f0805ab427065a9d0041e1d7dda91a1dfe36376d3f30a170",
+    "TensorFactors": "4ecaec8cbc3e144e7aa26fd283e96f881933b345580dab75c729f701d49373f8",
+    "TensorFusion": "6162a9e7bf07a809269bce42df80d482db8cc46f1bcc040c1bb1c95210b92c40",
+    "TensorInformation": "afd82bcb376255eb20e094e0ee7e0b5076f47db8d4dc3bd420f2c8c8a69fe307",
+    "TensorPartition": "5c1ac9f535bc0fa68289f1a8d45c83f3cc326e484fcc2649fe9a0b46126634c9",
+    "TensorReturns": "3d966b7d54b8ec328def1b457dfdc43c635666d003a3eb30cbc1d90714942c41",
+    "TensorSampling": "7e21d8a3004cbb8ec97629157953596d37abd1b96d7e0777332ea4a8e22973b6",
+    "TensorSpecialization": "d2a7c738a2b7297d3e22737ccd3cbc745b79f15ef2bb5417963320bc081662d7"
+  }
+}

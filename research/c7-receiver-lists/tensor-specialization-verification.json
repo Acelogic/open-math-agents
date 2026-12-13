@@ -1,0 +1,42 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "TensorSpecialization.lean",
+  "source_sha256": "d2a7c738a2b7297d3e22737ccd3cbc745b79f15ef2bb5417963320bc081662d7",
+  "dependency_source_hashes": {},
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.TensorSpecialization.int_jacobson": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.TensorSpecialization.finite_field": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.TensorSpecialization.nonzero_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.TensorSpecialization.large_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.TensorSpecialization.specialize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
