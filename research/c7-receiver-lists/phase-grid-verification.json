@@ -1,0 +1,85 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "PhaseGrid.lean",
+  "source_sha256": "6d9cdb2482b47cdcbfa95b42afc12c2880f003e1506f5bb3f144972203589ed6",
+  "dependency_source_hashes": {
+    "PhaseCore": "f47dcbcb088eb8930562d7b0343f46989516851f9e7484db99d9b99ca2d85daf",
+    "PhaseBranch": "30bc75ddec7883924d3d6daa04ed8270432a1b17bd4beed22734bb7839eaf80d"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.PhaseGrid.at_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.single_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.common_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.patch_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.patch_pins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.toggle_pins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.toggle_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.add_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.cheapest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.keep_pin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.patch_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseGrid.shatter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

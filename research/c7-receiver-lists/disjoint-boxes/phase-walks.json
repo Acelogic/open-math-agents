@@ -1,0 +1,254 @@
+{
+  "grids": {
+    "axes": [
+      {
+        "active": 13,
+        "balanced_price_power": "7971828020093304499394665177918727553008562810844479044947851462122016720587824589033486514087002112/10519049670420620335735280425104051219822094463953052450858562367631498029607691733234967520125932303",
+        "balanced_weight": "3/4",
+        "positions": 86,
+        "threshold": "11/3",
+        "weight": "4/15"
+      },
+      {
+        "active": 8,
+        "balanced_price_power": "484789824963031923951214550953500567461797053669812826929754766594732801225830620716749611164255434576889723174202728202048423446611550992961/46338559351053585631461925695454738471915564401119920518277455097533364001997811870222759092500344905223953940819841452686774188710130151047523",
+        "balanced_weight": "1/3",
+        "positions": 53,
+        "threshold": "7/6",
+        "weight": "2/15"
+      },
+      {
+        "active": 5,
+        "balanced_price_power": "4704178920153043295642969629618881565789762536484572488328594177474865376365920620457720133984548616404170099898005652066854391881019121518705340166867229569140050189882176904608084239202/1315812812503654431760595039517228536547531441507462152462409664315361612884167042048993031489343272313176222676017623323233347359998031360041359066610222768034521578783824224956333637237548828125",
+        "balanced_weight": "1/10",
+        "positions": 33,
+        "threshold": "1/12",
+        "weight": "1/66"
+      }
+    ],
+    "balanced_from": 100000000,
+    "cross_size": 12,
+    "five": [
+      [
+        7776,
+        7776,
+        3968
+      ],
+      [
+        14256,
+        11744,
+        0
+      ]
+    ],
+    "six": [
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "ten": [
+      [
+        36,
+        36,
+        4
+      ],
+      [
+        48,
+        40,
+        0
+      ]
+    ]
+  },
+  "matrix": {
+    "scales": [
+      {
+        "denominator": 1,
+        "rank": 6,
+        "scaled_error_square": 28
+      },
+      {
+        "denominator": 2,
+        "rank": 6,
+        "scaled_error_square": 28
+      },
+      {
+        "denominator": 4,
+        "rank": 6,
+        "scaled_error_square": 28
+      },
+      {
+        "denominator": 64,
+        "rank": 6,
+        "scaled_error_square": 28
+      },
+      {
+        "denominator": 65536,
+        "rank": 6,
+        "scaled_error_square": 28
+      }
+    ],
+    "ten_F2": 36,
+    "ten_Q": 36,
+    "ten_dimensions": 40
+  },
+  "walks": {
+    "five": {
+      "cyclic_components": 1,
+      "dimension": 367,
+      "largest_component": 77070,
+      "length": 5,
+      "moves": 11271288,
+      "states": 89181,
+      "status_sha256": "9c1157a3c72dde65896af78ab32e9c5da90680cceed6e5ea257b76bdd062117a",
+      "transient": 367,
+      "words": 367,
+      "words_by_count": [
+        [
+          1,
+          367
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          1,
+          367
+        ]
+      ]
+    },
+    "product": {
+      "cyclic_components": 177,
+      "dimension": 180,
+      "largest_component": 120,
+      "length": 5,
+      "moves": 101952,
+      "states": 7290,
+      "status_sha256": "e0f267975c138cc3763ecf109e87a689b299afff821e3d5c2e5fc10e09e12d72",
+      "transient": 360,
+      "words": 30,
+      "words_by_count": [
+        [
+          12,
+          30
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          6,
+          30
+        ]
+      ]
+    },
+    "separated_grid": {
+      "cyclic_components": 0,
+      "dimension": 216,
+      "largest_component": 1,
+      "length": 3,
+      "moves": 8532,
+      "states": 729,
+      "status_sha256": "ac2391d7c06df1d1c30908a193a2158034854f7e180536455cc4522a43a85726",
+      "transient": 729,
+      "words": 27,
+      "words_by_count": [
+        [
+          27,
+          27
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          8,
+          27
+        ]
+      ]
+    },
+    "slope_two": {
+      "cyclic_components": 1,
+      "dimension": 7,
+      "largest_component": 28,
+      "length": 2,
+      "moves": 224,
+      "states": 63,
+      "status_sha256": "57704d8c23b5db8c98daa9f82c1b906b48f5d10fddf3406ca420d7e309620a56",
+      "transient": 7,
+      "words": 7,
+      "words_by_count": [
+        [
+          1,
+          7
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "ten": {
+      "cyclic_components": 1,
+      "dimension": 10,
+      "largest_component": 40,
+      "length": 2,
+      "moves": 488,
+      "states": 90,
+      "status_sha256": "3ea7559b756f9491a71f1c86b97fb21d5f4bb851c985d8c850e88f04e09611b0",
+      "transient": 10,
+      "words": 10,
+      "words_by_count": [
+        [
+          1,
+          10
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    "triangle": {
+      "cyclic_components": 2,
+      "dimension": 18,
+      "largest_component": 3,
+      "length": 3,
+      "moves": 108,
+      "states": 81,
+      "status_sha256": "ed965eed3a758379dc79c5849537e533453a9140853577427e97f89588c1f766",
+      "transient": 36,
+      "words": 3,
+      "words_by_count": [
+        [
+          12,
+          3
+        ]
+      ],
+      "words_by_dimension": [
+        [
+          6,
+          3
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "PhaseDensity.lean",
+  "source_sha256": "f7bb44e5666010208419de796cd19999f9ad6d5837899da2ab98d21755f9ac26",
+  "dependency_source_hashes": {
+    "TensorPhase": "e314dbc40b39bc5fd491653a119d2c6b61838ce3f7294e23e83e117410fe7a0c",
+    "TensorPhaseProduct": "c889ed6ea30476bee4b0e1a76dd9814901f4e6db7abafeaf4bc43321f4dec3b9",
+    "PhaseOrbit": "f55ba2a306dcd176e546ae1a9dc9d52f2a2c1c99170bb6ad9d2a1ec97692c90c",
+    "PhaseElimination": "e919f811e307800c3a8e0cdf09ec750de8d3800060e29a1dce632ae32b411340"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.PhaseDensity.third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.isolate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.see": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.basis_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.number_bases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.all_bases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.blocked_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.many_returns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.fewer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.common_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.transient_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseDensity.recurrent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "PhaseSystematic.lean",
+  "source_sha256": "e8b7a01ebf9a782e3d79747a069a829ef916d3d90fbae2e9ddd875aaf87015b7",
+  "dependency_source_hashes": {
+    "PhaseCore": "f47dcbcb088eb8930562d7b0343f46989516851f9e7484db99d9b99ca2d85daf",
+    "PhaseBranch": "30bc75ddec7883924d3d6daa04ed8270432a1b17bd4beed22734bb7839eaf80d",
+    "PhaseGrid": "6d9cdb2482b47cdcbfa95b42afc12c2880f003e1506f5bb3f144972203589ed6",
+    "PhaseMatching": "20741d502052059bdc0b593e82e7880814bd540d447abe1d28ceeb4d30691878",
+    "PhaseRegions": "8767714da41ec6a502a2a41181589ab87c08877131d6420168e29372da233da7",
+    "PhaseBudget": "7d6952a81266baabff7b8752f6b02f3a3a51e7af5d145e588f0796d358e3293c",
+    "PhaseOutputs": "fcaa106b584d1c36fcb25c0c6d76c38a3e5968d8b2b843bb76916268ad16d285"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.PhaseSystematic.three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseSystematic.realize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseSystematic.many_outputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PhaseSystematic.common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

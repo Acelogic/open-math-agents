@@ -1,0 +1,31 @@
+{
+  "checked": 105,
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "inputs": {
+    "pair-five.txt": "fcb7836954e5e803d1195c5cb19f9b46165cc46680a7f4451b95550a2a2a9356",
+    "phase-walks.json": "4bc7dfdf0090e2bcd5adfd0a68edffb8ecc0b27568f36b9446e0b0489eb87a87",
+    "phase_verify.py": "cfed468defd33945df0754861b2fd41dbfced590c416a9bccd5b5ffc07a092da",
+    "phase_walks.py": "694ef7a66d247b50c67688021280fab51880fd26a9dfc2140dda1a842345c515",
+    "tensor_verify.py": "11a44991d45b54077cda96c9e2d09dcc835270669fb8f86c8ce0efe46f9f7710"
+  },
+  "lean": "4.33.1",
+  "sources": {
+    "PhaseBranch": "30bc75ddec7883924d3d6daa04ed8270432a1b17bd4beed22734bb7839eaf80d",
+    "PhaseBudget": "7d6952a81266baabff7b8752f6b02f3a3a51e7af5d145e588f0796d358e3293c",
+    "PhaseCore": "f47dcbcb088eb8930562d7b0343f46989516851f9e7484db99d9b99ca2d85daf",
+    "PhaseDensity": "f7bb44e5666010208419de796cd19999f9ad6d5837899da2ab98d21755f9ac26",
+    "PhaseElimination": "e919f811e307800c3a8e0cdf09ec750de8d3800060e29a1dce632ae32b411340",
+    "PhaseGrid": "6d9cdb2482b47cdcbfa95b42afc12c2880f003e1506f5bb3f144972203589ed6",
+    "PhaseMatching": "20741d502052059bdc0b593e82e7880814bd540d447abe1d28ceeb4d30691878",
+    "PhaseOrbit": "f55ba2a306dcd176e546ae1a9dc9d52f2a2c1c99170bb6ad9d2a1ec97692c90c",
+    "PhaseOutputs": "fcaa106b584d1c36fcb25c0c6d76c38a3e5968d8b2b843bb76916268ad16d285",
+    "PhaseRegions": "8767714da41ec6a502a2a41181589ab87c08877131d6420168e29372da233da7",
+    "PhaseSystematic": "e8b7a01ebf9a782e3d79747a069a829ef916d3d90fbae2e9ddd875aaf87015b7",
+    "TensorLayers": "13b14eac3195b613e48d70cd50277add296cb0b23e7335ed321b5abbd53efaec",
+    "TensorPhase": "e314dbc40b39bc5fd491653a119d2c6b61838ce3f7294e23e83e117410fe7a0c",
+    "TensorPhaseProduct": "c889ed6ea30476bee4b0e1a76dd9814901f4e6db7abafeaf4bc43321f4dec3b9"
+  }
+}
