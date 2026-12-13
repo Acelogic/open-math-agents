@@ -1,0 +1,59 @@
+{
+  "lean": "4.33.1",
+  "flags": [
+    "-DElab.async=false",
+    "-j1"
+  ],
+  "source": "PairBalanced.lean",
+  "source_sha256": "ede091e27eed3f651caf381197e5f6795106008011011fe397c14ee998bbfb29",
+  "dependency_source_hashes": {
+    "PairSeed": "a01ced3504aa40eef8db8ad865487edab0e68f5f99ebe12136c3c08aee63ef9d",
+    "PairKernel": "7397b9e6bcc4ea24ac49204c396fefc19660824ab19cedf2da31199e1a36394a",
+    "PairBox": "272f798552fcb6e8efbba6e1402a18568cf870956dd79a6522df0091e9904a44",
+    "PairEstimate": "15a152b1246964c1403af4ddc6f325d07ff64589c2960259cb5f004ef67b6c3a",
+    "PairMixture": "2d4de6ca60d8e135ec7f80f9062cfbd42ce81df50a376ac5b92ed461b6a89d1f",
+    "PairRelaxation": "8279f66f940a174e03e468712aee39de398aaed0038d0c0557c64909592eaf18"
+  },
+  "upstream": {
+    "OMAStatements/S_itp_shannon_capacity_c7.lean": "ac638485923eb561da9eb1920e90d8f0e4548a50e4e3e87a3c2d992954f9b10e",
+    "OMAReductions/R_itp_shannon_capacity_c7_R2.lean": "d0b823d520896206ef43e4b5f87e043f8e67a74012f6ccf5771885541e4bb5a8"
+  },
+  "exit_code": 0,
+  "axiom_audit": {
+    "SevenCycle.PairBalanced.total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.swap_freq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.marked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.largest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SevenCycle.PairBalanced.balanced_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
